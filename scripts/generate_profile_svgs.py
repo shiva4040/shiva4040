@@ -972,42 +972,63 @@ def generate_footer_ocean_svg() -> str:
 
 
 def generate_popular_repos_box_svg() -> str:
-    """Box 4b: Animated 8-Card Bento Grid for Popular & Flagship Repositories."""
-    cards = [
-        ("finAI", "FinTech AI", "React · Vite · Recharts", "#06b6d4", "#041424", "◈"),
-        ("previewmacos", "Native Desktop", "Python · PyQt6 · PyMuPDF", "#ec4899", "#1a0624", "✦"),
-        ("AXION", "AI Automation", "Python · Agent Core", "#10b981", "#031b16", "⬡"),
-        ("Task-scheduling", "Android Touchless", "Kotlin · Galaxy Tab A9", "#a855f7", "#100826", "⚡"),
-        ("Facelock", "Vision Biometrics", "Python · OpenCV", "#f59e0b", "#210e04", "❖"),
-        ("MoodifyAI", "Affective Music", "Emotion AI · Audio Loop", "#38bdf8", "#071426", "✧"),
-        ("MNIST-NumPy", "Pure Math DL", "NumPy · Matrix Calculus", "#34d399", "#041b16", "◈"),
-        ("password_manager", "Vault UX (★1)", "Local Encryption · JS", "#fb7185", "#1f0814", "✦"),
+    """Box 4b: Animated 3-Slide Carousel Box showcasing 9 Pinned & Popular Repositories."""
+    slides = [
+        (
+            "SLIDE 01 / 03 · SECURITY, AFFECTIVE AI & GUIDANCE",
+            [
+                ("password_manager_system", "Security & UX (★1)", "Local encryption vault + memorability study", "#fb7185", "#1f0814", "✦"),
+                ("MoodifyAI", "Affective Computing", "Facial emotion → personalized music loop", "#38bdf8", "#071426", "✧"),
+                ("AI-Career-Guidance", "Hybrid Reasoning", "Explainable skill-aware career planning", "#fbbf24", "#211404", "❖"),
+            ],
+        ),
+        (
+            "SLIDE 02 / 03 · FINTECH, NATIVE DESKTOP & AUTOMATION",
+            [
+                ("finAI", "FinTech AI", "React · Vite · Tailwind · Recharts analytics", "#06b6d4", "#041424", "◈"),
+                ("previewmacos", "Native Desktop", "Python · PyQt6 · PyMuPDF PDF & image suite", "#ec4899", "#1a0624", "✦"),
+                ("AXION", "AI Automation", "Modular intelligent workflows in Python", "#10b981", "#031b16", "⬡"),
+            ],
+        ),
+        (
+            "SLIDE 03 / 03 · ANDROID EDGE, VISION & PURE MATH",
+            [
+                ("Task-scheduling", "Android Touchless", "Kotlin automation built for Galaxy Tab A9", "#a855f7", "#100826", "⚡"),
+                ("Facelock", "Computer Vision", "Real-time OpenCV biometric recognition", "#f59e0b", "#210e04", "❖"),
+                ("MNIST-From-Scratch", "First-Principles DL", "Pure Math & NumPy (zero PyTorch)", "#34d399", "#041b16", "◈"),
+            ],
+        ),
     ]
-    card_svg = []
-    for idx, (title, domain, stack, col, bg, glyph) in enumerate(cards):
-        col_i = idx % 4
-        row_i = idx // 4
-        x = 34 + col_i * 226
-        y = 104 + row_i * 124
-        dur = 2.0 + (idx % 4) * 0.45
-        card_svg.append(
-            f'<g transform="translate({x}, {y})">'
-            f'<rect width="212" height="108" rx="16" fill="{bg}" fill-opacity="0.92" stroke="{col}" stroke-opacity="0.55" stroke-width="1.4"/>'
-            f'<circle cx="24" cy="26" r="11" fill="{col}" fill-opacity="0.18" stroke="{col}" stroke-opacity="0.6"/>'
-            f'<text x="24" y="30" text-anchor="middle" fill="{col}" font-family="sans-serif" font-size="12" font-weight="800">{glyph}</text>'
-            f'<text x="44" y="29" fill="{col}" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{domain.upper()}</text>'
-            f'<circle cx="192" cy="26" r="3.5" fill="{col}">'
-            f'<animate attributeName="opacity" values="0.3;1;0.3" dur="{dur:.1f}s" repeatCount="indefinite"/>'
-            f'</circle>'
-            f'<text x="16" y="60" fill="#ffffff" font-family="\'Segoe UI\', sans-serif" font-size="16" font-weight="800">{html.escape(title)}</text>'
-            f'<text x="16" y="82" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">{html.escape(stack)}</text>'
-            f'<rect x="16" y="94" width="96" height="4" rx="2" fill="{col}" fill-opacity="0.75">'
-            f'<animate attributeName="width" values="48;120;48" dur="{dur + 1.2:.1f}s" repeatCount="indefinite"/>'
-            f'</rect>'
+
+    slide_groups = []
+    for s_idx, (s_label, cards) in enumerate(slides):
+        cls = f"repoSlide{s_idx + 1}"
+        cards_markup = []
+        for c_idx, (title, domain, desc, col, bg, glyph) in enumerate(cards):
+            x = 34 + c_idx * 302
+            y = 112
+            cards_markup.append(
+                f'<g transform="translate({x}, {y})">'
+                f'<rect width="286" height="206" rx="18" fill="{bg}" fill-opacity="0.94" stroke="{col}" stroke-opacity="0.65" stroke-width="1.6"/>'
+                f'<circle cx="28" cy="30" r="13" fill="{col}" fill-opacity="0.2" stroke="{col}" stroke-opacity="0.7"/>'
+                f'<text x="28" y="35" text-anchor="middle" fill="{col}" font-family="sans-serif" font-size="14" font-weight="800">{glyph}</text>'
+                f'<text x="50" y="34" fill="{col}" font-family="\'Lucida Console\', monospace" font-size="10.5" font-weight="700">{html.escape(domain.upper())}</text>'
+                f'<text x="20" y="76" fill="#ffffff" font-family="\'Arial Black\', \'Trebuchet MS\', sans-serif" font-size="16.5" font-weight="900">{html.escape(title)}</text>'
+                f'<text x="20" y="106" fill="#cbd5e1" font-family="\'Georgia\', serif" font-style="italic" font-size="12.5">{html.escape(desc[:38])}</text>'
+                f'<text x="20" y="126" fill="#94a3b8" font-family="\'Georgia\', serif" font-style="italic" font-size="12">{html.escape(desc[38:])}</text>'
+                f'<rect x="20" y="156" width="132" height="28" rx="14" fill="{col}" fill-opacity="0.18" stroke="{col}" stroke-opacity="0.5"/>'
+                f'<text x="86" y="174" text-anchor="middle" fill="{col}" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">OPEN REPO PAGE →</text>'
+                f'<rect x="20" y="194" width="246" height="3" rx="1.5" fill="{col}" fill-opacity="0.6"/>'
+                f'</g>'
+            )
+        slide_groups.append(
+            f'<g class="{cls}">'
+            f'<text x="36" y="92" fill="#e2e8f0" font-family="\'Lucida Console\', monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">{html.escape(s_label)}</text>'
+            f'{"".join(cards_markup)}'
             f'</g>'
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-label="Popular Repositories and README Multi-Page Hub">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-label="Pinned and Popular Repositories Animated Slide Box">
   <defs>
     <linearGradient id="popBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#050816"/>
@@ -1019,22 +1040,64 @@ def generate_popular_repos_box_svg() -> str:
       <stop offset="50%" stop-color="#ec4899"/>
       <stop offset="100%" stop-color="#06b6d4"/>
     </linearGradient>
-    <clipPath id="popClip"><rect x="12" y="10" width="936" height="350" rx="24"/></clipPath>
+    <clipPath id="popClip"><rect x="12" y="10" width="936" height="370" rx="24"/></clipPath>
+    <style>
+      .repoSlide1 {{ animation: rSlide1 15s ease-in-out infinite; }}
+      .repoSlide2 {{ animation: rSlide2 15s ease-in-out infinite; }}
+      .repoSlide3 {{ animation: rSlide3 15s ease-in-out infinite; }}
+      .slideBar {{ animation: sBar 15s linear infinite; }}
+      @keyframes rSlide1 {{
+        0%, 29% {{ opacity: 1; transform: translateX(0px); }}
+        33%, 96% {{ opacity: 0; transform: translateX(-28px); }}
+        100% {{ opacity: 1; transform: translateX(0px); }}
+      }}
+      @keyframes rSlide2 {{
+        0%, 30% {{ opacity: 0; transform: translateX(28px); }}
+        34%, 62% {{ opacity: 1; transform: translateX(0px); }}
+        66%, 100% {{ opacity: 0; transform: translateX(-28px); }}
+      }}
+      @keyframes rSlide3 {{
+        0%, 63% {{ opacity: 0; transform: translateX(28px); }}
+        67%, 96% {{ opacity: 1; transform: translateX(0px); }}
+        100% {{ opacity: 0; transform: translateX(-28px); }}
+      }}
+      @keyframes sBar {{
+        0% {{ width: 40px; }}
+        33% {{ width: 290px; }}
+        66% {{ width: 580px; }}
+        100% {{ width: 888px; }}
+      }}
+    </style>
   </defs>
-  <rect width="960" height="370" rx="26" fill="#02030a"/>
+  <rect width="960" height="390" rx="26" fill="#02030a"/>
   <g clip-path="url(#popClip)">
-    <rect x="12" y="10" width="936" height="350" fill="url(#popBg)"/>
-    <path fill="#ec4899" fill-opacity="0.12">
+    <rect x="12" y="10" width="936" height="370" fill="url(#popBg)"/>
+    <path fill="#ec4899" fill-opacity="0.14">
       <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
-        values="M 12 310 C 240 265, 480 350, 720 295 C 840 270, 900 320, 948 290 L 948 360 L 12 360 Z;
-                M 12 290 C 240 340, 480 265, 720 325 C 840 345, 900 275, 948 310 L 948 360 L 12 360 Z;
-                M 12 310 C 240 265, 480 350, 720 295 C 840 270, 900 320, 948 290 L 948 360 L 12 360 Z"/>
+        values="M 12 330 C 240 285, 480 370, 720 315 C 840 290, 900 340, 948 310 L 948 380 L 12 380 Z;
+                M 12 310 C 240 360, 480 285, 720 345 C 840 365, 900 295, 948 330 L 948 380 L 12 380 Z;
+                M 12 330 C 240 285, 480 370, 720 315 C 840 290, 900 340, 948 310 L 948 380 L 12 380 Z"/>
     </path>
-    <text x="36" y="48" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">POPULAR REPOSITORIES // README-EXPLAINED MULTI-PAGE HUB</text>
-    <text x="36" y="78" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="800">8 Flagship Systems — Distinct Stylized Cards</text>
-    {''.join(card_svg)}
+    <text x="36" y="44" fill="#fbbf24" font-family="'Lucida Console', monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">PINNED &amp; POPULAR REPOSITORIES // AUTO-SLIDING DECK</text>
+    <text x="36" y="70" fill="#ffffff" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-size="22" font-weight="900">Flagship Systems — Boxes &amp; Slides</text>
+
+    <!-- Slide Indicators -->
+    <g transform="translate(744, 34)">
+      <rect x="0" y="0" width="54" height="24" rx="12" fill="#fb7185" fill-opacity="0.24" stroke="#fb7185"/>
+      <text x="27" y="16" text-anchor="middle" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10" font-weight="700">01</text>
+      <rect x="62" y="0" width="54" height="24" rx="12" fill="#06b6d4" fill-opacity="0.24" stroke="#06b6d4"/>
+      <text x="89" y="16" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10" font-weight="700">02</text>
+      <rect x="124" y="0" width="54" height="24" rx="12" fill="#a855f7" fill-opacity="0.24" stroke="#a855f7"/>
+      <text x="151" y="16" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, monospace" font-size="10" font-weight="700">03</text>
+    </g>
+
+    {''.join(slide_groups)}
+
+    <!-- Animated Progress Bar at Bottom -->
+    <rect x="36" y="346" width="888" height="5" rx="2.5" fill="#1e293b"/>
+    <rect class="slideBar" x="36" y="346" width="888" height="5" rx="2.5" fill="url(#popBorder)"/>
   </g>
-  <rect x="12" y="10" width="936" height="350" rx="24" fill="none" stroke="url(#popBorder)" stroke-width="1.8"/>
+  <rect x="12" y="10" width="936" height="370" rx="24" fill="none" stroke="url(#popBorder)" stroke-width="1.8"/>
 </svg>
 """
 

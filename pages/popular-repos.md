@@ -52,6 +52,13 @@
 [📄 Open Dedicated README Page →](./repos/MNIST-From-Scratch-NumPy.md) &nbsp;·&nbsp; [🚀 View Source on GitHub](https://github.com/shiva4040/MNIST-From-Scratch-NumPy)
 
 ---
+### [AI-Career-Guidance-System](./repos/AI-Career-Guidance-System.md) · `HTML` · `★ 0`
+
+> AI-Career-Guidance-System — Built by @shiva4040
+
+[📄 Open Dedicated README Page →](./repos/AI-Career-Guidance-System.md) &nbsp;·&nbsp; [🚀 View Source on GitHub](https://github.com/shiva4040/AI-Career-Guidance-System)
+
+---
 ### [password_manager_system](./repos/password_manager_system.md) · `HTML` · `★ 1`
 
 > password_manager_system — Built by @shiva4040

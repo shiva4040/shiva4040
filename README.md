@@ -75,6 +75,7 @@
 [![MoodifyAI](https://img.shields.io/badge/✧_MoodifyAI-Emotion_AI-38bdf8?style=for-the-badge&labelColor=071426)](./pages/repos/MoodifyAI.md)
 [![MNIST-NumPy](https://img.shields.io/badge/◈_MNIST--NumPy-Pure_Math_ML-34d399?style=for-the-badge&labelColor=041b16)](./pages/repos/MNIST-From-Scratch-NumPy.md)
 [![password_manager](https://img.shields.io/badge/✦_password__manager-★1_Vault_UX-fb7185?style=for-the-badge&labelColor=1f0814)](./pages/repos/password_manager_system.md)
+[![AI-Career-Guidance](https://img.shields.io/badge/❖_AI--Career--Guidance-Explainable_AI-fbbf24?style=for-the-badge&labelColor=211404)](./pages/repos/AI-Career-Guidance-System.md)
 
 </div>
 

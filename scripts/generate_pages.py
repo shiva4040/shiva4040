@@ -235,7 +235,7 @@ Click any **Open Page →** link below to read that repository's custom themed b
     (PAGES_DIR / "repos.md").write_text(repos_hub_md, encoding="utf-8")
 
     # 2b. Generate dedicated Popular Repositories Multi-Page Hub (pages/popular-repos.md)
-    popular_names = ["finAI", "previewmacos", "AXION", "Task-scheduling", "Facelock", "MoodifyAI", "MNIST-From-Scratch-NumPy", "password_manager_system"]
+    popular_names = ["password_manager_system", "MoodifyAI", "AI-Career-Guidance-System", "finAI", "previewmacos", "AXION", "Task-scheduling", "Facelock", "MNIST-From-Scratch-NumPy"]
     popular_rows = []
     for r in repos:
         if r["name"] in popular_names:

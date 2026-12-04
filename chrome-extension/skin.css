@@ -1,0 +1,59 @@
+/* Shiva4040 Plasma 3D Skin for GitHub Native Popular Repositories & Contribution Box */
+
+@keyframes plasmaBorderGlow {
+  0%, 100% {
+    box-shadow: 0 0 18px rgba(6, 182, 212, 0.25), inset 0 0 12px rgba(139, 92, 246, 0.12);
+    border-color: rgba(34, 211, 238, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 26px rgba(236, 72, 153, 0.32), inset 0 0 18px rgba(6, 182, 212, 0.18);
+    border-color: rgba(236, 72, 153, 0.65);
+  }
+}
+
+/* Native Popular / Pinned Repository Boxes */
+.pinned-item-list-item,
+.js-pinned-items-reorder-list > li > div {
+  background: linear-gradient(145deg, rgba(8, 13, 30, 0.94), rgba(18, 9, 36, 0.92)) !important;
+  border: 1.5px solid rgba(34, 211, 238, 0.45) !important;
+  border-radius: 16px !important;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease !important;
+  animation: plasmaBorderGlow 5s ease-in-out infinite !important;
+}
+
+.pinned-item-list-item:hover {
+  transform: translateY(-6px) scale(1.015) !important;
+}
+
+.pinned-item-list-item .repo {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 16px !important;
+  background: linear-gradient(90deg, #67e8f9, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+}
+
+/* Native "X contributions in the last year" Box */
+.js-yearly-contributions .border,
+.graph-before-activity-overview {
+  background: linear-gradient(155deg, rgba(5, 8, 22, 0.96), rgba(12, 18, 42, 0.94)) !important;
+  border: 1.5px solid rgba(45, 212, 191, 0.48) !important;
+  border-radius: 18px !important;
+  padding: 16px !important;
+  animation: plasmaBorderGlow 6s ease-in-out infinite !important;
+}
+
+/* Glowing Neon Contribution Squares */
+.ContributionCalendar-day[data-level="1"] { fill: #0d9488 !important; background-color: #0d9488 !important; }
+.ContributionCalendar-day[data-level="2"] { fill: #22d3ee !important; background-color: #22d3ee !important; }
+.ContributionCalendar-day[data-level="3"] { fill: #a855f7 !important; background-color: #a855f7 !important; }
+.ContributionCalendar-day[data-level="4"] { fill: #f472b6 !important; background-color: #f472b6 !important; }
+
+/* Native Activity Overview Box */
+.activity-overview-box {
+  background: linear-gradient(145deg, rgba(10, 14, 32, 0.95), rgba(20, 8, 34, 0.92)) !important;
+  border: 1.5px solid rgba(168, 85, 247, 0.5) !important;
+  border-radius: 18px !important;
+}
