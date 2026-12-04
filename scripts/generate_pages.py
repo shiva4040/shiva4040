@@ -30,7 +30,8 @@ PALETTES = [
 def make_banner_svg(title: str, subtitle: str, tag: str, c1: str, c2: str, bg: str) -> str:
     """Create a heavy-animated fluid plasma header SVG for a subpage."""
     t_esc = html.escape(title)
-    s_esc = html.escape(subtitle[:92])
+    clean_sub = subtitle if len(subtitle) <= 78 else subtitle[:75].rsplit(" ", 1)[0] + "..."
+    s_esc = html.escape(clean_sub)
     tag_esc = html.escape(tag)
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="{t_esc}">
   <defs>
@@ -232,6 +233,42 @@ Click any **Open Page →** link below to read that repository's custom themed b
 </div>
 """
     (PAGES_DIR / "repos.md").write_text(repos_hub_md, encoding="utf-8")
+
+    # 2b. Generate dedicated Popular Repositories Multi-Page Hub (pages/popular-repos.md)
+    popular_names = ["finAI", "previewmacos", "AXION", "Task-scheduling", "Facelock", "MoodifyAI", "MNIST-From-Scratch-NumPy", "password_manager_system"]
+    popular_rows = []
+    for r in repos:
+        if r["name"] in popular_names:
+            rlang = r["primaryLanguage"]["name"] if r.get("primaryLanguage") else "Multi-Stack"
+            rdesc = r.get("description") or f"{r['name']} — Built by @shiva4040"
+            popular_rows.append(
+                f"### [{r['name']}](./repos/{r['name']}.md) · `{rlang}` · `★ {r['stargazerCount']}`\n\n"
+                f"> {rdesc}\n\n"
+                f"[📄 Open Dedicated README Page →](./repos/{r['name']}.md) &nbsp;·&nbsp; [🚀 View Source on GitHub]({r['url']})\n\n---"
+            )
+    (PAGE_ASSETS_DIR / "hub-popular-repos.svg").write_text(
+        make_banner_svg("Popular Repositories", "Dedicated multi-page cards for flagship systems", "POPULAR REPOS // MULTI-PAGE", "#f59e0b", "#ec4899", "#190a1c"),
+        encoding="utf-8",
+    )
+    popular_md = f"""<div align="center">
+
+<img src="../assets/pages/hub-popular-repos.svg" alt="Popular Repositories Multi-Page Hub" width="100%" />
+
+**Navigation:** [🏠 Profile Home](../README.md) · [📦 All Repos ({len(repos)})](./repos.md) · [🎞️ Slides Deck](./slides.md) · [🔬 Research](./research.md)
+
+</div>
+
+---
+
+## 🔥 Popular Repositories — Multi-Page Showcase
+
+{chr(10).join(popular_rows)}
+
+<div align="center">
+  <img src="../assets/v2-footer-ocean.svg" alt="Fluid Footer" width="100%" />
+</div>
+"""
+    (PAGES_DIR / "popular-repos.md").write_text(popular_md, encoding="utf-8")
 
     # 3. Generate 6 Dedicated Slide Pages + pages/slides.md
     slides_data = [

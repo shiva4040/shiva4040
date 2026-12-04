@@ -1,11 +1,24 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { PROFILE_DATA } from '../data/profileData';
+
+const POPULAR_NAMES = new Set([
+  'finAI',
+  'previewmacos',
+  'AXION',
+  'Task-scheduling',
+  'Facelock',
+  'MoodifyAI',
+  'MNIST-From-Scratch-NumPy',
+  'password_manager_system',
+]);
 
 /**
  * Repositories Hub + Dedicated Per-Repo Detail Page powered by live READMEs.
  */
 export function ReposPage({ selectedRepo, onSelectRepo, onBackToHub }) {
   const { repos } = PROFILE_DATA;
+  const [filter, setFilter] = useState('popular');
+  const visibleRepos = filter === 'popular' ? repos.filter((r) => POPULAR_NAMES.has(r.name)) : repos;
 
   if (selectedRepo) {
     const idx = repos.findIndex((r) => r.name === selectedRepo);
@@ -68,15 +81,31 @@ export function ReposPage({ selectedRepo, onSelectRepo, onBackToHub }) {
       <div className="fusion-box-header">
         <div>
           <span className="fusion-tag tag-pink">✦ REPOSITORY UNIVERSE // MULTI-PAGE HUB</span>
-          <h2 className="fusion-heading">Every Repository · Stylized Cards &amp; README Pages</h2>
+          <h2 className="fusion-heading">Popular &amp; All Repositories · Stylized Multi-Page Cards</h2>
           <p className="fusion-sub">
-            Select any repository box to open its dedicated page with README documentation and tech stack.
+            Switch between Popular Repositories and All Systems, or click any box to open its dedicated README page.
           </p>
+        </div>
+        <div className="fusion-cta-row">
+          <button
+            type="button"
+            className={`fusion-nav-tab ${filter === 'popular' ? 'active' : ''}`}
+            onClick={() => setFilter('popular')}
+          >
+            🔥 Popular ({repos.filter((r) => POPULAR_NAMES.has(r.name)).length})
+          </button>
+          <button
+            type="button"
+            className={`fusion-nav-tab ${filter === 'all' ? 'active' : ''}`}
+            onClick={() => setFilter('all')}
+          >
+            📦 All Repos ({repos.length})
+          </button>
         </div>
       </div>
 
       <div className="repo-cards-grid">
-        {repos.map((repo) => (
+        {visibleRepos.map((repo) => (
           <button
             key={repo.name}
             type="button"

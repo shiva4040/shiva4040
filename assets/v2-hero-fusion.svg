@@ -130,12 +130,12 @@
       <text x="34" y="20" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3">PLASMA FUSION ENGINE // @shiva4040</text>
     </g>
 
-    <!-- Display Hero Typography -->
-    <text x="46" y="144" fill="url(#hTitle)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="66" font-weight="900" letter-spacing="-2">SHIVA</text>
-    <text x="48" y="178" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18" font-weight="600">
+    <!-- Display Hero Typography (Distinct Futurist Display + Editorial Serif + Cyber Mono) -->
+    <text x="46" y="144" fill="url(#hTitle)" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-size="66" font-weight="900" letter-spacing="2">SHIVA</text>
+    <text x="48" y="178" fill="#cbd5e1" font-family="'Georgia', 'Times New Roman', serif" font-style="italic" font-size="18.5" font-weight="600" letter-spacing="0.4">
       AI/ML Researcher · Affective Computing · Creative Systems Architect
     </text>
-    <text x="48" y="206" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="13" letter-spacing="0.8">
+    <text x="48" y="206" fill="#67e8f9" font-family="'Lucida Console', 'Courier New', monospace" font-size="12.5" letter-spacing="1.6">
       PERCEPTION ──► MEANING ──► ACTION  //  SHIVA404.IN
     </text>
 

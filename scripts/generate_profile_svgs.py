@@ -312,12 +312,12 @@ def generate_hero_fusion_svg(metrics: dict) -> str:
       <text x="34" y="20" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="700" letter-spacing="1.3">PLASMA FUSION ENGINE // @{login}</text>
     </g>
 
-    <!-- Display Hero Typography -->
-    <text x="46" y="144" fill="url(#hTitle)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="66" font-weight="900" letter-spacing="-2">{name}</text>
-    <text x="48" y="178" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18" font-weight="600">
+    <!-- Display Hero Typography (Distinct Futurist Display + Editorial Serif + Cyber Mono) -->
+    <text x="46" y="144" fill="url(#hTitle)" font-family="'Arial Black', 'Trebuchet MS', sans-serif" font-size="66" font-weight="900" letter-spacing="2">{name}</text>
+    <text x="48" y="178" fill="#cbd5e1" font-family="'Georgia', 'Times New Roman', serif" font-style="italic" font-size="18.5" font-weight="600" letter-spacing="0.4">
       AI/ML Researcher · Affective Computing · Creative Systems Architect
     </text>
-    <text x="48" y="206" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="13" letter-spacing="0.8">
+    <text x="48" y="206" fill="#67e8f9" font-family="'Lucida Console', 'Courier New', monospace" font-size="12.5" letter-spacing="1.6">
       PERCEPTION ──► MEANING ──► ACTION  //  SHIVA404.IN
     </text>
 
@@ -453,11 +453,11 @@ def generate_identity_box_svg(metrics: dict) -> str:
       </g>
     </g>
 
-    <!-- Stylized Bio Boxes on Right -->
+    <!-- Stylized Bio Boxes on Right (Editorial Serif + Technical Sans + Mono) -->
     <g transform="translate(278, 36)">
-      <text x="0" y="14" fill="#34d399" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">IDENTITY NODE // PERSONA &amp; RESEARCH THESIS</text>
-      <text x="0" y="48" fill="#ecfdf5" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="800">Independent AI Researcher &amp; Builder</text>
-      <text x="0" y="74" fill="#99f6e4" font-family="'Segoe UI', sans-serif" font-size="14.5">Bridging facial affect perception, explainable ML, and low-latency edge deployment.</text>
+      <text x="0" y="14" fill="#34d399" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="2">IDENTITY NODE // PERSONA &amp; RESEARCH THESIS</text>
+      <text x="0" y="48" fill="#ecfdf5" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="29" font-weight="700" letter-spacing="0.3">Independent AI Researcher &amp; Builder</text>
+      <text x="0" y="74" fill="#99f6e4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="14.5" letter-spacing="0.2">Bridging facial affect perception, explainable ML, and low-latency edge deployment.</text>
 
       <!-- 3 Mini Stylized Role Boxes -->
       <g transform="translate(0, 98)">
@@ -492,12 +492,12 @@ def generate_activity_3d_svg(metrics: dict) -> str:
     r_val = max(1, metrics["repos_created"] * 10)
     max_v = max(c_val, p_val, i_val, r_val, 100)
 
-    # Radar center (178, 178), radius 78
-    rcx, rcy, max_r = 178.0, 178.0, 74.0
-    up = max(18.0, (c_val / max_v) * max_r)
-    right = max(16.0, (r_val / max_v) * max_r)
-    down = max(16.0, (p_val / max_v) * max_r)
-    left = max(16.0, (i_val / max_v) * max_r)
+    # Radar center (178, 198), radius 66 (keeps clear gap below heading)
+    rcx, rcy, max_r = 178.0, 198.0, 64.0
+    up = max(16.0, (c_val / max_v) * max_r)
+    right = max(14.0, (r_val / max_v) * max_r)
+    down = max(14.0, (p_val / max_v) * max_r)
+    left = max(14.0, (i_val / max_v) * max_r)
 
     poly_pts = f"{rcx},{rcy - up:.1f} {rcx + right:.1f},{rcy} {rcx},{rcy + down:.1f} {rcx - left:.1f},{rcy}"
     poly_pts_pulse = f"{rcx},{rcy - up * 1.08:.1f} {rcx + right * 1.08:.1f},{rcy} {rcx},{rcy + down * 1.08:.1f} {rcx - left * 1.08:.1f},{rcy}"
@@ -598,15 +598,15 @@ def generate_activity_3d_svg(metrics: dict) -> str:
     <text x="48" y="82" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="19" font-weight="800">Commit &amp; Impact Radar</text>
 
     <!-- Radar Rings & Crosshair -->
-    <circle cx="{rcx}" cy="{rcy}" r="74" fill="none" stroke="#334155" stroke-width="1"/>
-    <circle cx="{rcx}" cy="{rcy}" r="48" fill="none" stroke="#334155" stroke-dasharray="3 4" stroke-width="1"/>
-    <circle cx="{rcx}" cy="{rcy}" r="24" fill="none" stroke="#334155" stroke-width="1"/>
-    <line x1="{rcx}" y1="{rcy - 80}" x2="{rcx}" y2="{rcy + 80}" stroke="#475569" stroke-width="1.2"/>
-    <line x1="{rcx - 80}" y1="{rcy}" x2="{rcx + 80}" y2="{rcy}" stroke="#475569" stroke-width="1.2"/>
+    <circle cx="{rcx}" cy="{rcy}" r="66" fill="none" stroke="#334155" stroke-width="1"/>
+    <circle cx="{rcx}" cy="{rcy}" r="42" fill="none" stroke="#334155" stroke-dasharray="3 4" stroke-width="1"/>
+    <circle cx="{rcx}" cy="{rcy}" r="20" fill="none" stroke="#334155" stroke-width="1"/>
+    <line x1="{rcx}" y1="{rcy - 72}" x2="{rcx}" y2="{rcy + 72}" stroke="#475569" stroke-width="1.2"/>
+    <line x1="{rcx - 72}" y1="{rcy}" x2="{rcx + 72}" y2="{rcy}" stroke="#475569" stroke-width="1.2"/>
 
     <!-- Rotating Radar Sweep Line -->
-    <g class="radarSweep">
-      <line x1="{rcx}" y1="{rcy}" x2="{rcx}" y2="{rcy - 74}" stroke="#22d3ee" stroke-width="2" filter="url(#actGlow)"/>
+    <g class="radarSweep" style="transform-origin: {rcx}px {rcy}px;">
+      <line x1="{rcx}" y1="{rcy}" x2="{rcx}" y2="{rcy - 64}" stroke="#22d3ee" stroke-width="2" filter="url(#actGlow)"/>
     </g>
 
     <!-- Breathing Live Activity Polygon -->
@@ -615,10 +615,10 @@ def generate_activity_3d_svg(metrics: dict) -> str:
     </polygon>
 
     <!-- Axis Labels -->
-    <text x="{rcx}" y="{rcy - 88}" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">COMMITS ({c_val})</text>
-    <text x="{rcx + 86}" y="{rcy + 4}" text-anchor="start" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="10" font-weight="700">REPOS ({metrics['repos_created']})</text>
-    <text x="{rcx}" y="{rcy + 96}" text-anchor="middle" fill="#5eead4" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">PRs ({metrics['prs']})</text>
-    <text x="{rcx - 84}" y="{rcy + 4}" text-anchor="end" fill="#fda4af" font-family="ui-monospace, monospace" font-size="10" font-weight="700">ISSUES ({metrics['issues']})</text>
+    <text x="{rcx}" y="{rcy - 78}" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10" font-weight="700">COMMITS ({c_val})</text>
+    <text x="{rcx + 76}" y="{rcy + 4}" text-anchor="start" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOS ({metrics['repos_created']})</text>
+    <text x="{rcx}" y="{rcy + 88}" text-anchor="middle" fill="#5eead4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PRs ({metrics['prs']})</text>
+    <text x="{rcx - 76}" y="{rcy + 4}" text-anchor="end" fill="#fda4af" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ISSUES ({metrics['issues']})</text>
 
     <!-- Animated Fluid Pulse Waveform inside Activity Box -->
     <g transform="translate(46, 304)">
@@ -971,6 +971,74 @@ def generate_footer_ocean_svg() -> str:
 """
 
 
+def generate_popular_repos_box_svg() -> str:
+    """Box 4b: Animated 8-Card Bento Grid for Popular & Flagship Repositories."""
+    cards = [
+        ("finAI", "FinTech AI", "React · Vite · Recharts", "#06b6d4", "#041424", "◈"),
+        ("previewmacos", "Native Desktop", "Python · PyQt6 · PyMuPDF", "#ec4899", "#1a0624", "✦"),
+        ("AXION", "AI Automation", "Python · Agent Core", "#10b981", "#031b16", "⬡"),
+        ("Task-scheduling", "Android Touchless", "Kotlin · Galaxy Tab A9", "#a855f7", "#100826", "⚡"),
+        ("Facelock", "Vision Biometrics", "Python · OpenCV", "#f59e0b", "#210e04", "❖"),
+        ("MoodifyAI", "Affective Music", "Emotion AI · Audio Loop", "#38bdf8", "#071426", "✧"),
+        ("MNIST-NumPy", "Pure Math DL", "NumPy · Matrix Calculus", "#34d399", "#041b16", "◈"),
+        ("password_manager", "Vault UX (★1)", "Local Encryption · JS", "#fb7185", "#1f0814", "✦"),
+    ]
+    card_svg = []
+    for idx, (title, domain, stack, col, bg, glyph) in enumerate(cards):
+        col_i = idx % 4
+        row_i = idx // 4
+        x = 34 + col_i * 226
+        y = 104 + row_i * 124
+        dur = 2.0 + (idx % 4) * 0.45
+        card_svg.append(
+            f'<g transform="translate({x}, {y})">'
+            f'<rect width="212" height="108" rx="16" fill="{bg}" fill-opacity="0.92" stroke="{col}" stroke-opacity="0.55" stroke-width="1.4"/>'
+            f'<circle cx="24" cy="26" r="11" fill="{col}" fill-opacity="0.18" stroke="{col}" stroke-opacity="0.6"/>'
+            f'<text x="24" y="30" text-anchor="middle" fill="{col}" font-family="sans-serif" font-size="12" font-weight="800">{glyph}</text>'
+            f'<text x="44" y="29" fill="{col}" font-family="ui-monospace, monospace" font-size="10" font-weight="700">{domain.upper()}</text>'
+            f'<circle cx="192" cy="26" r="3.5" fill="{col}">'
+            f'<animate attributeName="opacity" values="0.3;1;0.3" dur="{dur:.1f}s" repeatCount="indefinite"/>'
+            f'</circle>'
+            f'<text x="16" y="60" fill="#ffffff" font-family="\'Segoe UI\', sans-serif" font-size="16" font-weight="800">{html.escape(title)}</text>'
+            f'<text x="16" y="82" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">{html.escape(stack)}</text>'
+            f'<rect x="16" y="94" width="96" height="4" rx="2" fill="{col}" fill-opacity="0.75">'
+            f'<animate attributeName="width" values="48;120;48" dur="{dur + 1.2:.1f}s" repeatCount="indefinite"/>'
+            f'</rect>'
+            f'</g>'
+        )
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-label="Popular Repositories and README Multi-Page Hub">
+  <defs>
+    <linearGradient id="popBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="50%" stop-color="#110926"/>
+      <stop offset="100%" stop-color="#051320"/>
+    </linearGradient>
+    <linearGradient id="popBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <clipPath id="popClip"><rect x="12" y="10" width="936" height="350" rx="24"/></clipPath>
+  </defs>
+  <rect width="960" height="370" rx="26" fill="#02030a"/>
+  <g clip-path="url(#popClip)">
+    <rect x="12" y="10" width="936" height="350" fill="url(#popBg)"/>
+    <path fill="#ec4899" fill-opacity="0.12">
+      <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+        values="M 12 310 C 240 265, 480 350, 720 295 C 840 270, 900 320, 948 290 L 948 360 L 12 360 Z;
+                M 12 290 C 240 340, 480 265, 720 325 C 840 345, 900 275, 948 310 L 948 360 L 12 360 Z;
+                M 12 310 C 240 265, 480 350, 720 295 C 840 270, 900 320, 948 290 L 948 360 L 12 360 Z"/>
+    </path>
+    <text x="36" y="48" fill="#fbbf24" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">POPULAR REPOSITORIES // README-EXPLAINED MULTI-PAGE HUB</text>
+    <text x="36" y="78" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="800">8 Flagship Systems — Distinct Stylized Cards</text>
+    {''.join(card_svg)}
+  </g>
+  <rect x="12" y="10" width="936" height="350" rx="24" fill="none" stroke="url(#popBorder)" stroke-width="1.8"/>
+</svg>
+"""
+
+
 def main() -> int:
     local_json = Path(sys.argv[1]) if len(sys.argv) > 1 else None
     user = fetch_profile_data(local_json)
@@ -981,6 +1049,7 @@ def main() -> int:
     (ASSETS_DIR / "v2-identity-box.svg").write_text(generate_identity_box_svg(metrics), encoding="utf-8")
     (ASSETS_DIR / "v2-activity-3d.svg").write_text(generate_activity_3d_svg(metrics), encoding="utf-8")
     (ASSETS_DIR / "v2-repo-galaxy.svg").write_text(generate_repo_galaxy_svg(metrics), encoding="utf-8")
+    (ASSETS_DIR / "v2-popular-repos-box.svg").write_text(generate_popular_repos_box_svg(), encoding="utf-8")
     (ASSETS_DIR / "v2-research-box.svg").write_text(generate_research_box_svg(), encoding="utf-8")
     (ASSETS_DIR / "v2-slides-portal.svg").write_text(generate_slides_portal_svg(), encoding="utf-8")
     (ASSETS_DIR / "v2-footer-ocean.svg").write_text(generate_footer_ocean_svg(), encoding="utf-8")

@@ -7,6 +7,7 @@
 <br/>
 
 [![Web Portfolio](https://img.shields.io/badge/🌐_WEB_PORTFOLIO-shiva404.in-06b6d4?style=for-the-badge&labelColor=050814)](https://shiva404.in/)
+[![Popular Repos](https://img.shields.io/badge/🔥_POPULAR_REPOS-MULTI_PAGE-f59e0b?style=for-the-badge&labelColor=190a1c)](./pages/popular-repos.md)
 [![Repo Universe](https://img.shields.io/badge/📦_REPO_PAGES-ALL_REPOS-ec4899?style=for-the-badge&labelColor=130824)](./pages/repos.md)
 [![Slides Deck](https://img.shields.io/badge/🎞️_SLIDES_DECK-6_SLIDES-f59e0b?style=for-the-badge&labelColor=1c1106)](./pages/slides.md)
 [![Research Lab](https://img.shields.io/badge/🔬_RESEARCH_LAB-NEURAL_PODS-8b5cf6?style=for-the-badge&labelColor=100826)](./pages/research.md)
@@ -25,7 +26,7 @@
   </a>
 </div>
 
-> **Quick Portal:** [`shiva404.in`](https://shiva404.in/) &nbsp;·&nbsp; [`GitHub @shiva4040`](https://github.com/shiva4040) &nbsp;·&nbsp; [`Multi-Page Repo Hub`](./pages/repos.md) &nbsp;·&nbsp; [`Interactive Slide Deck`](./pages/slides.md)
+> **`ＱＵＩＣＫ ＰＯＲＴＡＬ`** &nbsp;❯&nbsp; [`ｓｈｉｖａ４０４．ｉｎ`](https://shiva404.in/) &nbsp;·&nbsp; [`＠ｓｈｉｖａ４０４０`](https://github.com/shiva4040) &nbsp;·&nbsp; [`ＰＯＰＵＬＡＲ ＲＥＰＯＳ`](./pages/popular-repos.md) &nbsp;·&nbsp; [`ＲＥＰＯ ＨＵＢ`](./pages/repos.md) &nbsp;·&nbsp; [`ＳＬＩＤＥＳ ＤＥＣＫ`](./pages/slides.md)
 
 ---
 
@@ -58,30 +59,32 @@
   </a>
 </div>
 
-### 📦 Dedicated Repository Pages *(README-Explained Multi-Page Hub)*
+<!-- SECTION 03B: POPULAR REPOSITORIES & DEDICATED MULTI-PAGE HUB -->
+<div align="center">
+  <a href="./pages/popular-repos.md">
+    <img src="./assets/v2-popular-repos-box.svg" alt="Popular Repositories and README-Explained Multi-Page Hub" width="100%" />
+  </a>
 
-Each box below opens a dedicated themed page generated from that repository's live `README.md`:
-
-| Flagship System | Theme & Stack | Dedicated Page | GitHub Repo |
-| :--- | :--- | :--- | :--- |
-| **finAI** | `Cyber Cyan` · React · Vite · Tailwind · Recharts | [📄 Open finAI Page →](./pages/repos/finAI.md) | [Source](https://github.com/shiva4040/finAI) |
-| **previewmacos** | `Plasma Magenta` · Python · PyQt6 · PyMuPDF | [📄 Open previewmacos Page →](./pages/repos/previewmacos.md) | [Source](https://github.com/shiva4040/previewmacos) |
-| **AXION** | `Emerald Fusion` · Python · Intelligent Automation | [📄 Open AXION Page →](./pages/repos/AXION.md) | [Source](https://github.com/shiva4040/AXION) |
-| **Task-scheduling** | `Quantum Violet` · Kotlin · Android Tab A9 | [📄 Open Task-scheduling Page →](./pages/repos/Task-scheduling.md) | [Source](https://github.com/shiva4040/Task-scheduling) |
-| **Facelock** | `Solar Flare` · Python · OpenCV · Biometrics | [📄 Open Facelock Page →](./pages/repos/Facelock.md) | [Source](https://github.com/shiva4040/Facelock) |
-| **MoodifyAI** | `Aurora Prism` · Emotion AI · Music Retrieval | [📄 Open MoodifyAI Page →](./pages/repos/MoodifyAI.md) | [Source](https://github.com/shiva4040/MoodifyAI) |
-| **MNIST-From-Scratch-NumPy** | `Cyber Cyan` · Pure NumPy · Matrix Calculus | [📄 Open MNIST Page →](./pages/repos/MNIST-From-Scratch-NumPy.md) | [Source](https://github.com/shiva4040/MNIST-From-Scratch-NumPy) |
-| **password_manager_system** | `Plasma Magenta` · Local Encryption · UX Study (`★1`) | [📄 Open Vault Page →](./pages/repos/password_manager_system.md) | [Source](https://github.com/shiva4040/password_manager_system) |
-
-<details>
-<summary><b>🗂️ Open More Repositories (Career Guidance, Calculator, Web Portfolio &amp; Profile)</b></summary>
 <br/>
 
-- [**AI-Career-Guidance-System**](./pages/repos/AI-Career-Guidance-System.md) — Explainable skill-aware career path guidance
-- [**Calculator**](./pages/repos/Calculator.md) — Lightweight web calculator utility
-- [**shiva19196.github.io**](./pages/repos/shiva19196.github.io.md) — Web showcase archive
-- [**shiva4040**](./pages/repos/shiva4040.md) — This multi-page 3D fluid profile + React web portfolio (`shiva404.in`)
-- ➡️ [**Browse Full Repository Universe Index →**](./pages/repos.md)
+[![finAI](https://img.shields.io/badge/◈_finAI-FinTech_AI-06b6d4?style=for-the-badge&labelColor=041424)](./pages/repos/finAI.md)
+[![previewmacos](https://img.shields.io/badge/✦_previewmacos-Native_PDF-ec4899?style=for-the-badge&labelColor=1a0624)](./pages/repos/previewmacos.md)
+[![AXION](https://img.shields.io/badge/⬡_AXION-AI_Core-10b981?style=for-the-badge&labelColor=031b16)](./pages/repos/AXION.md)
+[![Task-scheduling](https://img.shields.io/badge/⚡_Task--scheduling-Kotlin_Android-a855f7?style=for-the-badge&labelColor=100826)](./pages/repos/Task-scheduling.md)
+[![Facelock](https://img.shields.io/badge/❖_Facelock-OpenCV_Vision-f59e0b?style=for-the-badge&labelColor=210e04)](./pages/repos/Facelock.md)
+[![MoodifyAI](https://img.shields.io/badge/✧_MoodifyAI-Emotion_AI-38bdf8?style=for-the-badge&labelColor=071426)](./pages/repos/MoodifyAI.md)
+[![MNIST-NumPy](https://img.shields.io/badge/◈_MNIST--NumPy-Pure_Math_ML-34d399?style=for-the-badge&labelColor=041b16)](./pages/repos/MNIST-From-Scratch-NumPy.md)
+[![password_manager](https://img.shields.io/badge/✦_password__manager-★1_Vault_UX-fb7185?style=for-the-badge&labelColor=1f0814)](./pages/repos/password_manager_system.md)
+
+</div>
+
+<details>
+<summary><b>📦 Dedicated Repository Pages Hub</b> — Browse All 15 README-Explained Repo Pages</summary>
+<br/>
+
+- 🔥 [**Popular Repositories Multi-Page Showcase →**](./pages/popular-repos.md)
+- 📦 [**Full Repository Universe (All 15 Systems) →**](./pages/repos.md)
+- 🧠 [**AI-Career-Guidance-System**](./pages/repos/AI-Career-Guidance-System.md) · [**Calculator**](./pages/repos/Calculator.md) · [**shiva19196.github.io**](./pages/repos/shiva19196.github.io.md) · [**shiva4040**](./pages/repos/shiva4040.md)
 
 </details>
 

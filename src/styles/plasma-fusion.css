@@ -177,11 +177,11 @@ body {
 .tag-pink { color: #f472b6; border-color: rgba(244, 114, 182, 0.45); }
 
 .fusion-hero-title {
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: clamp(2.5rem, 6vw, 4.4rem);
+  font-family: 'Syne', 'Space Grotesk', sans-serif;
+  font-size: clamp(2.6rem, 6.2vw, 4.6rem);
   font-weight: 800;
   line-height: 1.02;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.02em;
   background: linear-gradient(90deg, #ffffff, #67e8f9, #f472b6, #fde047);
   -webkit-background-clip: text;
   background-clip: text;
@@ -190,11 +190,43 @@ body {
 }
 
 .fusion-heading {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Syne', 'Space Grotesk', sans-serif;
   font-size: clamp(1.45rem, 2.8vw, 2.05rem);
   font-weight: 700;
   color: #ffffff;
   margin: 0 0 8px;
+}
+
+.fusion-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(34, 211, 238, 0.45);
+  background: rgba(15, 23, 42, 0.72);
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #67e8f9;
+  margin-bottom: 14px;
+}
+
+.slide-subtitle {
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.35rem;
+  margin: 0 0 14px;
+}
+
+.repo-box-title {
+  font-family: 'Syne', 'Space Grotesk', sans-serif;
+  font-size: 1.22rem;
+  letter-spacing: 0.01em;
+  margin: 0;
+  color: #ffffff;
 }
 
 .fusion-sub {
