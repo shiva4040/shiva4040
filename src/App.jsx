@@ -1,104 +1,163 @@
-import React, { useState, useEffect } from 'react';
-import { CustomCursor } from './components/CustomCursor';
-import { Header } from './components/Header';
-import { MobileDrawer } from './components/MobileDrawer';
-import { Hero } from './components/Hero';
-import { Research } from './components/Research';
-import { Projects } from './components/Projects';
-import { About } from './components/About';
-import { Contact } from './components/Contact';
-import { Footer } from './components/Footer';
-import { useScrollSpy } from './hooks/useScrollSpy';
-import { useScrollReveal } from './hooks/useScrollReveal';
-
-const SECTION_IDS = ['hero', 'research', 'projects', 'about', 'contact'];
+import React, { useState } from 'react';
+import { PlasmaCanvas3D } from './components/PlasmaCanvas3D';
+import { WinterSnowOverlay } from './components/WinterSnowOverlay';
+import { ContributionCity3D } from './components/ContributionCity3D';
+import { SlidesPage } from './components/SlidesPage';
+import { ReposPage } from './components/ReposPage';
+import { PROFILE_DATA } from './data/profileData';
+import './styles/plasma-fusion.css';
 
 /**
- * Root App component orchestrating fixed hero curtain layout,
- * lazy-loaded interactive simulation, ambient glass theme, and scroll progress tracking.
+ * Multi-page 3D Fluid Plasma Fusion Portfolio & GitHub Hub for @shiva4040.
  */
 export function App() {
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [isPageLoaded, setIsPageLoaded] = useState(false);
-  const activeSection = useScrollSpy(SECTION_IDS, 160);
+  const [page, setPage] = useState('overview');
+  const [selectedRepo, setSelectedRepo] = useState(null);
+  const { user, repos } = PROFILE_DATA;
 
-  // Initialize scroll-triggered animations
-  useScrollReveal();
+  const openRepoPage = (repoName) => {
+    setSelectedRepo(repoName);
+    setPage('repos');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
-  // Trigger page-load transition on initial mount
-  useEffect(() => {
-    const timer = setTimeout(() => setIsPageLoaded(true), 40);
-    return () => clearTimeout(timer);
-  }, []);
-
-  // Smooth scroll reading progress bar
-  useEffect(() => {
-    let rafId = null;
-    const progressEl = document.getElementById('scroll-progress');
-
-    const handleScroll = () => {
-      if (rafId) return;
-      rafId = requestAnimationFrame(() => {
-        rafId = null;
-        if (!progressEl) return;
-        const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-        if (totalHeight > 0) {
-          const ratio = Math.min(1, Math.max(0, window.scrollY / totalHeight));
-          progressEl.style.transform = `scaleX(${ratio})`;
-        }
-      });
-    };
-
-    window.addEventListener('scroll', handleScroll, { passive: true });
-    return () => {
-      window.removeEventListener('scroll', handleScroll);
-      if (rafId) cancelAnimationFrame(rafId);
-    };
-  }, []);
+  const navigate = (nextPage) => {
+    setPage(nextPage);
+    if (nextPage !== 'repos') setSelectedRepo(null);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   return (
     <>
-      {/* Precision Custom Cursor */}
-      <CustomCursor />
+      <PlasmaCanvas3D />
+      <WinterSnowOverlay />
+      <div className="fusion-shell">
+        <header className="fusion-topbar">
+          <button type="button" className="fusion-brand" onClick={() => navigate('overview')}>
+            <span className="brand-orb" />
+            <span>SHIVA // PLASMA 3D</span>
+          </button>
 
-      {/* Top Reading Progress Bar */}
-      <div className="scroll-progress-bar" id="scroll-progress" aria-hidden="true" />
+          <nav className="fusion-nav-tabs" aria-label="Multi-page navigation">
+            <button
+              type="button"
+              className={`fusion-nav-tab ${page === 'overview' ? 'active' : ''}`}
+              onClick={() => navigate('overview')}
+            >
+              Overview
+            </button>
+            <button
+              type="button"
+              className={`fusion-nav-tab ${page === 'skyline' ? 'active' : ''}`}
+              onClick={() => navigate('skyline')}
+            >
+              3D Activity
+            </button>
+            <button
+              type="button"
+              className={`fusion-nav-tab ${page === 'repos' ? 'active' : ''}`}
+              onClick={() => {
+                setSelectedRepo(null);
+                navigate('repos');
+              }}
+            >
+              Repos ({repos.length})
+            </button>
+            <button
+              type="button"
+              className={`fusion-nav-tab ${page === 'slides' ? 'active' : ''}`}
+              onClick={() => navigate('slides')}
+            >
+              Slides (6)
+            </button>
+            <a
+              href="https://github.com/shiva4040"
+              target="_blank"
+              rel="noreferrer"
+              className="fusion-nav-tab"
+            >
+              GitHub ↗
+            </a>
+          </nav>
+        </header>
 
-      {/* Floating Header - Fixed Directly to Viewport */}
-      <Header
-        activeSection={activeSection}
-        isMobileMenuOpen={isMobileMenuOpen}
-        onToggleMobileMenu={() => setIsMobileMenuOpen((prev) => !prev)}
-      />
-
-      {/* Accessible Mobile Drawer */}
-      <MobileDrawer
-        isOpen={isMobileMenuOpen}
-        onClose={() => setIsMobileMenuOpen(false)}
-      />
-
-      <div className={`app-shell ${isPageLoaded ? 'page-loaded' : 'page-initializing'}`}>
         <main>
-          {/* Hero Section */}
-          <Hero />
+          {page === 'overview' && (
+            <>
+              <section className="fusion-box fusion-hero-box">
+                <div className="fusion-hero-grid">
+                  <div>
+                    <span className="fusion-tag">⚡ PLASMA FUSION // @{user.login}</span>
+                    <h1 className="fusion-hero-title">{user.name.toUpperCase()}</h1>
+                    <p className="fusion-sub">
+                      Applied AI Researcher &amp; Creative Systems Builder. Bridging affective computing,
+                      on-device ML, and heavy 3D fluid web experiences.
+                    </p>
+                    <div className="fusion-cta-row">
+                      <button
+                        type="button"
+                        className="fusion-btn fusion-btn-primary"
+                        onClick={() => navigate('slides')}
+                      >
+                        Launch 6-Slide Deck →
+                      </button>
+                      <button
+                        type="button"
+                        className="fusion-btn"
+                        onClick={() => navigate('repos')}
+                      >
+                        Browse All Repo Pages
+                      </button>
+                      <a
+                        href="https://www.gitskins.com/portfolio/shiva4040/build?template=ramen-shop"
+                        target="_blank"
+                        rel="noreferrer"
+                        className="fusion-btn fusion-btn-ghost"
+                      >
+                        3D Ramen Shop ↗
+                      </a>
+                    </div>
+                  </div>
 
-          {/* Subsequent Content Curtain scrolls smoothly under Floating Header */}
-          <div className="content-curtain">
-            {/* Ambient Glowing Orbs Background for Frosted Glass Theme */}
-            <div className="ambient-orbs-container" aria-hidden="true">
-              <div className="ambient-glow-orb orb-violet" />
-              <div className="ambient-glow-orb orb-cyan" />
-              <div className="ambient-glow-orb orb-indigo" />
-            </div>
+                  <div className="fusion-metrics-grid">
+                    <div className="metric-pod">
+                      <div className="metric-pod-label">CONTRIBUTIONS</div>
+                      <div className="metric-pod-val" style={{ color: '#67e8f9' }}>{user.totalContributions}</div>
+                    </div>
+                    <div className="metric-pod">
+                      <div className="metric-pod-label">PUBLIC REPOS</div>
+                      <div className="metric-pod-val" style={{ color: '#f472b6' }}>{user.publicRepos}</div>
+                    </div>
+                    <div className="metric-pod">
+                      <div className="metric-pod-label">COMMITS</div>
+                      <div className="metric-pod-val" style={{ color: '#5eead4' }}>{user.commits + user.privateContributions}</div>
+                    </div>
+                    <div className="metric-pod">
+                      <div className="metric-pod-label">FOLLOWERS</div>
+                      <div className="metric-pod-val" style={{ color: '#fde047' }}>{user.followers}</div>
+                    </div>
+                  </div>
+                </div>
+              </section>
 
-            <Research />
-            <Projects />
-            <About />
-            <Contact />
-          </div>
+              <ContributionCity3D />
+              <ReposPage selectedRepo={null} onSelectRepo={openRepoPage} onBackToHub={() => setSelectedRepo(null)} />
+              <SlidesPage onOpenRepo={openRepoPage} />
+            </>
+          )}
+
+          {page === 'skyline' && <ContributionCity3D />}
+
+          {page === 'repos' && (
+            <ReposPage
+              selectedRepo={selectedRepo}
+              onSelectRepo={openRepoPage}
+              onBackToHub={() => setSelectedRepo(null)}
+            />
+          )}
+
+          {page === 'slides' && <SlidesPage onOpenRepo={openRepoPage} />}
         </main>
-
-        <Footer />
       </div>
     </>
   );

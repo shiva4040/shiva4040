@@ -1,4 +1,4 @@
-name: Update 3D Fluid Profile SVGs
+name: Update 3D Fluid Profile SVGs & Multi-Page Docs
 
 on:
   schedule:
@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate 3D & fluid SVG assets
+      - name: Generate heavy 3D & fluid SVG assets
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
@@ -32,7 +32,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain assets/)" ]; then
             git add assets/
-            git commit -m "chore: refresh 3D contribution skyline and galaxy SVGs"
+            git commit -m "chore: refresh 3D plasma profile SVGs"
             git push
           else
             echo "No SVG changes to commit."
