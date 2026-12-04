@@ -564,15 +564,15 @@ def generate_repo_galaxy_svg(metrics: dict) -> str:
         )
         y_offset += 44
 
-    # Curated flagship repos for orbital star nodes
+    # Curated flagship repos for orbital star nodes (well-spaced angles to prevent label overlap)
     preferred = [
-        ("finAI", "#f1e05a", 75, -15, 7.5),
-        ("previewmacos", "#3572A5", 132, 34, 8.2),
-        ("AXION", "#38bdf8", 110, 128, 7.2),
-        ("Task-scheduling", "#A97BFF", 156, 198, 7.8),
-        ("Facelock", "#34d399", 92, 250, 6.8),
-        ("MoodifyAI", "#f472b6", 150, 308, 7.6),
-        ("MNIST-From-Scratch", "#fb923c", 122, -62, 6.5),
+        ("finAI", "#f1e05a", 92, 16, 7.5),
+        ("previewmacos", "#3572A5", 148, 56, 8.2),
+        ("AXION", "#38bdf8", 118, 138, 7.2),
+        ("Task-scheduling", "#A97BFF", 162, 196, 7.8),
+        ("Facelock", "#34d399", 96, 246, 6.8),
+        ("MoodifyAI", "#f472b6", 154, 294, 7.6),
+        ("MNIST-NumPy", "#fb923c", 136, -34, 6.8),
     ]
     cx, cy = 668, 212
     nodes_svg = []

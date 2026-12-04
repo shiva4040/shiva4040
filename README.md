@@ -50,16 +50,16 @@
 <summary><b>Explore Featured Repositories</b> (click to collapse)</summary>
 <br/>
 
-| System | Domain | Stack | Highlights |
-| :--- | :--- | :--- | :--- |
-| [**finAI**](https://github.com/shiva4040/finAI) | FinTech AI | `JavaScript` `React` `Vite` `Tailwind` | AI-powered financial management dashboard with Recharts analytics |
-| [**previewmacos**](https://github.com/shiva4040/previewmacos) | Native Desktop | `Python` `PyQt6` `PyMuPDF` | Fast cross-platform PDF & image viewer with signing, redaction & export |
-| [**AXION**](https://github.com/shiva4040/AXION) | AI & Systems | `Python` | Modular intelligent automation and agentic workflows |
-| [**Task-scheduling**](https://github.com/shiva4040/Task-scheduling) | Mobile Automation | `Kotlin` `Android` | Touchless task scheduling & automation built for Galaxy Tab A9 |
-| [**Facelock**](https://github.com/shiva4040/Facelock) | Computer Vision | `Python` `OpenCV` | Real-time facial recognition & biometric access control |
-| [**MoodifyAI**](https://github.com/shiva4040/MoodifyAI) | Affective Computing | `Python` `ML` `Web` | Facial emotion recognition → personalized music retrieval |
-| [**MNIST-From-Scratch-NumPy**](https://github.com/shiva4040/MNIST-From-Scratch-NumPy) | Deep Learning Math | `NumPy` | Digit recognizer built from first-principles matrix calculus (no PyTorch) |
-| [**password_manager_system**](https://github.com/shiva4040/password_manager_system) | Security & UX | `HTML` `JS` | Local encryption vault with memorability UX study (`★1`) |
+| System | Stack | Highlights |
+| :--- | :--- | :--- |
+| [**finAI**](https://github.com/shiva4040/finAI) | `React` `Vite` `Tailwind` | AI-powered financial management dashboard with Recharts analytics |
+| [**previewmacos**](https://github.com/shiva4040/previewmacos) | `Python` `PyQt6` `PyMuPDF` | Fast cross-platform PDF & image viewer with signing, redaction & export |
+| [**AXION**](https://github.com/shiva4040/AXION) | `Python` | Modular intelligent automation and agentic workflows |
+| [**Task-scheduling**](https://github.com/shiva4040/Task-scheduling) | `Kotlin` `Android` | Touchless task scheduling & automation built for Galaxy Tab A9 |
+| [**Facelock**](https://github.com/shiva4040/Facelock) | `Python` `OpenCV` | Real-time facial recognition & biometric access control |
+| [**MoodifyAI**](https://github.com/shiva4040/MoodifyAI) | `Python` `ML` `Web` | Facial emotion recognition → personalized music retrieval |
+| [**MNIST-From-Scratch-NumPy**](https://github.com/shiva4040/MNIST-From-Scratch-NumPy) | `NumPy` | Digit recognizer built from first-principles matrix calculus (no PyTorch) |
+| [**password_manager_system**](https://github.com/shiva4040/password_manager_system) | `HTML` `JS` | Local encryption vault with memorability UX study (`★1`) |
 
 </details>
 
