@@ -492,12 +492,12 @@ def generate_activity_3d_svg(metrics: dict) -> str:
     r_val = max(1, metrics["repos_created"] * 10)
     max_v = max(c_val, p_val, i_val, r_val, 100)
 
-    # Radar center (178, 198), radius 66 (keeps clear gap below heading)
-    rcx, rcy, max_r = 178.0, 198.0, 64.0
-    up = max(16.0, (c_val / max_v) * max_r)
-    right = max(14.0, (r_val / max_v) * max_r)
-    down = max(14.0, (p_val / max_v) * max_r)
-    left = max(14.0, (i_val / max_v) * max_r)
+    # Radar center (178, 210), radius 56 (clear separation below heading)
+    rcx, rcy, max_r = 178.0, 210.0, 56.0
+    up = max(14.0, (c_val / max_v) * max_r)
+    right = max(12.0, (r_val / max_v) * max_r)
+    down = max(12.0, (p_val / max_v) * max_r)
+    left = max(12.0, (i_val / max_v) * max_r)
 
     poly_pts = f"{rcx},{rcy - up:.1f} {rcx + right:.1f},{rcy} {rcx},{rcy + down:.1f} {rcx - left:.1f},{rcy}"
     poly_pts_pulse = f"{rcx},{rcy - up * 1.08:.1f} {rcx + right * 1.08:.1f},{rcy} {rcx},{rcy + down * 1.08:.1f} {rcx - left * 1.08:.1f},{rcy}"
@@ -598,15 +598,15 @@ def generate_activity_3d_svg(metrics: dict) -> str:
     <text x="48" y="82" fill="#f8fafc" font-family="'Segoe UI', sans-serif" font-size="19" font-weight="800">Commit &amp; Impact Radar</text>
 
     <!-- Radar Rings & Crosshair -->
-    <circle cx="{rcx}" cy="{rcy}" r="66" fill="none" stroke="#334155" stroke-width="1"/>
-    <circle cx="{rcx}" cy="{rcy}" r="42" fill="none" stroke="#334155" stroke-dasharray="3 4" stroke-width="1"/>
-    <circle cx="{rcx}" cy="{rcy}" r="20" fill="none" stroke="#334155" stroke-width="1"/>
-    <line x1="{rcx}" y1="{rcy - 72}" x2="{rcx}" y2="{rcy + 72}" stroke="#475569" stroke-width="1.2"/>
-    <line x1="{rcx - 72}" y1="{rcy}" x2="{rcx + 72}" y2="{rcy}" stroke="#475569" stroke-width="1.2"/>
+    <circle cx="{rcx}" cy="{rcy}" r="58" fill="none" stroke="#334155" stroke-width="1"/>
+    <circle cx="{rcx}" cy="{rcy}" r="38" fill="none" stroke="#334155" stroke-dasharray="3 4" stroke-width="1"/>
+    <circle cx="{rcx}" cy="{rcy}" r="18" fill="none" stroke="#334155" stroke-width="1"/>
+    <line x1="{rcx}" y1="{rcy - 62}" x2="{rcx}" y2="{rcy + 62}" stroke="#475569" stroke-width="1.2"/>
+    <line x1="{rcx - 62}" y1="{rcy}" x2="{rcx + 62}" y2="{rcy}" stroke="#475569" stroke-width="1.2"/>
 
     <!-- Rotating Radar Sweep Line -->
     <g class="radarSweep" style="transform-origin: {rcx}px {rcy}px;">
-      <line x1="{rcx}" y1="{rcy}" x2="{rcx}" y2="{rcy - 64}" stroke="#22d3ee" stroke-width="2" filter="url(#actGlow)"/>
+      <line x1="{rcx}" y1="{rcy}" x2="{rcx}" y2="{rcy - 56}" stroke="#22d3ee" stroke-width="2" filter="url(#actGlow)"/>
     </g>
 
     <!-- Breathing Live Activity Polygon -->
@@ -615,10 +615,10 @@ def generate_activity_3d_svg(metrics: dict) -> str:
     </polygon>
 
     <!-- Axis Labels -->
-    <text x="{rcx}" y="{rcy - 78}" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10" font-weight="700">COMMITS ({c_val})</text>
-    <text x="{rcx + 76}" y="{rcy + 4}" text-anchor="start" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOS ({metrics['repos_created']})</text>
-    <text x="{rcx}" y="{rcy + 88}" text-anchor="middle" fill="#5eead4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PRs ({metrics['prs']})</text>
-    <text x="{rcx - 76}" y="{rcy + 4}" text-anchor="end" fill="#fda4af" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ISSUES ({metrics['issues']})</text>
+    <text x="{rcx}" y="{rcy - 68}" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10" font-weight="700">COMMITS ({c_val})</text>
+    <text x="{rcx + 68}" y="{rcy + 4}" text-anchor="start" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">REPOS ({metrics['repos_created']})</text>
+    <text x="{rcx}" y="{rcy + 76}" text-anchor="middle" fill="#5eead4" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PRs ({metrics['prs']})</text>
+    <text x="{rcx - 68}" y="{rcy + 4}" text-anchor="end" fill="#fda4af" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ISSUES ({metrics['issues']})</text>
 
     <!-- Animated Fluid Pulse Waveform inside Activity Box -->
     <g transform="translate(46, 304)">
