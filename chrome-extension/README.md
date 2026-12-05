@@ -1,4 +1,4 @@
-# GitHub Plasma 3D Skin & Theme Center (`v2.4.0`)
+# GitHub Plasma 3D Skin & Theme Center (`v2.4.1`)
 
 Restores your full **`Plasma 3D (Yours)`** heavy-animated theme as the default experience while adding a **`Change Themes`** Theme Center in GitHub's menu bar and bottom-right dock with **7 completely distinct theme archetypes** and a **live Custom Theme Builder**.
 
@@ -32,7 +32,7 @@ Restores your full **`Plasma 3D (Yours)`** heavy-animated theme as the default e
 ---
 
 ## 📦 Install in Chrome / Edge / Brave (Free)
-1. Download [`github-plasma-3d-skin-v2.4.0.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.4.0.zip) and unzip it.
+1. Download [`github-plasma-3d-skin-v2.4.1.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.4.1.zip) and unzip it.
 2. Open `chrome://extensions` (or `edge://extensions`) and enable **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder.
 4. Refresh GitHub — your **Plasma 3D + Snow** look loads automatically, and you can switch or customize themes anytime via **`🎨 Change Themes`**!

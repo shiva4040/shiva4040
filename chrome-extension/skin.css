@@ -73,12 +73,65 @@ body.shiva-plasma-theme.theme-editorial .pinned-item-list-item .repo {
 
 /* Archetype: Retro Pop Zine (Sneakerbumb Cream, Canary Yellow, Coral Red & Royal Blue Neo-Brutalist) */
 body.shiva-plasma-theme.theme-pop-zine {
+  --bgColor-default: #f7f2e7 !important;
+  --bgColor-muted: #ffffff !important;
+  --bgColor-inset: #f0eadc !important;
+  --overlay-bgColor: #ffffff !important;
+  --color-canvas-overlay: #ffffff !important;
+  --control-bgColor-rest: #ffffff !important;
+  --control-bgColor-hover: #fef08a !important;
+  --control-bgColor-active: #facc15 !important;
+  --control-fgColor-rest: #111111 !important;
+  --fgColor-default: #111111 !important;
+  --fgColor-muted: #3f3f46 !important;
+  --borderColor-default: #111111 !important;
+  --borderColor-muted: rgba(17, 17, 17, 0.25) !important;
+
   background:
     linear-gradient(to right, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
     #f7f2e7 !important;
   background-size: 32px 32px !important;
   color: #111111 !important;
+}
+/* Fix ALL GitHub Popups, Menus, Dialogs, Dropdowns & Controls in Retro Pop Zine */
+body.shiva-plasma-theme.theme-pop-zine .Overlay,
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"],
+body.shiva-plasma-theme.theme-pop-zine [role="menu"],
+body.shiva-plasma-theme.theme-pop-zine [data-portal-root] > div,
+body.shiva-plasma-theme.theme-pop-zine .dropdown-menu,
+body.shiva-plasma-theme.theme-pop-zine .SelectMenu-modal,
+body.shiva-plasma-theme.theme-pop-zine .Popover-message,
+body.shiva-plasma-theme.theme-pop-zine .details-menu,
+body.shiva-plasma-theme.theme-pop-zine ul[role="menu"],
+body.shiva-plasma-theme.theme-pop-zine ul[role="listbox"] {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 2.5px solid #111111 !important;
+  border-radius: 10px !important;
+  box-shadow: 5px 5px 0 #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .Overlay *,
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"] *,
+body.shiva-plasma-theme.theme-pop-zine [role="menu"] *,
+body.shiva-plasma-theme.theme-pop-zine .dropdown-menu *,
+body.shiva-plasma-theme.theme-pop-zine .SelectMenu-modal *,
+body.shiva-plasma-theme.theme-pop-zine .Popover-message * {
+  color: #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine [role="menuitem"]:hover,
+body.shiva-plasma-theme.theme-pop-zine [role="option"]:hover,
+body.shiva-plasma-theme.theme-pop-zine .dropdown-item:hover,
+body.shiva-plasma-theme.theme-pop-zine .SelectMenu-item:hover {
+  background: #fef08a !important;
+  color: #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .btn,
+body.shiva-plasma-theme.theme-pop-zine button[data-component="IconButton"],
+body.shiva-plasma-theme.theme-pop-zine .AppHeader-button {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 2px solid #111111 !important;
 }
 body.shiva-plasma-theme.theme-pop-zine .AppHeader,
 body.shiva-plasma-theme.theme-pop-zine #repository-container-header,
