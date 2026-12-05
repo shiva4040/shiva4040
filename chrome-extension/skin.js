@@ -48,6 +48,26 @@
       tilt: true,
     },
     {
+      id: 'retro-amber',
+      name: 'Retro Amber Arcade',
+      cls: 'theme-retro-amber',
+      bg: '#110b02',
+      s1: '#160e03',
+      s2: '#1d1204',
+      a1: '#ffb000',
+      a2: '#ff6b35',
+      a3: '#33ff00',
+      text: '#fffbeb',
+      muted: '#fcd34d',
+      border: '#ffb000',
+      radius: '6px',
+      font: '"JetBrains Mono", "Courier New", monospace',
+      hfont: '"JetBrains Mono", "Courier New", monospace',
+      bg3d: false,
+      snow: false,
+      tilt: false,
+    },
+    {
       id: 'retro-crt',
       name: 'Retro CRT Matrix',
       cls: 'theme-crt',
@@ -213,7 +233,7 @@
     const t = activeTheme();
     const isOff = !customMode && t.id === 'native-github';
 
-    document.body.classList.remove('theme-arctic', 'theme-crt', 'theme-editorial', 'theme-linear');
+    document.body.classList.remove('theme-arctic', 'theme-crt', 'theme-editorial', 'theme-linear', 'theme-retro-amber');
     document.body.classList.toggle('shiva-plasma-theme', !isOff);
     if (isOff) return;
 

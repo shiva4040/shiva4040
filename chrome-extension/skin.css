@@ -71,6 +71,71 @@ body.shiva-plasma-theme.theme-editorial .pinned-item-list-item .repo {
   font-family: Georgia, "Times New Roman", serif !important;
 }
 
+/* Archetype: Retro Amber Arcade (Crisp Pixel-Bevel Boxes & Clean Retro Badges/Bubbles) */
+body.shiva-plasma-theme.theme-retro-amber {
+  background: radial-gradient(circle at 20% 15%, rgba(255, 176, 0, 0.1), transparent 40%), #110b02 !important;
+}
+body.shiva-plasma-theme.theme-retro-amber .pinned-item-list-item,
+body.shiva-plasma-theme.theme-retro-amber #user-repositories-list > ul > li,
+body.shiva-plasma-theme.theme-retro-amber .h-card,
+body.shiva-plasma-theme.theme-retro-amber .js-yearly-contributions .border,
+body.shiva-plasma-theme.theme-retro-amber .activity-overview-box,
+body.shiva-plasma-theme.theme-retro-amber .repository-content .Box,
+body.shiva-plasma-theme.theme-retro-amber .Layout-sidebar .BorderGrid-cell,
+body.shiva-plasma-theme.theme-retro-amber .shiva-injected-banner {
+  background: #160e03 !important;
+  border: 2px solid #ffb000 !important;
+  border-radius: 6px !important;
+  box-shadow: 4px 4px 0 rgba(255, 176, 0, 0.38) !important;
+  padding: 18px 20px !important;
+  animation: none !important;
+}
+body.shiva-plasma-theme.theme-retro-amber .pinned-item-list-item:hover,
+body.shiva-plasma-theme.theme-retro-amber #user-repositories-list > ul > li:hover {
+  transform: translate(-2px, -2px) !important;
+  box-shadow: 6px 6px 0 rgba(51, 255, 0, 0.45) !important;
+  border-color: #33ff00 !important;
+}
+body.shiva-plasma-theme.theme-retro-amber .h-card .p-name,
+body.shiva-plasma-theme.theme-retro-amber #user-repositories-list h3 a,
+body.shiva-plasma-theme.theme-retro-amber .pinned-item-list-item .repo {
+  background: none !important;
+  -webkit-text-fill-color: #ffb000 !important;
+  color: #ffb000 !important;
+  font-family: "JetBrains Mono", "Courier New", monospace !important;
+}
+body.shiva-plasma-theme.theme-retro-amber .Label,
+body.shiva-plasma-theme.theme-retro-amber .IssueLabel,
+body.shiva-plasma-theme.theme-retro-amber .Counter,
+body.shiva-plasma-theme.theme-retro-amber .topic-tag,
+body.shiva-plasma-theme.theme-retro-amber .shiva-hud-btn,
+body.shiva-plasma-theme.theme-retro-amber .ghstudio-menubar-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 2px 9px !important;
+  line-height: 1.4 !important;
+  border-radius: 6px !important;
+  border: 1.5px solid #ffb000 !important;
+  background: #221504 !important;
+  color: #ffe08a !important;
+  font-family: "JetBrains Mono", "Courier New", monospace !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  box-shadow: 2px 2px 0 rgba(255, 176, 0, 0.3) !important;
+}
+body.shiva-plasma-theme.theme-retro-amber .shiva-hud-btn.active {
+  border-color: #33ff00 !important;
+  color: #33ff00 !important;
+  box-shadow: 2px 2px 0 rgba(51, 255, 0, 0.35) !important;
+}
+body.shiva-plasma-theme.theme-retro-amber #shiva-plasma-bar {
+  background: #140c02 !important;
+  border: 2px solid #ffb000 !important;
+  border-radius: 10px !important;
+  box-shadow: 4px 4px 0 rgba(255, 176, 0, 0.35) !important;
+}
+
 /* Archetype: Retro CRT Terminal (Phosphor Green, 0px Sharp Corners, Scanlines) */
 body.shiva-plasma-theme.theme-crt::after {
   content: "";
