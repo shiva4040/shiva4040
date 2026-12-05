@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://shiva404.in/">
-  <img src="./assets/v2-hero-fusion.svg" alt="SHIVA — Heavy 3D Fluid Plasma Command Core" width="100%" />
+  <img src="./assets/v2-hero-fusion.svg?v=4" alt="SHIVA — Heavy 3D Fluid Plasma Command Core" width="100%" />
 </a>
 
 <br/>
@@ -22,7 +22,7 @@
 <!-- SECTION 01: CYBER-EMERALD IDENTITY & CHARACTER BOX -->
 <div align="center">
   <a href="https://shiva404.in/">
-    <img src="./assets/v2-identity-box.svg" alt="Identity Node — Cyber-AI Architect Box" width="100%" />
+    <img src="./assets/v2-identity-box.svg?v=4" alt="Identity Node — Cyber-AI Architect Box" width="100%" />
   </a>
 </div>
 
@@ -33,7 +33,7 @@
 <!-- SECTION 02: ANIMATED ACTIVITY OVERVIEW + 3D CONTRIBUTION SKYLINE BOX -->
 <div align="center">
   <a href="https://www.gitskins.com/readme-builder?username=shiva4040&theme=github-dark&template=contribution-city">
-    <img src="./assets/v2-activity-3d.svg" alt="Animated Activity Overview Radar and 3D Contribution City Skyline" width="100%" />
+    <img src="./assets/v2-activity-3d.svg?v=4" alt="Animated Activity Overview Radar and 3D Contribution City Skyline" width="100%" />
   </a>
 </div>
 
@@ -55,14 +55,14 @@
 <!-- SECTION 03: COSMIC REPO GALAXY & DEDICATED REPO PAGES -->
 <div align="center">
   <a href="./pages/repos.md">
-    <img src="./assets/v2-repo-galaxy.svg" alt="Cosmic Repo Galaxy and Language Fusion" width="100%" />
+    <img src="./assets/v2-repo-galaxy.svg?v=4" alt="Cosmic Repo Galaxy and Language Fusion" width="100%" />
   </a>
 </div>
 
 <!-- SECTION 03B: POPULAR REPOSITORIES & DEDICATED MULTI-PAGE HUB -->
 <div align="center">
   <a href="./pages/popular-repos.md">
-    <img src="./assets/v2-popular-repos-box.svg" alt="Popular Repositories and README-Explained Multi-Page Hub" width="100%" />
+    <img src="./assets/v2-popular-repos-box.svg?v=4" alt="Popular Repositories and README-Explained Multi-Page Hub" width="100%" />
   </a>
 
 <br/>
@@ -94,7 +94,7 @@
 <!-- SECTION 04: NEURAL RESEARCH LAB BOX -->
 <div align="center">
   <a href="./pages/research.md">
-    <img src="./assets/v2-research-box.svg" alt="Neural Matrix Lab — Three Core AI Research Tracks" width="100%" />
+    <img src="./assets/v2-research-box.svg?v=4" alt="Neural Matrix Lab — Three Core AI Research Tracks" width="100%" />
   </a>
 </div>
 
@@ -103,7 +103,7 @@
 <!-- SECTION 05: INTERACTIVE SLIDES DECK PORTAL -->
 <div align="center">
   <a href="./pages/slides.md">
-    <img src="./assets/v2-slides-portal.svg" alt="Interactive Architecture and Research Slides Deck" width="100%" />
+    <img src="./assets/v2-slides-portal.svg?v=4" alt="Interactive Architecture and Research Slides Deck" width="100%" />
   </a>
 </div>
 
@@ -118,6 +118,6 @@
 <!-- SECTION 06: FLUID FUSION WAVE FOOTER -->
 <div align="center">
   <a href="https://shiva404.in/">
-    <img src="./assets/v2-footer-ocean.svg" alt="Fluid Fusion Ocean Wave Footer" width="100%" />
+    <img src="./assets/v2-footer-ocean.svg?v=4" alt="Fluid Fusion Ocean Wave Footer" width="100%" />
   </a>
 </div>
