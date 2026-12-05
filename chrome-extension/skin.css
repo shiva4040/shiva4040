@@ -1,413 +1,441 @@
-/* GitHub Plasma 3D Skin v2.0.0 — Heavy-Loaded 3D Animations + WinterIsComing Box Snow & Fairy Lights */
+/* GitHub Theme Studio Pro v2.1.0 — Refined Developer Aesthetic, Curated Templates & Custom Theme Builder */
 
-body.shiva-plasma-theme {
-  --sp-accent1: #22d3ee;
-  --sp-accent2: #ec4899;
-  --sp-accent3: #8b5cf6;
-  --sp-glass: linear-gradient(145deg, rgba(8, 13, 32, 0.88), rgba(16, 10, 34, 0.84));
+body.ghstudio-active {
+  --gs-bg: #09090b;
+  --gs-surface: #111115;
+  --gs-surface-hover: #18181f;
+  --gs-border: rgba(255, 255, 255, 0.1);
+  --gs-border-hover: rgba(99, 102, 241, 0.55);
+  --gs-accent: #6366f1;
+  --gs-accent2: #22d3ee;
+  --gs-text: #f4f4f5;
+  --gs-muted: #a1a1aa;
+  --gs-radius: 14px;
+  --gs-font: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  --gs-heading-font: "Space Grotesk", "Inter", -apple-system, sans-serif;
 
-  --bgColor-default: #050814 !important;
-  --bgColor-muted: rgba(10, 15, 34, 0.86) !important;
-  --bgColor-inset: rgba(4, 7, 18, 0.9) !important;
-  --color-canvas-default: #050814 !important;
-  --color-canvas-subtle: rgba(10, 15, 34, 0.86) !important;
-  --color-canvas-inset: rgba(4, 7, 18, 0.9) !important;
-  --borderColor-default: rgba(56, 189, 248, 0.34) !important;
-  --borderColor-muted: rgba(139, 92, 246, 0.26) !important;
-  --color-border-default: rgba(56, 189, 248, 0.34) !important;
-  --color-border-muted: rgba(139, 92, 246, 0.26) !important;
-  --color-accent-fg: var(--sp-accent1) !important;
-  --fgColor-accent: var(--sp-accent1) !important;
+  --bgColor-default: var(--gs-bg) !important;
+  --bgColor-muted: var(--gs-surface) !important;
+  --bgColor-inset: var(--gs-bg) !important;
+  --color-canvas-default: var(--gs-bg) !important;
+  --color-canvas-subtle: var(--gs-surface) !important;
+  --color-canvas-inset: var(--gs-bg) !important;
+  --borderColor-default: var(--gs-border) !important;
+  --borderColor-muted: var(--gs-border) !important;
+  --color-border-default: var(--gs-border) !important;
+  --color-border-muted: var(--gs-border) !important;
+  --fgColor-default: var(--gs-text) !important;
+  --color-fg-default: var(--gs-text) !important;
+  --fgColor-muted: var(--gs-muted) !important;
+  --color-fg-muted: var(--gs-muted) !important;
+  --color-accent-fg: var(--gs-accent) !important;
+  --fgColor-accent: var(--gs-accent) !important;
 
-  background:
-    radial-gradient(circle at 14% 10%, color-mix(in srgb, var(--sp-accent1) 20%, transparent), transparent 38%),
-    radial-gradient(circle at 86% 18%, color-mix(in srgb, var(--sp-accent2) 18%, transparent), transparent 40%),
-    radial-gradient(circle at 50% 86%, color-mix(in srgb, var(--sp-accent3) 20%, transparent), transparent 42%),
-    #03050d !important;
+  background: var(--gs-bg) !important;
+  color: var(--gs-text) !important;
+  font-family: var(--gs-font) !important;
 }
 
-@keyframes plasmaBorderGlow {
-  0%, 100% {
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.48), 0 0 22px color-mix(in srgb, var(--sp-accent1) 30%, transparent);
-    border-color: color-mix(in srgb, var(--sp-accent1) 62%, transparent);
-  }
-  50% {
-    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.54), 0 0 30px color-mix(in srgb, var(--sp-accent2) 36%, transparent);
-    border-color: color-mix(in srgb, var(--sp-accent2) 68%, transparent);
-  }
-}
-
-@keyframes tilePulse {
-  0%, 100% { opacity: 0.82; filter: brightness(1); transform: scale(1); }
-  50% { opacity: 1; filter: brightness(1.4); transform: scale(1.08); }
-}
-
-@keyframes shimmerSweep {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-/* Keep GitHub main layout above the fixed 3D plasma background canvas */
-body.shiva-plasma-theme .application-main,
-body.shiva-plasma-theme header,
-body.shiva-plasma-theme footer {
+body.ghstudio-active .application-main,
+body.ghstudio-active header,
+body.ghstudio-active footer {
   position: relative;
   z-index: 2;
 }
 
-/* Injected Animated Section Plasma Banner */
-.shiva-injected-banner {
-  width: 100%;
-  margin-bottom: 18px;
-  border-radius: 22px;
-  overflow: hidden;
-  border: 1.8px solid color-mix(in srgb, var(--sp-accent1) 58%, transparent);
-  animation: plasmaBorderGlow 4s ease-in-out infinite;
+/* Header & Tabs */
+body.ghstudio-active .AppHeader,
+body.ghstudio-active #repository-container-header,
+body.ghstudio-active .pagehead {
+  background: color-mix(in srgb, var(--gs-bg) 86%, transparent) !important;
+  backdrop-filter: blur(16px) saturate(150%) !important;
+  border-bottom: 1px solid var(--gs-border) !important;
 }
 
-.shiva-injected-banner svg {
-  display: block;
-  width: 100%;
-  height: auto;
+body.ghstudio-active .UnderlineNav-item.selected,
+body.ghstudio-active .UnderlineNav-item[aria-current="page"] {
+  border-bottom-color: var(--gs-accent) !important;
+  color: var(--gs-text) !important;
+  font-weight: 600 !important;
 }
 
-/* Header, Navigation & Footer */
-body.shiva-plasma-theme .AppHeader,
-body.shiva-plasma-theme #repository-container-header,
-body.shiva-plasma-theme .pagehead {
-  background: rgba(6, 9, 22, 0.84) !important;
-  backdrop-filter: blur(18px) saturate(165%) !important;
-  border-bottom: 1.5px solid color-mix(in srgb, var(--sp-accent1) 36%, transparent) !important;
+/* Clean Menu Bar Trigger Button */
+.ghstudio-menubar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 8px;
+  border: 1px solid var(--gs-border, rgba(255, 255, 255, 0.14));
+  background: var(--gs-surface, rgba(24, 24, 30, 0.85));
+  color: var(--gs-text, #f4f4f5);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.18s ease;
 }
 
-body.shiva-plasma-theme .UnderlineNav-item.selected,
-body.shiva-plasma-theme .UnderlineNav-item[aria-current="page"] {
-  border-bottom-color: var(--sp-accent1) !important;
-  color: var(--sp-accent1) !important;
-  font-weight: 800 !important;
+.ghstudio-menubar-btn:hover {
+  border-color: var(--gs-accent, #6366f1);
+  transform: translateY(-1px);
 }
 
-body.shiva-plasma-theme footer.footer {
-  margin-top: 32px !important;
-  padding: 20px 24px !important;
-  border-radius: 22px !important;
-  background: var(--sp-glass) !important;
-  border: 1.5px solid rgba(56, 189, 248, 0.36) !important;
-  animation: plasmaBorderGlow 5.5s ease-in-out infinite !important;
+.ghstudio-swatch-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gs-accent, #6366f1), var(--gs-accent2, #22d3ee));
 }
 
-/* Left Profile Sidebar */
-body.shiva-plasma-theme .h-card {
-  background: var(--sp-glass) !important;
-  border: 1.8px solid rgba(56, 189, 248, 0.45) !important;
-  border-radius: 24px !important;
+/* Left Sidebar Card */
+body.ghstudio-active .h-card {
+  background: var(--gs-surface) !important;
+  border: 1px solid var(--gs-border) !important;
+  border-radius: var(--gs-radius) !important;
   padding: 20px !important;
-  animation: plasmaBorderGlow 5s ease-in-out infinite !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18) !important;
 }
 
-body.shiva-plasma-theme .h-card .avatar-user {
-  border: 2.5px solid var(--sp-accent1) !important;
-  box-shadow: 0 0 32px color-mix(in srgb, var(--sp-accent1) 52%, transparent), 0 0 56px color-mix(in srgb, var(--sp-accent2) 28%, transparent) !important;
+body.ghstudio-active .h-card .avatar-user {
+  border: 2px solid var(--gs-border) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25) !important;
 }
 
-body.shiva-plasma-theme .h-card .p-name {
-  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
-  font-weight: 800 !important;
-  background: linear-gradient(90deg, #ffffff, var(--sp-accent1), var(--sp-accent2), #fde047);
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent !important;
-  animation: shimmerSweep 4s linear infinite;
+body.ghstudio-active .h-card .p-name,
+body.ghstudio-active #user-repositories-list h3 a,
+body.ghstudio-active #repository-container-header strong a {
+  font-family: var(--gs-heading-font) !important;
+  color: var(--gs-text) !important;
+  letter-spacing: -0.01em;
 }
 
-/* Overview: Profile README, Popular/Pinned, Contribution Graph & Activity Timeline */
-body.shiva-plasma-theme .profile-readme,
-body.shiva-plasma-theme .Layout-main .Box.mt-4 {
-  background: rgba(6, 10, 24, 0.78) !important;
-  border: 1.6px solid rgba(56, 189, 248, 0.38) !important;
-  border-radius: 22px !important;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.48) !important;
+/* Overview, Popular/Pinned Cards, Contribution Graph & Timeline */
+body.ghstudio-active .profile-readme,
+body.ghstudio-active .Layout-main .Box.mt-4,
+body.ghstudio-active .js-yearly-contributions .border,
+body.ghstudio-active .graph-before-activity-overview,
+body.ghstudio-active .activity-overview-box,
+body.ghstudio-active .contribution-activity-listing,
+body.ghstudio-active .blankslate,
+body.ghstudio-active .Box--spacious,
+body.ghstudio-active footer.footer {
+  background: var(--gs-surface) !important;
+  border: 1px solid var(--gs-border) !important;
+  border-radius: var(--gs-radius) !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
 }
 
-body.shiva-plasma-theme .pinned-item-list-item,
-body.shiva-plasma-theme .js-pinned-items-reorder-list > li > div {
-  background: var(--sp-glass) !important;
-  border: 1.6px solid rgba(34, 211, 238, 0.52) !important;
-  border-radius: 18px !important;
-  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease !important;
-  animation: plasmaBorderGlow 4.5s ease-in-out infinite !important;
-}
-
-body.shiva-plasma-theme .pinned-item-list-item .repo {
-  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
-  font-weight: 800 !important;
-  font-size: 16px !important;
-  background: linear-gradient(90deg, var(--sp-accent1), var(--sp-accent2));
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent !important;
-  animation: shimmerSweep 4.5s linear infinite;
-}
-
-body.shiva-plasma-theme .js-yearly-contributions .border,
-body.shiva-plasma-theme .graph-before-activity-overview {
-  background: linear-gradient(155deg, rgba(5, 8, 22, 0.94), rgba(12, 18, 42, 0.9)) !important;
-  border: 1.8px solid rgba(45, 212, 191, 0.55) !important;
-  border-radius: 22px !important;
+body.ghstudio-active .js-yearly-contributions .border,
+body.ghstudio-active .graph-before-activity-overview,
+body.ghstudio-active .activity-overview-box,
+body.ghstudio-active .contribution-activity-listing,
+body.ghstudio-active footer.footer {
   padding: 18px !important;
-  animation: plasmaBorderGlow 5s ease-in-out infinite !important;
 }
 
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="1"] { fill: #0d9488 !important; background-color: #0d9488 !important; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="2"] { fill: #22d3ee !important; background-color: #22d3ee !important; animation: tilePulse 2.4s ease-in-out infinite; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="3"] { fill: #a855f7 !important; background-color: #a855f7 !important; animation: tilePulse 2s ease-in-out infinite; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="4"] { fill: #f472b6 !important; background-color: #f472b6 !important; animation: tilePulse 1.5s ease-in-out infinite; }
-
-body.shiva-plasma-theme .activity-overview-box,
-body.shiva-plasma-theme .contribution-activity-listing {
-  background: var(--sp-glass) !important;
-  border: 1.6px solid rgba(168, 85, 247, 0.5) !important;
-  border-radius: 18px !important;
-  padding: 16px !important;
-  margin-bottom: 14px !important;
-  animation: plasmaBorderGlow 5.2s ease-in-out infinite !important;
+/* Cards with Restrained Pro Hover Lift */
+body.ghstudio-active .pinned-item-list-item,
+body.ghstudio-active .js-pinned-items-reorder-list > li > div,
+body.ghstudio-active #user-repositories-list > ul > li,
+body.ghstudio-active .col-12.d-block.width-full.py-4.border-bottom {
+  background: var(--gs-surface) !important;
+  border: 1px solid var(--gs-border) !important;
+  border-radius: var(--gs-radius) !important;
+  transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease !important;
 }
 
-body.shiva-plasma-theme .js-year-link.selected {
-  background: linear-gradient(135deg, var(--sp-accent1), var(--sp-accent3)) !important;
-  color: #03050d !important;
-  font-weight: 800 !important;
-  border-radius: 10px !important;
+body.ghstudio-active .pinned-item-list-item:hover,
+body.ghstudio-active #user-repositories-list > ul > li:hover,
+body.ghstudio-active .col-12.d-block.width-full.py-4.border-bottom:hover {
+  transform: translateY(-2px);
+  background: var(--gs-surface-hover) !important;
+  border-color: var(--gs-border-hover) !important;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16) !important;
 }
 
-/* Repositories Tab (?tab=repositories) -> 2-Column Animated Bento Grid */
-body.shiva-plasma-theme #your-repos-filter,
-body.shiva-plasma-theme .subnav-search-input {
-  background: rgba(7, 11, 24, 0.92) !important;
-  border: 1.5px solid rgba(34, 211, 238, 0.45) !important;
-  border-radius: 12px !important;
-  color: #f8fafc !important;
-}
-
-body.shiva-plasma-theme #user-repositories-list > ul {
+/* Repositories Tab Clean 2-Column Bento Grid */
+body.ghstudio-active #user-repositories-list > ul {
   display: grid !important;
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)) !important;
-  gap: 16px !important;
+  gap: 14px !important;
 }
 
-body.shiva-plasma-theme #user-repositories-list > ul > li,
-body.shiva-plasma-theme #user-repositories-list li.public,
-body.shiva-plasma-theme #user-repositories-list li.source,
-body.shiva-plasma-theme .col-12.d-block.width-full.py-4.border-bottom {
+body.ghstudio-active #user-repositories-list > ul > li {
   width: 100% !important;
+  padding: 18px 20px !important;
+  margin: 0 !important;
   display: flex !important;
   flex-direction: column !important;
   justify-content: space-between !important;
-  background: var(--sp-glass) !important;
-  border: 1.6px solid rgba(56, 189, 248, 0.45) !important;
-  border-radius: 20px !important;
-  padding: 20px !important;
-  margin: 0 !important;
-  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease !important;
-  animation: plasmaBorderGlow 5s ease-in-out infinite !important;
 }
 
-body.shiva-plasma-theme #user-repositories-list h3 a,
-body.shiva-plasma-theme .col-12 h3 a {
-  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
-  font-weight: 800 !important;
-  font-size: 19px !important;
-  background: linear-gradient(90deg, var(--sp-accent1), var(--sp-accent3), var(--sp-accent2));
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent !important;
-  animation: shimmerSweep 5s linear infinite;
+body.ghstudio-active #your-repos-filter,
+body.ghstudio-active .subnav-search-input {
+  background: var(--gs-surface) !important;
+  border: 1px solid var(--gs-border) !important;
+  border-radius: 10px !important;
+  color: var(--gs-text) !important;
 }
 
-/* Projects, Packages, Blankslates & Stars */
-body.shiva-plasma-theme .blankslate,
-body.shiva-plasma-theme .Box--spacious,
-body.shiva-plasma-theme .projects-card {
-  background: var(--sp-glass) !important;
-  border: 1.6px solid rgba(168, 85, 247, 0.5) !important;
-  border-radius: 22px !important;
-  padding: 28px !important;
-  animation: plasmaBorderGlow 4.8s ease-in-out infinite !important;
+/* Contribution Graph Accent Mapping */
+body.ghstudio-active .ContributionCalendar-day[data-level="1"] { fill: color-mix(in srgb, var(--gs-accent) 28%, var(--gs-surface)) !important; }
+body.ghstudio-active .ContributionCalendar-day[data-level="2"] { fill: color-mix(in srgb, var(--gs-accent) 52%, var(--gs-surface)) !important; }
+body.ghstudio-active .ContributionCalendar-day[data-level="3"] { fill: color-mix(in srgb, var(--gs-accent) 78%, var(--gs-surface)) !important; }
+body.ghstudio-active .ContributionCalendar-day[data-level="4"] { fill: var(--gs-accent) !important; }
+
+body.ghstudio-active .js-year-link.selected {
+  background: var(--gs-accent) !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
 }
 
 /* Deep Inside Every Repository */
-body.shiva-plasma-theme #repository-container-header strong a {
-  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
-  font-weight: 800 !important;
-  background: linear-gradient(90deg, var(--sp-accent1), var(--sp-accent2));
-  background-size: 200% auto;
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent !important;
-  animation: shimmerSweep 4.5s linear infinite;
+body.ghstudio-active .repository-content .Box,
+body.ghstudio-active .repository-content .Box-header,
+body.ghstudio-active .Layout-sidebar .BorderGrid-cell,
+body.ghstudio-active [data-testid="latest-commit"],
+body.ghstudio-active [data-testid="repos-file-tree-container"],
+body.ghstudio-active .react-code-view-header,
+body.ghstudio-active .react-blob-header-edit-and-raw-actions,
+body.ghstudio-active .js-navigation-container,
+body.ghstudio-active .timeline-comment,
+body.ghstudio-active .file,
+body.ghstudio-active .SideNav,
+body.ghstudio-active .menu,
+body.ghstudio-active .Subhead {
+  background: var(--gs-surface) !important;
+  border-color: var(--gs-border) !important;
 }
 
-body.shiva-plasma-theme .repository-content .Box,
-body.shiva-plasma-theme .repository-content .Box-header,
-body.shiva-plasma-theme .Layout-sidebar .BorderGrid-cell,
-body.shiva-plasma-theme [data-testid="latest-commit"],
-body.shiva-plasma-theme [data-testid="repos-file-tree-container"],
-body.shiva-plasma-theme .react-code-view-header,
-body.shiva-plasma-theme .react-blob-header-edit-and-raw-actions,
-body.shiva-plasma-theme .js-navigation-container,
-body.shiva-plasma-theme .timeline-comment,
-body.shiva-plasma-theme .file,
-body.shiva-plasma-theme .SideNav,
-body.shiva-plasma-theme .menu,
-body.shiva-plasma-theme .Subhead {
-  background: rgba(7, 11, 26, 0.88) !important;
-  border-color: rgba(56, 189, 248, 0.36) !important;
-}
-
-body.shiva-plasma-theme .repository-content .Box,
-body.shiva-plasma-theme .Layout-sidebar .BorderGrid-cell,
-body.shiva-plasma-theme .timeline-comment,
-body.shiva-plasma-theme .file,
-body.shiva-plasma-theme .SideNav,
-body.shiva-plasma-theme .menu {
-  border: 1.6px solid rgba(56, 189, 248, 0.4) !important;
-  border-radius: 18px !important;
+body.ghstudio-active .repository-content .Box,
+body.ghstudio-active .Layout-sidebar .BorderGrid-cell,
+body.ghstudio-active .timeline-comment,
+body.ghstudio-active .file,
+body.ghstudio-active .SideNav,
+body.ghstudio-active .menu {
+  border: 1px solid var(--gs-border) !important;
+  border-radius: var(--gs-radius) !important;
   overflow: hidden !important;
   margin-bottom: 14px !important;
-  animation: plasmaBorderGlow 5.8s ease-in-out infinite !important;
 }
 
-body.shiva-plasma-theme .Layout-sidebar .BorderGrid-cell { padding: 18px !important; }
+body.ghstudio-active .Layout-sidebar .BorderGrid-cell { padding: 18px !important; }
 
-body.shiva-plasma-theme .react-code-lines,
-body.shiva-plasma-theme .blob-wrapper,
-body.shiva-plasma-theme .js-file-line-container,
-body.shiva-plasma-theme .react-code-file-contents {
-  background: rgba(3, 6, 16, 0.94) !important;
+body.ghstudio-active .react-code-lines,
+body.ghstudio-active .blob-wrapper,
+body.ghstudio-active .js-file-line-container,
+body.ghstudio-active .react-code-file-contents {
+  background: var(--gs-bg) !important;
 }
 
-body.shiva-plasma-theme .react-line-number,
-body.shiva-plasma-theme .blob-num {
-  color: rgba(103, 232, 249, 0.58) !important;
-  border-right: 1px solid rgba(56, 189, 248, 0.18) !important;
+body.ghstudio-active tr.react-directory-row,
+body.ghstudio-active .Box-row,
+body.ghstudio-active .ActionListItem {
+  transition: background-color 0.14s ease !important;
 }
 
-body.shiva-plasma-theme tr.react-directory-row,
-body.shiva-plasma-theme .Box-row,
-body.shiva-plasma-theme .ActionListItem {
-  transition: background-color 0.18s ease, transform 0.18s ease !important;
+body.ghstudio-active tr.react-directory-row:hover,
+body.ghstudio-active .Box-row:hover,
+body.ghstudio-active .ActionListItem:hover {
+  background: var(--gs-surface-hover) !important;
 }
 
-body.shiva-plasma-theme tr.react-directory-row:hover,
-body.shiva-plasma-theme .Box-row:hover,
-body.shiva-plasma-theme .ActionListItem:hover {
-  background: color-mix(in srgb, var(--sp-accent1) 14%, transparent) !important;
-}
-
-body.shiva-plasma-theme .repository-content article.markdown-body,
-body.shiva-plasma-theme .comment-body {
-  background: rgba(5, 8, 20, 0.76) !important;
-  border-radius: 16px !important;
+body.ghstudio-active .repository-content article.markdown-body,
+body.ghstudio-active .comment-body {
+  background: var(--gs-surface) !important;
+  color: var(--gs-text) !important;
   padding: 24px !important;
 }
 
-body.shiva-plasma-theme .repository-content article.markdown-body h1,
-body.shiva-plasma-theme .repository-content article.markdown-body h2 {
-  border-bottom-color: rgba(56, 189, 248, 0.25) !important;
-  color: var(--sp-accent1) !important;
+/* Subtle Clean Section Strip */
+.ghstudio-section-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  border-radius: var(--gs-radius, 14px);
+  background: var(--gs-surface, #111115);
+  border: 1px solid var(--gs-border, rgba(255, 255, 255, 0.1));
 }
 
-body.shiva-plasma-theme .btn-primary,
-body.shiva-plasma-theme [data-variant="primary"] {
-  background: linear-gradient(135deg, var(--sp-accent1), var(--sp-accent3)) !important;
-  border-color: rgba(103, 232, 249, 0.55) !important;
-  color: #03050d !important;
-  font-weight: 800 !important;
+.ghstudio-strip-tag {
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--gs-accent, #6366f1);
+  letter-spacing: 0.06em;
 }
 
-/* Canvases & Floating Control HUD */
-#shiva-bg-canvas {
+.ghstudio-strip-title {
+  font-family: var(--gs-heading-font, sans-serif);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gs-text, #f4f4f5);
+  margin: 2px 0 0;
+}
+
+/* Theme Studio Drawer Panel */
+#ghstudio-dock {
   position: fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 1;
+  right: 18px;
+  bottom: 18px;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
 }
 
+#ghstudio-panel {
+  width: 340px;
+  max-height: 78vh;
+  overflow-y: auto;
+  padding: 16px;
+  border-radius: 16px;
+  background: rgba(13, 13, 18, 0.96);
+  backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.55);
+  color: #f4f4f5;
+  display: none;
+  gap: 14px;
+}
+
+#ghstudio-panel.open {
+  display: grid;
+}
+
+.ghstudio-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  padding-bottom: 10px;
+}
+
+.ghstudio-panel-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.ghstudio-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #a1a1aa;
+  margin-bottom: 8px;
+}
+
+.ghstudio-templates-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.ghstudio-tpl-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+  color: #e4e4e7;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.ghstudio-tpl-card:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.ghstudio-tpl-card.active {
+  border-color: #6366f1;
+  background: rgba(99, 102, 241, 0.16);
+  color: #ffffff;
+}
+
+.ghstudio-tpl-swatch {
+  width: 18px;
+  height: 18px;
+  border-radius: 6px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.ghstudio-custom-grid {
+  display: grid;
+  gap: 8px;
+  padding: 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ghstudio-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #d4d4d8;
+}
+
+.ghstudio-select {
+  background: #18181f;
+  color: #f4f4f5;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 11.5px;
+}
+
+.ghstudio-pill-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(13, 13, 18, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+.ghstudio-btn {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.05);
+  color: #f4f4f5;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ghstudio-btn.active {
+  border-color: #6366f1;
+  background: rgba(99, 102, 241, 0.22);
+}
+
+#shiva-bg-canvas,
 #shiva-snow-canvas {
   position: fixed;
   inset: 0;
   width: 100vw;
   height: 100vh;
   pointer-events: none;
-  z-index: 9998;
 }
 
-#shiva-plasma-dock {
-  position: fixed;
-  right: 18px;
-  bottom: 18px;
-  z-index: 9999;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-  gap: 8px;
-  font-family: ui-monospace, SFMono-Regular, monospace;
-}
-
-#shiva-plasma-panel {
-  width: 264px;
-  padding: 14px;
-  border-radius: 18px;
-  background: rgba(5, 8, 22, 0.94);
-  backdrop-filter: blur(18px);
-  border: 1.6px solid rgba(34, 211, 238, 0.55);
-  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
-  display: grid;
-  gap: 9px;
-  font-size: 11.5px;
-  color: #e0f2fe;
-}
-
-#shiva-plasma-panel label {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-}
-
-#shiva-plasma-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 12px;
-  border-radius: 999px;
-  background: rgba(5, 8, 22, 0.92);
-  backdrop-filter: blur(16px);
-  border: 1.6px solid rgba(34, 211, 238, 0.6);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
-  font-size: 11px;
-  color: #e0f2fe;
-}
-
-.shiva-hud-btn {
-  border: 1px solid rgba(148, 163, 184, 0.3);
-  background: rgba(15, 23, 42, 0.78);
-  color: #e0f2fe;
-  border-radius: 999px;
-  padding: 4px 10px;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.shiva-hud-btn.active {
-  border-color: #22d3ee;
-  background: rgba(34, 211, 238, 0.24);
-  color: #67e8f9;
-}
+#shiva-bg-canvas { z-index: 1; }
+#shiva-snow-canvas { z-index: 99990; }
