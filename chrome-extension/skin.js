@@ -1,4 +1,4 @@
-// GitHub Plasma 3D Skin & Theme Center v2.4.4
+// GitHub Plasma 3D Skin & Theme Center v2.5.0
 // Default: Restored v2.0.0 Plasma 3D + WinterIsComing Box Snow, plus Change Themes Menu Bar Studio with 7 Distinct Archetypes
 (() => {
   const BOX_SELECTOR =
@@ -485,9 +485,15 @@
     btn.id = 'ghstudio-menubar-btn';
     btn.type = 'button';
     btn.className = 'ghstudio-menubar-btn';
-    btn.innerHTML = `<span class="ghstudio-swatch-dot"></span><span>Change Themes</span>`;
+    btn.innerHTML = `<span class="ghstudio-swatch-dot"></span><span>Themes</span>`;
     btn.addEventListener('click', () => {
-      document.getElementById('shiva-theme-panel')?.classList.toggle('open');
+      const panel = document.getElementById('shiva-theme-panel');
+      const dock = document.getElementById('shiva-plasma-dock');
+      if (!panel) return;
+      panel.classList.toggle('open');
+      const isOpen = panel.classList.contains('open');
+      dock?.classList.toggle('open', isOpen);
+      dock?.querySelector('.sp-dock-themes')?.classList.toggle('active', isOpen);
     });
     target.prepend(btn);
   };
@@ -534,58 +540,78 @@
     const tplMarkup = THEMES.map(
       (t) => `
       <button type="button" class="sp-tpl-card ${!customMode && themeId === t.id ? 'active' : ''}" data-tpl="${t.id}">
-        <span class="sp-tpl-swatch" style="background:${t.id === 'native-github' ? '#30363d' : `linear-gradient(135deg,${t.bg || '#111'} 45%,${t.a1})`}"></span>
+        <span class="sp-tpl-swatch" style="background:${t.id === 'native-github' ? '#d4d4d8' : `linear-gradient(135deg,${t.bg || '#111'} 50%,${t.a1} 50%)`}"></span>
         <span>${t.name}</span>
       </button>`
     ).join('');
 
     panel.innerHTML = `
-      <div class="sp-row" style="border-bottom:1px solid rgba(148,163,184,0.2);padding-bottom:8px;">
-        <span style="font-weight:800;color:#67e8f9;">🎨 Theme Center · Change Themes</span>
-        <button type="button" class="shiva-hud-btn" id="sp-close">✕</button>
+      <div class="sp-header">
+        <div class="sp-brand">
+          <span class="sp-reg-mark" aria-hidden="true"></span>
+          <span class="sp-title">THEME STUDIO</span>
+          <span class="sp-rev">ED. 2.5</span>
+        </div>
+        <button type="button" class="sp-close-btn" id="sp-close" aria-label="Close Studio">×</button>
       </div>
 
-      <div>
-        <div class="sp-sec-label">Theme Archetypes (Pick Any Style)</div>
-        <div class="sp-tpl-grid">${tplMarkup}</div>
+      <div class="sp-tabs" role="tablist">
+        <button type="button" class="sp-tab active" data-tab="presets">01 · Presets</button>
+        <button type="button" class="sp-tab" data-tab="custom">02 · Custom</button>
+        <button type="button" class="sp-tab" data-tab="fx">03 · FX &amp; Snow</button>
       </div>
 
-      <div class="sp-box">
-        <div class="sp-sec-label" style="margin:0;">Custom Theme Builder</div>
-        <label class="sp-row"><span>Background</span><input type="color" id="sp-c-bg" value="${customBg}"></label>
-        <label class="sp-row"><span>Card Surface</span><input type="color" id="sp-c-surf" value="${customSurf}"></label>
-        <label class="sp-row"><span>Primary Accent</span><input type="color" id="sp-c-acc" value="${customAcc}"></label>
-        <label class="sp-row"><span>Secondary Accent</span><input type="color" id="sp-c-acc2" value="${customAcc2}"></label>
-        <label class="sp-row">
-          <span>Font Style</span>
-          <select id="sp-c-font" class="sp-select">
-            <option value="display" ${customFont === 'display' ? 'selected' : ''}>Space Grotesk</option>
-            <option value="sans" ${customFont === 'sans' ? 'selected' : ''}>Clean Sans</option>
-            <option value="serif" ${customFont === 'serif' ? 'selected' : ''}>Editorial Serif</option>
-            <option value="mono" ${customFont === 'mono' ? 'selected' : ''}>JetBrains Mono</option>
-          </select>
-        </label>
-        <label class="sp-row">
-          <span>Card Corners</span>
-          <select id="sp-c-rad" class="sp-select">
-            <option value="2px" ${customRadius === '2px' ? 'selected' : ''}>Sharp Terminal (2px)</option>
-            <option value="12px" ${customRadius === '12px' ? 'selected' : ''}>Balanced (12px)</option>
-            <option value="18px" ${customRadius === '18px' ? 'selected' : ''}>Plasma Glass (18px)</option>
-          </select>
-        </label>
-      </div>
+      <div class="sp-body">
+        <div class="sp-pane active" data-pane="presets">
+          <div class="sp-sec-label">Colorways &amp; Layouts</div>
+          <div class="sp-tpl-grid">${tplMarkup}</div>
+        </div>
 
-      <div class="sp-box">
-        <div class="sp-sec-label" style="margin:0;">3D &amp; Winter Snow Controls</div>
-        <label class="sp-row"><span>3D Hypercube + Plasma Waves</span><input type="checkbox" id="sp-3d" ${bg3dEnabled ? 'checked' : ''}></label>
-        <label class="sp-row"><span>3D Card Hover Tilt</span><input type="checkbox" id="sp-tilt" ${tiltEnabled ? 'checked' : ''}></label>
-        <label class="sp-row"><span>Winter Snowfall</span><input type="checkbox" id="sp-snow" ${snowEnabled ? 'checked' : ''}></label>
-        <label class="sp-row"><span>Box Snow Accumulation</span><input type="checkbox" id="sp-accum" ${boxAccum ? 'checked' : ''}></label>
-        <label class="sp-row"><span>Box Fairy Lights</span><input type="checkbox" id="sp-lights" ${fairyLights ? 'checked' : ''}></label>
-        <label class="sp-row"><span>Density (<b id="sp-dens-v">${snowDensity}</b>)</span><input type="range" id="sp-dens" min="40" max="320" step="20" value="${snowDensity}"></label>
-        <label class="sp-row"><span>Wind (<b id="sp-wind-v">${windForce}</b>)</span><input type="range" id="sp-wind" min="-120" max="120" step="8" value="${windForce}"></label>
-        <label class="sp-row"><span>Speed (<b id="sp-spd-v">${snowSpeed.toFixed(1)}x</b>)</span><input type="range" id="sp-spd" min="0.5" max="2.5" step="0.1" value="${snowSpeed}"></label>
-        <button type="button" id="sp-shake" class="shiva-hud-btn active" style="width:100%;padding:6px;">Shake Snow Off Boxes</button>
+        <div class="sp-pane" data-pane="custom">
+          <div class="sp-sec-label">Ink &amp; Paper Palette</div>
+          <div class="sp-box">
+            <div class="sp-color-grid">
+              <label class="sp-color-chip"><span>Canvas</span><input type="color" id="sp-c-bg" value="${customBg}"></label>
+              <label class="sp-color-chip"><span>Surface</span><input type="color" id="sp-c-surf" value="${customSurf}"></label>
+              <label class="sp-color-chip"><span>Primary</span><input type="color" id="sp-c-acc" value="${customAcc}"></label>
+              <label class="sp-color-chip"><span>Secondary</span><input type="color" id="sp-c-acc2" value="${customAcc2}"></label>
+            </div>
+            <label class="sp-row">
+              <span>Typeface</span>
+              <select id="sp-c-font" class="sp-select">
+                <option value="display" ${customFont === 'display' ? 'selected' : ''}>Space Grotesk</option>
+                <option value="sans" ${customFont === 'sans' ? 'selected' : ''}>Clean Sans</option>
+                <option value="serif" ${customFont === 'serif' ? 'selected' : ''}>Editorial Serif</option>
+                <option value="mono" ${customFont === 'mono' ? 'selected' : ''}>JetBrains Mono</option>
+              </select>
+            </label>
+            <label class="sp-row">
+              <span>Corner Radius</span>
+              <select id="sp-c-rad" class="sp-select">
+                <option value="2px" ${customRadius === '2px' ? 'selected' : ''}>Sharp (2px)</option>
+                <option value="12px" ${customRadius === '12px' ? 'selected' : ''}>Balanced (12px)</option>
+                <option value="18px" ${customRadius === '18px' ? 'selected' : ''}>Rounded (18px)</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="sp-pane" data-pane="fx">
+          <div class="sp-sec-label">Atmosphere &amp; Motion</div>
+          <div class="sp-box">
+            <label class="sp-row"><span>3D Wireframe Canvas</span><input type="checkbox" class="sp-switch" id="sp-3d" ${bg3dEnabled ? 'checked' : ''}></label>
+            <label class="sp-row"><span>Card Hover Tilt</span><input type="checkbox" class="sp-switch" id="sp-tilt" ${tiltEnabled ? 'checked' : ''}></label>
+            <label class="sp-row"><span>Winter Snowfall</span><input type="checkbox" class="sp-switch" id="sp-snow" ${snowEnabled ? 'checked' : ''}></label>
+            <label class="sp-row"><span>Box Snow Piles</span><input type="checkbox" class="sp-switch" id="sp-accum" ${boxAccum ? 'checked' : ''}></label>
+            <label class="sp-row"><span>Box Edge Lights</span><input type="checkbox" class="sp-switch" id="sp-lights" ${fairyLights ? 'checked' : ''}></label>
+          </div>
+          <div class="sp-box" style="margin-top:8px;">
+            <label class="sp-row"><span>Density <b id="sp-dens-v" class="sp-val">${snowDensity}</b></span><input type="range" class="sp-slider" id="sp-dens" min="40" max="320" step="20" value="${snowDensity}"></label>
+            <label class="sp-row"><span>Wind <b id="sp-wind-v" class="sp-val">${windForce}</b></span><input type="range" class="sp-slider" id="sp-wind" min="-120" max="120" step="8" value="${windForce}"></label>
+            <label class="sp-row"><span>Speed <b id="sp-spd-v" class="sp-val">${snowSpeed.toFixed(1)}x</b></span><input type="range" class="sp-slider" id="sp-spd" min="0.5" max="2.5" step="0.1" value="${snowSpeed}"></label>
+            <button type="button" id="sp-shake" class="sp-action-btn">Clear Accumulated Snow</button>
+          </div>
+        </div>
       </div>
     `;
 
@@ -594,22 +620,27 @@
 
     const themesBtn = document.createElement('button');
     themesBtn.type = 'button';
-    themesBtn.className = 'shiva-hud-btn active';
-    themesBtn.textContent = '🎨 Change Themes';
+    themesBtn.className = 'shiva-hud-btn sp-dock-themes';
+    themesBtn.innerHTML = `<span class="sp-mini-dot"></span><span>Themes</span>`;
 
     const snowBtn = document.createElement('button');
     snowBtn.type = 'button';
     snowBtn.className = `shiva-hud-btn ${snowEnabled ? 'active' : ''}`;
-    snowBtn.textContent = snowEnabled ? '❄️ Snow: ON' : '❄️ Snow: OFF';
+    snowBtn.textContent = snowEnabled ? 'Snow On' : 'Snow Off';
 
     const fxBtn = document.createElement('button');
     fxBtn.type = 'button';
-    fxBtn.className = `shiva-hud-btn ${bg3dEnabled ? 'active' : ''}`;
-    fxBtn.textContent = bg3dEnabled ? '⚡ 3D FX: ON' : '⚡ 3D FX: OFF';
+    fxBtn.className = `shiva-hud-btn sp-dock-fx ${bg3dEnabled ? 'active' : ''}`;
+    fxBtn.textContent = bg3dEnabled ? '3D On' : '3D Off';
 
     bar.append(themesBtn, snowBtn, fxBtn);
     dock.append(panel, bar);
     document.body.appendChild(dock);
+
+    const syncDockState = () => {
+      dock.classList.toggle('open', panel.classList.contains('open'));
+      themesBtn.classList.toggle('active', panel.classList.contains('open'));
+    };
 
     const refreshPanelState = () => {
       panel.querySelectorAll('.sp-tpl-card').forEach((c) => {
@@ -619,15 +650,24 @@
       panel.querySelector('#sp-tilt').checked = tiltEnabled;
       panel.querySelector('#sp-snow').checked = snowEnabled;
       snowBtn.classList.toggle('active', snowEnabled);
-      snowBtn.textContent = snowEnabled ? '❄️ Snow: ON' : '❄️ Snow: OFF';
+      snowBtn.textContent = snowEnabled ? 'Snow On' : 'Snow Off';
       fxBtn.classList.toggle('active', bg3dEnabled);
-      fxBtn.textContent = bg3dEnabled ? '⚡ 3D FX: ON' : '⚡ 3D FX: OFF';
+      fxBtn.textContent = bg3dEnabled ? '3D On' : '3D Off';
+      syncDockState();
       save();
       applyAll();
     };
 
-    themesBtn.addEventListener('click', () => panel.classList.toggle('open'));
-    panel.querySelector('#sp-close').addEventListener('click', () => panel.classList.remove('open'));
+    panel.querySelectorAll('.sp-tab').forEach((tabBtn) => {
+      tabBtn.addEventListener('click', () => {
+        const target = tabBtn.dataset.tab;
+        panel.querySelectorAll('.sp-tab').forEach((b) => b.classList.toggle('active', b === tabBtn));
+        panel.querySelectorAll('.sp-pane').forEach((p) => p.classList.toggle('active', p.dataset.pane === target));
+      });
+    });
+
+    themesBtn.addEventListener('click', () => { panel.classList.toggle('open'); syncDockState(); });
+    panel.querySelector('#sp-close').addEventListener('click', () => { panel.classList.remove('open'); syncDockState(); });
 
     snowBtn.addEventListener('click', () => { snowEnabled = !snowEnabled; refreshPanelState(); });
     fxBtn.addEventListener('click', () => { bg3dEnabled = !bg3dEnabled; refreshPanelState(); });
