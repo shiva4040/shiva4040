@@ -48,6 +48,26 @@
       tilt: true,
     },
     {
+      id: 'retro-pop',
+      name: 'Retro Pop Zine',
+      cls: 'theme-pop-zine',
+      bg: '#f7f2e7',
+      s1: '#ffffff',
+      s2: '#fef9c3',
+      a1: '#ef4444',
+      a2: '#2563eb',
+      a3: '#facc15',
+      text: '#111111',
+      muted: '#3f3f46',
+      border: '#111111',
+      radius: '10px',
+      font: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+      hfont: '"Space Grotesk", "Arial Black", sans-serif',
+      bg3d: false,
+      snow: false,
+      tilt: false,
+    },
+    {
       id: 'retro-amber',
       name: 'Retro Amber Arcade',
       cls: 'theme-retro-amber',
@@ -233,7 +253,7 @@
     const t = activeTheme();
     const isOff = !customMode && t.id === 'native-github';
 
-    document.body.classList.remove('theme-arctic', 'theme-crt', 'theme-editorial', 'theme-linear', 'theme-retro-amber');
+    document.body.classList.remove('theme-arctic', 'theme-crt', 'theme-editorial', 'theme-linear', 'theme-retro-amber', 'theme-pop-zine');
     document.body.classList.toggle('shiva-plasma-theme', !isOff);
     if (isOff) return;
 
@@ -269,7 +289,33 @@
     }
   };
 
-  const makeBannerHtml = (tag, title, sub, c1, c2) => `
+  const makePopZineBannerHtml = (tag, title, sub) => `
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 190" role="img" aria-label="${esc(title)}">
+      <rect width="960" height="190" fill="#f7f2e7"/>
+      <!-- Yellow Top Tape Strip -->
+      <rect x="0" y="0" width="960" height="28" fill="#facc15"/>
+      <line x1="0" y1="28" x2="960" y2="28" stroke="#111111" stroke-width="2.5"/>
+      <text x="24" y="19" fill="#111111" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" letter-spacing="1.2">
+        ★ ${esc(tag)} ★ NEO-BRUTALIST RETRO POP ★ BUILT FOR GITHUB ★
+        <animate attributeName="x" values="24;140;24" dur="8s" repeatCount="indefinite"/>
+      </text>
+      <!-- Diagonal Red & Blue Streetwear Ribbons on Right -->
+      <polygon points="680,28 960,155 960,190 610,28" fill="#ef4444" stroke="#111111" stroke-width="2"/>
+      <polygon points="780,28 960,108 960,145 710,28" fill="#2563eb" stroke="#111111" stroke-width="2"/>
+      <!-- Tilted Yellow Sticker Badge -->
+      <g transform="translate(745, 78) rotate(-6)">
+        <rect width="166" height="44" rx="6" fill="#facc15" stroke="#111111" stroke-width="2.5"/>
+        <text x="83" y="28" text-anchor="middle" fill="#111111" font-family="'Arial Black', sans-serif" font-size="16" font-weight="900">RETRO POP ★</text>
+      </g>
+      <text x="34" y="88" fill="#111111" font-family="'Arial Black', 'Space Grotesk', sans-serif" font-size="34" font-weight="900">${esc(title)}</text>
+      <rect x="34" y="102" width="185" height="28" rx="4" fill="#ef4444" stroke="#111111" stroke-width="2"/>
+      <text x="126" y="120" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800">CUSTOM ZINE MODE</text>
+      <text x="34" y="156" fill="#27272a" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="600">${esc(sub)}</text>
+    </svg>`;
+
+  const makeBannerHtml = (tag, title, sub, c1, c2) => {
+    if (!customMode && themeId === 'retro-pop') return makePopZineBannerHtml(tag, title, sub);
+    return `
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 175" role="img" aria-label="${esc(title)}">
       <defs>
         <linearGradient id="sbBg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -302,6 +348,7 @@
       <text x="36" y="124" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="14.5">${esc(sub)}</text>
       <rect x="1" y="1" width="958" height="173" rx="20" fill="none" stroke="url(#sbBr)" stroke-width="2"/>
     </svg>`;
+  };
 
   const injectSectionBanner = () => {
     const existing = document.getElementById('shiva-injected-banner');

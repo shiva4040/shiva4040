@@ -71,6 +71,124 @@ body.shiva-plasma-theme.theme-editorial .pinned-item-list-item .repo {
   font-family: Georgia, "Times New Roman", serif !important;
 }
 
+/* Archetype: Retro Pop Zine (Sneakerbumb Cream, Canary Yellow, Coral Red & Royal Blue Neo-Brutalist) */
+body.shiva-plasma-theme.theme-pop-zine {
+  background:
+    linear-gradient(to right, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
+    #f7f2e7 !important;
+  background-size: 32px 32px !important;
+  color: #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .AppHeader,
+body.shiva-plasma-theme.theme-pop-zine #repository-container-header,
+body.shiva-plasma-theme.theme-pop-zine .pagehead {
+  background: rgba(247, 242, 231, 0.94) !important;
+  border-bottom: 2.5px solid #111111 !important;
+  color: #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .AppHeader a,
+body.shiva-plasma-theme.theme-pop-zine .UnderlineNav-item,
+body.shiva-plasma-theme.theme-pop-zine .markdown-body,
+body.shiva-plasma-theme.theme-pop-zine .color-fg-muted {
+  color: #27272a !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .UnderlineNav-item.selected,
+body.shiva-plasma-theme.theme-pop-zine .UnderlineNav-item[aria-current="page"] {
+  border-bottom: 3px solid #ef4444 !important;
+  color: #2563eb !important;
+  font-weight: 800 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .pinned-item-list-item,
+body.shiva-plasma-theme.theme-pop-zine #user-repositories-list > ul > li,
+body.shiva-plasma-theme.theme-pop-zine .h-card,
+body.shiva-plasma-theme.theme-pop-zine .js-yearly-contributions .border,
+body.shiva-plasma-theme.theme-pop-zine .activity-overview-box,
+body.shiva-plasma-theme.theme-pop-zine .contribution-activity-listing,
+body.shiva-plasma-theme.theme-pop-zine .repository-content .Box,
+body.shiva-plasma-theme.theme-pop-zine .Layout-sidebar .BorderGrid-cell,
+body.shiva-plasma-theme.theme-pop-zine .blankslate,
+body.shiva-plasma-theme.theme-pop-zine footer.footer {
+  background: #ffffff !important;
+  border: 2.5px solid #111111 !important;
+  border-radius: 10px !important;
+  box-shadow: 5px 5px 0 #111111 !important;
+  color: #111111 !important;
+  animation: none !important;
+}
+body.shiva-plasma-theme.theme-pop-zine #user-repositories-list > ul > li:nth-child(3n+1),
+body.shiva-plasma-theme.theme-pop-zine .pinned-item-list-item:nth-child(3n+1) {
+  border-top: 6px solid #facc15 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine #user-repositories-list > ul > li:nth-child(3n+2),
+body.shiva-plasma-theme.theme-pop-zine .pinned-item-list-item:nth-child(3n+2) {
+  border-top: 6px solid #ef4444 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine #user-repositories-list > ul > li:nth-child(3n+3),
+body.shiva-plasma-theme.theme-pop-zine .pinned-item-list-item:nth-child(3n+3) {
+  border-top: 6px solid #2563eb !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .pinned-item-list-item:hover,
+body.shiva-plasma-theme.theme-pop-zine #user-repositories-list > ul > li:hover {
+  transform: translate(-2px, -3px) !important;
+  box-shadow: 7px 7px 0 #2563eb !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .h-card .p-name,
+body.shiva-plasma-theme.theme-pop-zine #user-repositories-list h3 a,
+body.shiva-plasma-theme.theme-pop-zine .pinned-item-list-item .repo,
+body.shiva-plasma-theme.theme-pop-zine #repository-container-header strong a {
+  background: none !important;
+  -webkit-text-fill-color: #2563eb !important;
+  color: #2563eb !important;
+  font-family: "Space Grotesk", "Arial Black", sans-serif !important;
+  font-weight: 900 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .Label,
+body.shiva-plasma-theme.theme-pop-zine .Counter,
+body.shiva-plasma-theme.theme-pop-zine .topic-tag,
+body.shiva-plasma-theme.theme-pop-zine .ghstudio-menubar-btn {
+  background: #facc15 !important;
+  color: #111111 !important;
+  border: 2px solid #111111 !important;
+  border-radius: 6px !important;
+  font-weight: 800 !important;
+  transform: rotate(-1.5deg);
+  box-shadow: 2px 2px 0 #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .btn-primary,
+body.shiva-plasma-theme.theme-pop-zine [data-variant="primary"],
+body.shiva-plasma-theme.theme-pop-zine .shiva-hud-btn.active {
+  background: #ef4444 !important;
+  color: #ffffff !important;
+  border: 2px solid #111111 !important;
+  border-radius: 6px !important;
+  box-shadow: 3px 3px 0 #111111 !important;
+  font-weight: 800 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine #shiva-plasma-bar {
+  background: #f7f2e7 !important;
+  border: 2.5px solid #111111 !important;
+  border-radius: 10px !important;
+  box-shadow: 4px 4px 0 #111111 !important;
+  color: #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .shiva-hud-btn {
+  background: #ffffff !important;
+  color: #111111 !important;
+  border: 2px solid #111111 !important;
+  border-radius: 6px !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="1"] { fill: #fde047 !important; }
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="2"] { fill: #fb923c !important; }
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="3"] { fill: #ef4444 !important; }
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="4"] { fill: #2563eb !important; }
+body.shiva-plasma-theme.theme-pop-zine .shiva-injected-banner {
+  border: 2.5px solid #111111 !important;
+  border-radius: 12px !important;
+  box-shadow: 6px 6px 0 #111111 !important;
+  animation: none !important;
+}
+
 /* Archetype: Retro Amber Arcade (Crisp Pixel-Bevel Boxes & Clean Retro Badges/Bubbles) */
 body.shiva-plasma-theme.theme-retro-amber {
   background: radial-gradient(circle at 20% 15%, rgba(255, 176, 0, 0.1), transparent 40%), #110b02 !important;
