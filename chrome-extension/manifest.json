@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Shiva4040 Plasma 3D GitHub Skin",
-  "version": "1.0.0",
-  "description": "Transforms GitHub's native Popular/Pinned repository boxes, contribution graph, and Activity Overview on github.com/shiva4040 with fluid plasma glass UI and animations.",
+  "version": "1.1.0",
+  "description": "Transforms GitHub's native Popular/Pinned boxes, Repositories tab, repo pages, contribution graph, and Activity Overview on github.com/shiva4040 with fluid plasma glass UI, 3D tilt, and snow toggle.",
   "content_scripts": [
     {
       "matches": [

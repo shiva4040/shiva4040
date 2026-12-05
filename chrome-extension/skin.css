@@ -1,17 +1,17 @@
-/* Shiva4040 Plasma 3D Skin for GitHub Native Popular Repositories & Contribution Box */
+/* Shiva4040 Plasma 3D Skin v1.1.0 for GitHub Native Sections */
 
 @keyframes plasmaBorderGlow {
   0%, 100% {
-    box-shadow: 0 0 18px rgba(6, 182, 212, 0.25), inset 0 0 12px rgba(139, 92, 246, 0.12);
-    border-color: rgba(34, 211, 238, 0.55);
+    box-shadow: 0 0 18px rgba(6, 182, 212, 0.24), inset 0 0 12px rgba(139, 92, 246, 0.12);
+    border-color: rgba(34, 211, 238, 0.52);
   }
   50% {
-    box-shadow: 0 0 26px rgba(236, 72, 153, 0.32), inset 0 0 18px rgba(6, 182, 212, 0.18);
-    border-color: rgba(236, 72, 153, 0.65);
+    box-shadow: 0 0 28px rgba(236, 72, 153, 0.3), inset 0 0 18px rgba(6, 182, 212, 0.16);
+    border-color: rgba(236, 72, 153, 0.62);
   }
 }
 
-/* Native Popular / Pinned Repository Boxes */
+/* 1. Native Popular / Pinned Repository Boxes */
 .pinned-item-list-item,
 .js-pinned-items-reorder-list > li > div {
   background: linear-gradient(145deg, rgba(8, 13, 30, 0.94), rgba(18, 9, 36, 0.92)) !important;
@@ -35,7 +35,35 @@
   color: transparent !important;
 }
 
-/* Native "X contributions in the last year" Box */
+/* 2. Repositories Tab (?tab=repositories) Stylized Card Boxes */
+#user-repositories-list > ul > li,
+#user-repositories-list li.public,
+#user-repositories-list li.source {
+  background: linear-gradient(145deg, rgba(7, 12, 28, 0.92), rgba(16, 10, 34, 0.9)) !important;
+  border: 1.5px solid rgba(56, 189, 248, 0.36) !important;
+  border-radius: 16px !important;
+  padding: 20px !important;
+  margin-bottom: 14px !important;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
+  animation: plasmaBorderGlow 6.5s ease-in-out infinite !important;
+}
+
+#user-repositories-list > ul > li:hover {
+  transform: translateY(-4px) !important;
+  border-color: rgba(236, 72, 153, 0.65) !important;
+}
+
+#user-repositories-list h3 a {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 19px !important;
+  background: linear-gradient(90deg, #67e8f9, #c084fc, #f472b6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+}
+
+/* 3. Native Contribution Graph Box ("X contributions in the last year") */
 .js-yearly-contributions .border,
 .graph-before-activity-overview {
   background: linear-gradient(155deg, rgba(5, 8, 22, 0.96), rgba(12, 18, 42, 0.94)) !important;
@@ -49,11 +77,51 @@
 .ContributionCalendar-day[data-level="1"] { fill: #0d9488 !important; background-color: #0d9488 !important; }
 .ContributionCalendar-day[data-level="2"] { fill: #22d3ee !important; background-color: #22d3ee !important; }
 .ContributionCalendar-day[data-level="3"] { fill: #a855f7 !important; background-color: #a855f7 !important; }
-.ContributionCalendar-day[data-level="4"] { fill: #f472b6 !important; background-color: #f472b6 !important; }
+.ContributionCalendar-day[data-level="4"] { fill: #f472b6 !important; background-color: #f472b6 !important; box-shadow: 0 0 6px #f472b6; }
 
-/* Native Activity Overview Box */
-.activity-overview-box {
-  background: linear-gradient(145deg, rgba(10, 14, 32, 0.95), rgba(20, 8, 34, 0.92)) !important;
-  border: 1.5px solid rgba(168, 85, 247, 0.5) !important;
+/* 4. Native Activity Overview & Contribution Activity Timeline */
+.activity-overview-box,
+.contribution-activity-listing {
+  background: linear-gradient(145deg, rgba(10, 14, 32, 0.94), rgba(20, 8, 34, 0.9)) !important;
+  border: 1.5px solid rgba(168, 85, 247, 0.46) !important;
   border-radius: 18px !important;
+  padding: 16px !important;
+  margin-bottom: 14px !important;
+}
+
+/* 5. Individual Repository File Explorer & Sidebar Glass Boxes */
+.Layout-sidebar .BorderGrid-cell,
+.repository-content .Box {
+  background: linear-gradient(150deg, rgba(8, 12, 28, 0.92), rgba(14, 10, 30, 0.9)) !important;
+  border: 1px solid rgba(56, 189, 248, 0.32) !important;
+  border-radius: 16px !important;
+}
+
+/* Floating Plasma / Snow HUD Pill */
+#shiva-plasma-hud {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 9999;
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(5, 8, 22, 0.9);
+  border: 1px solid rgba(34, 211, 238, 0.55);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  color: #e0f2fe;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#shiva-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9998;
 }
