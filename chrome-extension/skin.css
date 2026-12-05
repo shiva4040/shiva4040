@@ -1,120 +1,313 @@
-/* Shiva4040 Plasma 3D Skin v1.1.0 for GitHub Native Sections */
+/* GitHub Plasma 3D Skin v1.3.0 — Universal Deep Inside-Out GitHub Overhaul */
+
+body.shiva-plasma-theme {
+  --sp-accent1: #22d3ee;
+  --sp-accent2: #ec4899;
+  --sp-accent3: #8b5cf6;
+  --sp-glass: linear-gradient(145deg, rgba(8, 13, 32, 0.92), rgba(16, 10, 34, 0.88));
+
+  --bgColor-default: #050814 !important;
+  --bgColor-muted: rgba(10, 15, 34, 0.88) !important;
+  --bgColor-inset: rgba(4, 7, 18, 0.92) !important;
+  --color-canvas-default: #050814 !important;
+  --color-canvas-subtle: rgba(10, 15, 34, 0.88) !important;
+  --color-canvas-inset: rgba(4, 7, 18, 0.92) !important;
+  --borderColor-default: rgba(56, 189, 248, 0.3) !important;
+  --borderColor-muted: rgba(139, 92, 246, 0.24) !important;
+  --color-border-default: rgba(56, 189, 248, 0.3) !important;
+  --color-border-muted: rgba(139, 92, 246, 0.24) !important;
+  --color-accent-fg: var(--sp-accent1) !important;
+  --fgColor-accent: var(--sp-accent1) !important;
+
+  background:
+    radial-gradient(circle at 14% 10%, color-mix(in srgb, var(--sp-accent1) 16%, transparent), transparent 36%),
+    radial-gradient(circle at 86% 18%, color-mix(in srgb, var(--sp-accent2) 15%, transparent), transparent 38%),
+    radial-gradient(circle at 50% 86%, color-mix(in srgb, var(--sp-accent3) 16%, transparent), transparent 42%),
+    #03050d !important;
+}
 
 @keyframes plasmaBorderGlow {
   0%, 100% {
-    box-shadow: 0 0 18px rgba(6, 182, 212, 0.24), inset 0 0 12px rgba(139, 92, 246, 0.12);
-    border-color: rgba(34, 211, 238, 0.52);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45), 0 0 18px rgba(34, 211, 238, 0.2);
+    border-color: rgba(34, 211, 238, 0.48);
   }
   50% {
-    box-shadow: 0 0 28px rgba(236, 72, 153, 0.3), inset 0 0 18px rgba(6, 182, 212, 0.16);
-    border-color: rgba(236, 72, 153, 0.62);
+    box-shadow: 0 10px 32px rgba(0, 0, 0, 0.5), 0 0 24px rgba(236, 72, 153, 0.26);
+    border-color: rgba(236, 72, 153, 0.56);
   }
 }
 
-/* 1. Native Popular / Pinned Repository Boxes */
-.pinned-item-list-item,
-.js-pinned-items-reorder-list > li > div {
-  background: linear-gradient(145deg, rgba(8, 13, 30, 0.94), rgba(18, 9, 36, 0.92)) !important;
+/* Header & Navigation */
+body.shiva-plasma-theme .AppHeader,
+body.shiva-plasma-theme #repository-container-header,
+body.shiva-plasma-theme .pagehead {
+  background: rgba(6, 9, 22, 0.84) !important;
+  backdrop-filter: blur(18px) saturate(160%) !important;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.28) !important;
+}
+
+body.shiva-plasma-theme .UnderlineNav-item.selected,
+body.shiva-plasma-theme .UnderlineNav-item[aria-current="page"] {
+  border-bottom-color: var(--sp-accent1) !important;
+  color: var(--sp-accent1) !important;
+  font-weight: 700 !important;
+}
+
+/* Left Profile Sidebar */
+body.shiva-plasma-theme .h-card {
+  background: var(--sp-glass) !important;
+  border: 1.5px solid rgba(56, 189, 248, 0.36) !important;
+  border-radius: 22px !important;
+  padding: 20px !important;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.48) !important;
+}
+
+body.shiva-plasma-theme .h-card .avatar-user {
+  border: 2.5px solid var(--sp-accent1) !important;
+  box-shadow: 0 0 28px rgba(34, 211, 238, 0.4), 0 0 46px rgba(236, 72, 153, 0.22) !important;
+}
+
+body.shiva-plasma-theme .h-card .p-name {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
+  font-weight: 800 !important;
+  background: linear-gradient(90deg, #ffffff, var(--sp-accent1), var(--sp-accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+}
+
+/* Overview: Profile README, Popular/Pinned, Contribution Graph & Activity Timeline */
+body.shiva-plasma-theme .profile-readme,
+body.shiva-plasma-theme .Layout-main .Box.mt-4 {
+  background: rgba(6, 10, 24, 0.78) !important;
+  border: 1.5px solid rgba(56, 189, 248, 0.32) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45) !important;
+}
+
+body.shiva-plasma-theme .pinned-item-list-item,
+body.shiva-plasma-theme .js-pinned-items-reorder-list > li > div {
+  background: var(--sp-glass) !important;
   border: 1.5px solid rgba(34, 211, 238, 0.45) !important;
-  border-radius: 16px !important;
-  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease !important;
+  border-radius: 18px !important;
+  transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.26s ease !important;
   animation: plasmaBorderGlow 5s ease-in-out infinite !important;
 }
 
-.pinned-item-list-item:hover {
-  transform: translateY(-6px) scale(1.015) !important;
-}
+body.shiva-plasma-theme .pinned-item-list-item:nth-child(3n+2) { border-color: rgba(236, 72, 153, 0.5) !important; }
+body.shiva-plasma-theme .pinned-item-list-item:nth-child(3n+3) { border-color: rgba(16, 185, 129, 0.5) !important; }
 
-.pinned-item-list-item .repo {
+body.shiva-plasma-theme .pinned-item-list-item .repo {
   font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
   font-weight: 800 !important;
   font-size: 16px !important;
-  background: linear-gradient(90deg, #67e8f9, #f472b6);
+  background: linear-gradient(90deg, var(--sp-accent1), var(--sp-accent2));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent !important;
 }
 
-/* 2. Repositories Tab (?tab=repositories) Stylized Card Boxes */
-#user-repositories-list > ul > li,
-#user-repositories-list li.public,
-#user-repositories-list li.source {
-  background: linear-gradient(145deg, rgba(7, 12, 28, 0.92), rgba(16, 10, 34, 0.9)) !important;
-  border: 1.5px solid rgba(56, 189, 248, 0.36) !important;
-  border-radius: 16px !important;
-  padding: 20px !important;
-  margin-bottom: 14px !important;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
-  animation: plasmaBorderGlow 6.5s ease-in-out infinite !important;
-}
-
-#user-repositories-list > ul > li:hover {
-  transform: translateY(-4px) !important;
-  border-color: rgba(236, 72, 153, 0.65) !important;
-}
-
-#user-repositories-list h3 a {
-  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
-  font-weight: 800 !important;
-  font-size: 19px !important;
-  background: linear-gradient(90deg, #67e8f9, #c084fc, #f472b6);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent !important;
-}
-
-/* 3. Native Contribution Graph Box ("X contributions in the last year") */
-.js-yearly-contributions .border,
-.graph-before-activity-overview {
-  background: linear-gradient(155deg, rgba(5, 8, 22, 0.96), rgba(12, 18, 42, 0.94)) !important;
+body.shiva-plasma-theme .js-yearly-contributions .border,
+body.shiva-plasma-theme .graph-before-activity-overview {
+  background: linear-gradient(155deg, rgba(5, 8, 22, 0.95), rgba(12, 18, 42, 0.92)) !important;
   border: 1.5px solid rgba(45, 212, 191, 0.48) !important;
-  border-radius: 18px !important;
-  padding: 16px !important;
+  border-radius: 20px !important;
+  padding: 18px !important;
   animation: plasmaBorderGlow 6s ease-in-out infinite !important;
 }
 
-/* Glowing Neon Contribution Squares */
-.ContributionCalendar-day[data-level="1"] { fill: #0d9488 !important; background-color: #0d9488 !important; }
-.ContributionCalendar-day[data-level="2"] { fill: #22d3ee !important; background-color: #22d3ee !important; }
-.ContributionCalendar-day[data-level="3"] { fill: #a855f7 !important; background-color: #a855f7 !important; }
-.ContributionCalendar-day[data-level="4"] { fill: #f472b6 !important; background-color: #f472b6 !important; box-shadow: 0 0 6px #f472b6; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="1"] { fill: #0d9488 !important; background-color: #0d9488 !important; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="2"] { fill: #22d3ee !important; background-color: #22d3ee !important; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="3"] { fill: #a855f7 !important; background-color: #a855f7 !important; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="4"] { fill: #f472b6 !important; background-color: #f472b6 !important; }
 
-/* 4. Native Activity Overview & Contribution Activity Timeline */
-.activity-overview-box,
-.contribution-activity-listing {
-  background: linear-gradient(145deg, rgba(10, 14, 32, 0.94), rgba(20, 8, 34, 0.9)) !important;
-  border: 1.5px solid rgba(168, 85, 247, 0.46) !important;
+body.shiva-plasma-theme .activity-overview-box,
+body.shiva-plasma-theme .contribution-activity-listing {
+  background: var(--sp-glass) !important;
+  border: 1.5px solid rgba(168, 85, 247, 0.45) !important;
   border-radius: 18px !important;
   padding: 16px !important;
   margin-bottom: 14px !important;
 }
 
-/* 5. Individual Repository File Explorer & Sidebar Glass Boxes */
-.Layout-sidebar .BorderGrid-cell,
-.repository-content .Box {
-  background: linear-gradient(150deg, rgba(8, 12, 28, 0.92), rgba(14, 10, 30, 0.9)) !important;
-  border: 1px solid rgba(56, 189, 248, 0.32) !important;
-  border-radius: 16px !important;
+body.shiva-plasma-theme .js-year-link.selected {
+  background: linear-gradient(135deg, var(--sp-accent1), var(--sp-accent3)) !important;
+  color: #03050d !important;
+  font-weight: 800 !important;
+  border-radius: 10px !important;
 }
 
-/* Floating Plasma / Snow HUD Pill */
-#shiva-plasma-hud {
+/* Repositories Tab & Stars */
+body.shiva-plasma-theme #your-repos-filter,
+body.shiva-plasma-theme .subnav-search-input {
+  background: rgba(7, 11, 24, 0.9) !important;
+  border: 1.5px solid rgba(34, 211, 238, 0.4) !important;
+  border-radius: 12px !important;
+  color: #f8fafc !important;
+}
+
+body.shiva-plasma-theme #user-repositories-list > ul > li,
+body.shiva-plasma-theme #user-repositories-list li.public,
+body.shiva-plasma-theme #user-repositories-list li.source,
+body.shiva-plasma-theme .col-12.d-block.width-full.py-4.border-bottom {
+  background: var(--sp-glass) !important;
+  border: 1.5px solid rgba(56, 189, 248, 0.36) !important;
+  border-radius: 18px !important;
+  padding: 20px !important;
+  margin-bottom: 14px !important;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+body.shiva-plasma-theme #user-repositories-list > ul > li:nth-child(4n+1) { border-color: rgba(34, 211, 238, 0.46) !important; }
+body.shiva-plasma-theme #user-repositories-list > ul > li:nth-child(4n+2) { border-color: rgba(236, 72, 153, 0.46) !important; }
+body.shiva-plasma-theme #user-repositories-list > ul > li:nth-child(4n+3) { border-color: rgba(16, 185, 129, 0.46) !important; }
+body.shiva-plasma-theme #user-repositories-list > ul > li:nth-child(4n+4) { border-color: rgba(245, 158, 11, 0.46) !important; }
+
+body.shiva-plasma-theme #user-repositories-list > ul > li:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.5), 0 0 22px rgba(34, 211, 238, 0.24) !important;
+}
+
+body.shiva-plasma-theme #user-repositories-list h3 a,
+body.shiva-plasma-theme .col-12 h3 a {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 19px !important;
+  background: linear-gradient(90deg, var(--sp-accent1), var(--sp-accent3), var(--sp-accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+}
+
+/* Deep Inside Every Repository: Tree, Code/Blob, Commits, Issues, PRs, Actions, Settings */
+body.shiva-plasma-theme #repository-container-header strong a {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif !important;
+  font-weight: 800 !important;
+  background: linear-gradient(90deg, var(--sp-accent1), var(--sp-accent2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+}
+
+body.shiva-plasma-theme .repository-content .Box,
+body.shiva-plasma-theme .repository-content .Box-header,
+body.shiva-plasma-theme .Layout-sidebar .BorderGrid-cell,
+body.shiva-plasma-theme [data-testid="latest-commit"],
+body.shiva-plasma-theme [data-testid="repos-file-tree-container"],
+body.shiva-plasma-theme .react-code-view-header,
+body.shiva-plasma-theme .react-blob-header-edit-and-raw-actions,
+body.shiva-plasma-theme .js-navigation-container,
+body.shiva-plasma-theme .timeline-comment,
+body.shiva-plasma-theme .file,
+body.shiva-plasma-theme .SideNav,
+body.shiva-plasma-theme .menu,
+body.shiva-plasma-theme .Subhead {
+  background: rgba(7, 11, 26, 0.88) !important;
+  border-color: rgba(56, 189, 248, 0.3) !important;
+}
+
+body.shiva-plasma-theme .repository-content .Box,
+body.shiva-plasma-theme .Layout-sidebar .BorderGrid-cell,
+body.shiva-plasma-theme .timeline-comment,
+body.shiva-plasma-theme .file,
+body.shiva-plasma-theme .SideNav,
+body.shiva-plasma-theme .menu {
+  border: 1.5px solid rgba(56, 189, 248, 0.34) !important;
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  margin-bottom: 14px !important;
+}
+
+body.shiva-plasma-theme .Layout-sidebar .BorderGrid-cell { padding: 18px !important; }
+
+body.shiva-plasma-theme .react-code-lines,
+body.shiva-plasma-theme .blob-wrapper,
+body.shiva-plasma-theme .js-file-line-container,
+body.shiva-plasma-theme .react-code-file-contents {
+  background: rgba(3, 6, 16, 0.94) !important;
+}
+
+body.shiva-plasma-theme .react-line-number,
+body.shiva-plasma-theme .blob-num {
+  color: rgba(103, 232, 249, 0.55) !important;
+  border-right: 1px solid rgba(56, 189, 248, 0.16) !important;
+}
+
+body.shiva-plasma-theme tr.react-directory-row,
+body.shiva-plasma-theme .Box-row,
+body.shiva-plasma-theme .ActionListItem {
+  transition: background-color 0.18s ease, transform 0.18s ease !important;
+}
+
+body.shiva-plasma-theme tr.react-directory-row:hover,
+body.shiva-plasma-theme .Box-row:hover,
+body.shiva-plasma-theme .ActionListItem:hover {
+  background: rgba(34, 211, 238, 0.1) !important;
+}
+
+body.shiva-plasma-theme .repository-content article.markdown-body,
+body.shiva-plasma-theme .comment-body {
+  background: rgba(5, 8, 20, 0.74) !important;
+  border-radius: 16px !important;
+  padding: 24px !important;
+}
+
+body.shiva-plasma-theme .repository-content article.markdown-body h1,
+body.shiva-plasma-theme .repository-content article.markdown-body h2 {
+  border-bottom-color: rgba(56, 189, 248, 0.25) !important;
+  color: var(--sp-accent1) !important;
+}
+
+body.shiva-plasma-theme .repository-content article.markdown-body pre,
+body.shiva-plasma-theme .repository-content article.markdown-body code {
+  background: rgba(15, 23, 42, 0.85) !important;
+  border: 1px solid rgba(56, 189, 248, 0.22) !important;
+  border-radius: 8px !important;
+}
+
+body.shiva-plasma-theme .btn-primary,
+body.shiva-plasma-theme [data-variant="primary"] {
+  background: linear-gradient(135deg, var(--sp-accent1), var(--sp-accent3)) !important;
+  border-color: rgba(103, 232, 249, 0.55) !important;
+  color: #03050d !important;
+  font-weight: 800 !important;
+}
+
+/* Floating Universal Plasma HUD */
+#shiva-plasma-bar {
   position: fixed;
   right: 18px;
   bottom: 18px;
   z-index: 9999;
   display: flex;
-  gap: 8px;
-  padding: 8px 12px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
   border-radius: 999px;
-  background: rgba(5, 8, 22, 0.9);
-  border: 1px solid rgba(34, 211, 238, 0.55);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
-  color: #e0f2fe;
+  background: rgba(5, 8, 22, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1.5px solid rgba(34, 211, 238, 0.55);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
   font-family: ui-monospace, SFMono-Regular, monospace;
-  font-size: 12px;
+  font-size: 11px;
+  color: #e0f2fe;
+}
+
+.shiva-hud-btn {
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.75);
+  color: #e0f2fe;
+  border-radius: 999px;
+  padding: 4px 10px;
   font-weight: 700;
   cursor: pointer;
+}
+
+.shiva-hud-btn.active {
+  border-color: #22d3ee;
+  background: rgba(34, 211, 238, 0.22);
+  color: #67e8f9;
 }
 
 #shiva-snow-canvas {
