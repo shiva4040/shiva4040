@@ -10,7 +10,7 @@
 
 ## 📦 Repository Overview · `Calculator`
 
-> **Theme:** `SOLAR FLARE` &nbsp;|&nbsp; **Primary Language:** `HTML` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/Calculator](https://github.com/shiva4040/Calculator)
+> **Theme:** `CYBER CYAN` &nbsp;|&nbsp; **Primary Language:** `HTML` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/Calculator](https://github.com/shiva4040/Calculator)
 
 ### ✨ What It Does
 A clean and minimal **web-based calculator** built using HTML, CSS, and JavaScript. It supports basic arithmetic operations with a neat, light-themed design. 1. Open `index.html` in any browser. 2. Enter two numbers, select an operator, and press **Calculate**.
@@ -75,6 +75,6 @@ Feel free to expand this project by adding dark mode, animation effects, or calc
 
 <div align="center">
 
-[◀ Prev: `MNIST-From-Scratch-NumPy`](./MNIST-From-Scratch-NumPy.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/Calculator) &nbsp;·&nbsp; [Next: `password_manager_system-1` ▶](./password_manager_system-1.md)
+[◀ Prev: `MoodifyAI`](./MoodifyAI.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/Calculator) &nbsp;·&nbsp; [Next: `shiva4040` ▶](./shiva4040.md)
 
 </div>

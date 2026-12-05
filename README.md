@@ -44,7 +44,7 @@
 | Metric | Live Value | Visualization |
 | :--- | :--- | :--- |
 | **Animated Radar** | Commits · PRs · Issues · Repos | Rotating sweep + breathing impact polygon |
-| **3D Skyline** | `553` contributions · `367` active days | Isometric 52-week neon towers + flying drones |
+| **3D Skyline** | `560` contributions · `367` active days | Isometric 52-week neon towers + flying drones |
 | **Velocity Peak** | `23` commits (`2026-12-02`) · `188`-day streak | Pulsing skybeams on peak commit towers |
 | **GitSkins Reference** | [Contribution City](https://www.gitskins.com/readme-builder?username=shiva4040&theme=github-dark&template=contribution-city) | Daily auto-sync via GitHub Actions |
 
@@ -67,7 +67,7 @@
 
 <br/>
 
-[![finAI](https://img.shields.io/badge/◈_finAI-FinTech_AI-06b6d4?style=for-the-badge&labelColor=041424)](./pages/repos/finAI.md)
+[![FinAIOS](https://img.shields.io/badge/◈_FinAIOS-FinTech_AI-06b6d4?style=for-the-badge&labelColor=041424)](./pages/repos/FinAIOS.md)
 [![previewmacos](https://img.shields.io/badge/✦_previewmacos-Native_PDF-ec4899?style=for-the-badge&labelColor=1a0624)](./pages/repos/previewmacos.md)
 [![AXION](https://img.shields.io/badge/⬡_AXION-AI_Core-10b981?style=for-the-badge&labelColor=031b16)](./pages/repos/AXION.md)
 [![Task-scheduling](https://img.shields.io/badge/⚡_Task--scheduling-Kotlin_Android-a855f7?style=for-the-badge&labelColor=100826)](./pages/repos/Task-scheduling.md)

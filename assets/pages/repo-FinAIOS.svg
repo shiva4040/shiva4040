@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="finAI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="FinAIOS">
   <defs>
     <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#03050e"/>
@@ -43,7 +43,7 @@
     </g>
     <rect x="44" y="34" width="240" height="28" rx="14" fill="#070c1a" fill-opacity="0.85" stroke="#06b6d4" stroke-opacity="0.55"/>
     <text x="60" y="52" fill="#06b6d4" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="1.2">CYBER CYAN // JAVASCRIPT</text>
-    <text x="44" y="114" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="38" font-weight="900">finAI</text>
+    <text x="44" y="114" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="38" font-weight="900">FinAIOS</text>
     <text x="44" y="148" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="15">FinAI - AI-Powered Financial Management System frontend with React, Vite,...</text>
   </g>
   <rect x="10" y="8" width="940" height="204" rx="22" fill="none" stroke="url(#pBorder)" stroke-width="1.8"/>

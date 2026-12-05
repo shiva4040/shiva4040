@@ -10,7 +10,7 @@
 
 ## 📦 Repository Overview · `shivamprasad1001`
 
-> **Theme:** `CYBER CYAN` &nbsp;|&nbsp; **Primary Language:** `TypeScript` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shivamprasad1001/shivamprasad1001](https://github.com/shivamprasad1001/shivamprasad1001)
+> **Theme:** `SOLAR FLARE` &nbsp;|&nbsp; **Primary Language:** `TypeScript` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shivamprasad1001/shivamprasad1001](https://github.com/shivamprasad1001/shivamprasad1001)
 
 ### ✨ What It Does
 Hi, I’m Shivam Prasad — an AI Developer & B.Tech (Final Year) student passionate about building intelligent systems, automation tools, and real-time web apps. 
@@ -37,6 +37,6 @@ Hi, I’m Shivam Prasad — an AI Developer & B.Tech (Final Year) student passio
 
 <div align="center">
 
-[◀ Prev: `shiva4040`](./shiva4040.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shivamprasad1001/shivamprasad1001) &nbsp;·&nbsp; [Next: `shubham1001-git` ▶](./shubham1001-git.md)
+[◀ Prev: `Task-scheduling`](./Task-scheduling.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shivamprasad1001/shivamprasad1001) &nbsp;·&nbsp; [Next: `shubham1001-git` ▶](./shubham1001-git.md)
 
 </div>

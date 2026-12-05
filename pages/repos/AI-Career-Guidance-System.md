@@ -10,7 +10,7 @@
 
 ## 📦 Repository Overview · `AI-Career-Guidance-System`
 
-> **Theme:** `CYBER CYAN` &nbsp;|&nbsp; **Primary Language:** `HTML` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/AI-Career-Guidance-System](https://github.com/shiva4040/AI-Career-Guidance-System)
+> **Theme:** `EMERALD FUSION` &nbsp;|&nbsp; **Primary Language:** `HTML` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/AI-Career-Guidance-System](https://github.com/shiva4040/AI-Career-Guidance-System)
 
 ### ✨ What It Does
 https://shivamprasad1001.github.io/AI-Career-Guidance-System/
@@ -37,6 +37,6 @@ https://shivamprasad1001.github.io/AI-Career-Guidance-System/
 
 <div align="center">
 
-[◀ Prev: `shiva19196.github.io`](./shiva19196.github.io.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/AI-Career-Guidance-System) &nbsp;·&nbsp; [Next: `password_manager_system` ▶](./password_manager_system.md)
+[◀ Prev: `shiva4040`](./shiva4040.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/AI-Career-Guidance-System) &nbsp;·&nbsp; [Next: `password_manager_system` ▶](./password_manager_system.md)
 
 </div>

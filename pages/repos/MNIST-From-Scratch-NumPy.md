@@ -10,7 +10,7 @@
 
 ## 📦 Repository Overview · `MNIST-From-Scratch-NumPy`
 
-> **Theme:** `EMERALD FUSION` &nbsp;|&nbsp; **Primary Language:** `Multi-Stack` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/MNIST-From-Scratch-NumPy](https://github.com/shiva4040/MNIST-From-Scratch-NumPy)
+> **Theme:** `AURORA PRISM` &nbsp;|&nbsp; **Primary Language:** `Multi-Stack` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/MNIST-From-Scratch-NumPy](https://github.com/shiva4040/MNIST-From-Scratch-NumPy)
 
 ### ✨ What It Does
 Building a Digit Recognizer using only Math and NumPy (No PyTorch)
@@ -37,6 +37,6 @@ Building a Digit Recognizer using only Math and NumPy (No PyTorch)
 
 <div align="center">
 
-[◀ Prev: `shubham1001-git`](./shubham1001-git.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/MNIST-From-Scratch-NumPy) &nbsp;·&nbsp; [Next: `Calculator` ▶](./Calculator.md)
+[◀ Prev: `shubham1001-git`](./shubham1001-git.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/MNIST-From-Scratch-NumPy) &nbsp;·&nbsp; [Next: `password_manager_system-1` ▶](./password_manager_system-1.md)
 
 </div>

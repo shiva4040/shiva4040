@@ -10,7 +10,7 @@
 
 ## 📦 Repository Overview · `AXION`
 
-> **Theme:** `EMERALD FUSION` &nbsp;|&nbsp; **Primary Language:** `Python` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/AXION](https://github.com/shiva4040/AXION)
+> **Theme:** `QUANTUM VIOLET` &nbsp;|&nbsp; **Primary Language:** `Python` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/AXION](https://github.com/shiva4040/AXION)
 
 ### ✨ What It Does
 All project specifications, architectural records, research reports, and benchmark designs are organized in this directory.
@@ -71,6 +71,6 @@ All project specifications, architectural records, research reports, and benchma
 
 <div align="center">
 
-[◀ Prev: `previewmacos`](./previewmacos.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/AXION) &nbsp;·&nbsp; [Next: `Facelock` ▶](./Facelock.md)
+[◀ Prev: `password_manager_system`](./password_manager_system.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/AXION) &nbsp;·&nbsp; [Next: `Facelock` ▶](./Facelock.md)
 
 </div>

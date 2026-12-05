@@ -81,6 +81,6 @@ Get the official multiplatform installer for your operating system:
 
 <div align="center">
 
-[◀ Prev: `finAI`](./finAI.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/previewmacos) &nbsp;·&nbsp; [Next: `AXION` ▶](./AXION.md)
+[◀ Prev: `FinAIOS`](./FinAIOS.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/previewmacos) &nbsp;·&nbsp; [Next: `Task-scheduling` ▶](./Task-scheduling.md)
 
 </div>

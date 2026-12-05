@@ -10,7 +10,7 @@
 
 ## 📦 Repository Overview · `Facelock`
 
-> **Theme:** `SOLAR FLARE` &nbsp;|&nbsp; **Primary Language:** `Python` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/Facelock](https://github.com/shiva4040/Facelock)
+> **Theme:** `AURORA PRISM` &nbsp;|&nbsp; **Primary Language:** `Python` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/Facelock](https://github.com/shiva4040/Facelock)
 
 ### ✨ What It Does
 > **Native, macOS-styled facial recognition security application for your laptop on Windows and Linux.** **FaceLock is a convenience and privacy layer on top of your operating system's lock screen — it is NOT a replacement for Windows Hello, BitLocker, or your operating system password.** FaceLock includes automated native installers for both **Windows** and **Linux**.
@@ -84,6 +84,6 @@ FaceLock includes automated native installers for both **Windows** and **Linux**
 
 <div align="center">
 
-[◀ Prev: `AXION`](./AXION.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/Facelock) &nbsp;·&nbsp; [Next: `Task-scheduling` ▶](./Task-scheduling.md)
+[◀ Prev: `AXION`](./AXION.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/Facelock) &nbsp;·&nbsp; [Next: `FinAIOS` ▶](./FinAIOS.md)
 
 </div>

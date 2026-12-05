@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../../assets/pages/repo-finAI.svg" alt="finAI Banner" width="100%" />
+<img src="../../assets/pages/repo-FinAIOS.svg" alt="FinAIOS Banner" width="100%" />
 
 **Navigation:** [🏠 Profile Home](../../README.md) · [📦 All Repos](../repos.md) · [🎞️ Slides Deck](../slides.md) · [🔬 Research](../research.md) · [🌐 shiva404.in](https://shiva404.in/)
 
@@ -8,9 +8,9 @@
 
 ---
 
-## 📦 Repository Overview · `finAI`
+## 📦 Repository Overview · `FinAIOS`
 
-> **Theme:** `CYBER CYAN` &nbsp;|&nbsp; **Primary Language:** `JavaScript` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/finAI](https://github.com/shiva4040/finAI)
+> **Theme:** `CYBER CYAN` &nbsp;|&nbsp; **Primary Language:** `JavaScript` &nbsp;|&nbsp; **Stars:** `★ 0` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/FinAIOS](https://github.com/shiva4040/FinAIOS)
 
 ### ✨ What It Does
 > **Modern Financial Platform × AI Intelligence × Premium Glass UI × Minimal Swiss Design** FinAI is a high-performance, enterprise-grade financial management system and treasury command center. Built with React, Vite, Tailwind CSS, Lucide React, and Recharts, it offers real-time ledger accounting, receivable aging, CRM client management, vendor tracking, financial reporting, and an autonomous AI copilot. Backend API documentation will be available at:
@@ -68,6 +68,6 @@ FinAI is a high-performance, enterprise-grade financial management system and tr
 
 <div align="center">
 
-[◀ Prev: `MoodifyAI`](./MoodifyAI.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/finAI) &nbsp;·&nbsp; [Next: `previewmacos` ▶](./previewmacos.md)
+[◀ Prev: `Facelock`](./Facelock.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/FinAIOS) &nbsp;·&nbsp; [Next: `previewmacos` ▶](./previewmacos.md)
 
 </div>

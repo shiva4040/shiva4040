@@ -116,6 +116,6 @@ python app.py
 
 <div align="center">
 
-[◀ Prev: `password_manager_system`](./password_manager_system.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/MoodifyAI) &nbsp;·&nbsp; [Next: `finAI` ▶](./finAI.md)
+[◀ Prev: `shiva19196.github.io`](./shiva19196.github.io.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/MoodifyAI) &nbsp;·&nbsp; [Next: `Calculator` ▶](./Calculator.md)
 
 </div>

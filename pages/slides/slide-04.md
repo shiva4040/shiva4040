@@ -13,7 +13,7 @@
 Modern React, Vite, Tailwind, and Recharts dashboards paired with fluid plasma UI/UX and interactive 3D visualizations.
 
 ### Key Takeaways
-- finAI: AI-powered financial management dashboard ([finAI Page](../repos/finAI.md))
+- FinAIOS: AI-powered financial management dashboard ([FinAIOS Page](../repos/FinAIOS.md))
 - shiva404.in: Custom interactive AI research portfolio
 - AXION: Modular intelligent automation ([AXION Page](../repos/AXION.md))
 

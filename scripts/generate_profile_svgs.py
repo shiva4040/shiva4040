@@ -686,7 +686,7 @@ def generate_repo_galaxy_svg(metrics: dict) -> str:
 
     # Guaranteed wide-spaced coordinates around center (668, 224)
     nodes = [
-        ("finAI", "#f1e05a", 668 + 105, 224 + 18, 8.5, "start", 12),
+        ("FinAIOS", "#f1e05a", 668 + 105, 224 + 18, 8.5, "start", 12),
         ("previewmacos", "#38bdf8", 668 + 115, 224 + 92, 9.0, "start", 12),
         ("AXION", "#2dd4bf", 668 - 72, 224 + 95, 8.0, "end", -12),
         ("Task-scheduling", "#a855f7", 668 - 142, 224 + 12, 8.5, "end", -12),
@@ -977,16 +977,16 @@ def generate_popular_repos_box_svg() -> str:
         (
             "SLIDE 01 / 03 · SECURITY, AFFECTIVE AI & GUIDANCE",
             [
-                ("password_manager_system", "Security & UX (★1)", "Local encryption vault + memorability study", "#fb7185", "#1f0814", "✦"),
-                ("MoodifyAI", "Affective Computing", "Facial emotion → personalized music loop", "#38bdf8", "#071426", "✧"),
-                ("AI-Career-Guidance", "Hybrid Reasoning", "Explainable skill-aware career planning", "#fbbf24", "#211404", "❖"),
+                ("password_manager_system", "Security & UX (★1)", "Local encryption vault with memorability UX", "#fb7185", "#1f0814", "✦"),
+                ("MoodifyAI", "Affective Computing", "Facial emotion to personalized music loop", "#38bdf8", "#071426", "✧"),
+                ("AI-Career-Guidance", "Hybrid Reasoning", "Explainable skill-aware career path logic", "#fbbf24", "#211404", "❖"),
             ],
         ),
         (
             "SLIDE 02 / 03 · FINTECH, NATIVE DESKTOP & AUTOMATION",
             [
-                ("finAI", "FinTech AI", "React · Vite · Tailwind · Recharts analytics", "#06b6d4", "#041424", "◈"),
-                ("previewmacos", "Native Desktop", "Python · PyQt6 · PyMuPDF PDF & image suite", "#ec4899", "#1a0624", "✦"),
+                ("FinAIOS", "FinTech AI", "React · Vite · Tailwind · Recharts suite", "#06b6d4", "#041424", "◈"),
+                ("previewmacos", "Native Desktop", "Python · PyQt6 · PyMuPDF PDF & image tool", "#ec4899", "#1a0624", "✦"),
                 ("AXION", "AI Automation", "Modular intelligent workflows in Python", "#10b981", "#031b16", "⬡"),
             ],
         ),
@@ -1007,6 +1007,11 @@ def generate_popular_repos_box_svg() -> str:
         for c_idx, (title, domain, desc, col, bg, glyph) in enumerate(cards):
             x = 34 + c_idx * 302
             y = 112
+            if len(desc) <= 34:
+                line1, line2 = desc, ""
+            else:
+                line1 = desc[:34].rsplit(" ", 1)[0]
+                line2 = desc[len(line1):].strip()
             cards_markup.append(
                 f'<g transform="translate({x}, {y})">'
                 f'<rect width="286" height="206" rx="18" fill="{bg}" fill-opacity="0.94" stroke="{col}" stroke-opacity="0.65" stroke-width="1.6"/>'
@@ -1014,8 +1019,8 @@ def generate_popular_repos_box_svg() -> str:
                 f'<text x="28" y="35" text-anchor="middle" fill="{col}" font-family="sans-serif" font-size="14" font-weight="800">{glyph}</text>'
                 f'<text x="50" y="34" fill="{col}" font-family="\'Lucida Console\', monospace" font-size="10.5" font-weight="700">{html.escape(domain.upper())}</text>'
                 f'<text x="20" y="76" fill="#ffffff" font-family="\'Arial Black\', \'Trebuchet MS\', sans-serif" font-size="16.5" font-weight="900">{html.escape(title)}</text>'
-                f'<text x="20" y="106" fill="#cbd5e1" font-family="\'Georgia\', serif" font-style="italic" font-size="12.5">{html.escape(desc[:38])}</text>'
-                f'<text x="20" y="126" fill="#94a3b8" font-family="\'Georgia\', serif" font-style="italic" font-size="12">{html.escape(desc[38:])}</text>'
+                f'<text x="20" y="106" fill="#cbd5e1" font-family="\'Georgia\', serif" font-style="italic" font-size="12.5">{html.escape(line1)}</text>'
+                f'<text x="20" y="126" fill="#94a3b8" font-family="\'Georgia\', serif" font-style="italic" font-size="12">{html.escape(line2)}</text>'
                 f'<rect x="20" y="156" width="132" height="28" rx="14" fill="{col}" fill-opacity="0.18" stroke="{col}" stroke-opacity="0.5"/>'
                 f'<text x="86" y="174" text-anchor="middle" fill="{col}" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700">OPEN REPO PAGE →</text>'
                 f'<rect x="20" y="194" width="246" height="3" rx="1.5" fill="{col}" fill-opacity="0.6"/>'

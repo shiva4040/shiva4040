@@ -235,7 +235,7 @@ Click any **Open Page →** link below to read that repository's custom themed b
     (PAGES_DIR / "repos.md").write_text(repos_hub_md, encoding="utf-8")
 
     # 2b. Generate dedicated Popular Repositories Multi-Page Hub (pages/popular-repos.md)
-    popular_names = ["password_manager_system", "MoodifyAI", "AI-Career-Guidance-System", "finAI", "previewmacos", "AXION", "Task-scheduling", "Facelock", "MNIST-From-Scratch-NumPy"]
+    popular_names = ["password_manager_system", "MoodifyAI", "AI-Career-Guidance-System", "FinAIOS", "previewmacos", "AXION", "Task-scheduling", "Facelock", "MNIST-From-Scratch-NumPy"]
     popular_rows = []
     for r in repos:
         if r["name"] in popular_names:
@@ -281,9 +281,9 @@ Click any **Open Page →** link below to read that repository's custom themed b
         ("03", "Native & On-Device Systems", "previewmacos, Facelock & Task-scheduling for low-latency execution", "SLIDE 03 / 06 · EDGE & NATIVE", "#10b981", "#22d3ee", "#031b1a",
          "High-speed local apps that run natively on desktop and mobile hardware without cloud dependency.",
          ["previewmacos: Fast PyQt6 + PyMuPDF PDF/image viewer with signing & redaction", "Task-scheduling: Touchless Android automation in Kotlin for Galaxy Tab A9", "Facelock: Real-time OpenCV biometric authentication"]),
-        ("04", "FinTech & Full-Stack Fusion", "finAI + shiva404.in interactive glassmorphic web engineering", "SLIDE 04 / 06 · FULL-STACK", "#f59e0b", "#fb7185", "#1f1005",
+        ("04", "FinTech & Full-Stack Fusion", "FinAIOS + shiva404.in interactive glassmorphic web engineering", "SLIDE 04 / 06 · FULL-STACK", "#f59e0b", "#fb7185", "#1f1005",
          "Modern React, Vite, Tailwind, and Recharts dashboards paired with fluid plasma UI/UX and interactive 3D visualizations.",
-         ["finAI: AI-powered financial management dashboard ([finAI Page](../repos/finAI.md))", "shiva404.in: Custom interactive AI research portfolio", "AXION: Modular intelligent automation ([AXION Page](../repos/AXION.md))"]),
+         ["FinAIOS: AI-powered financial management dashboard ([FinAIOS Page](../repos/FinAIOS.md))", "shiva404.in: Custom interactive AI research portfolio", "AXION: Modular intelligent automation ([AXION Page](../repos/AXION.md))"]),
         ("05", "First-Principles Deep Learning", "MNIST-From-Scratch-NumPy & Neuro-Symbolic Guidance", "SLIDE 05 / 06 · MATH & ML", "#a855f7", "#38bdf8", "#0e0724",
          "Implementing forward/backward propagation, gradient descent, and hybrid symbolic-neural reasoning from scratch.",
          ["Pure NumPy & linear algebra digit recognizer (zero PyTorch)", "Explainable career path reasoning ([AI-Career-Guidance-System](../repos/AI-Career-Guidance-System.md))", "Local security vault UX research ([password_manager_system](../repos/password_manager_system.md))"]),

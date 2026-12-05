@@ -10,7 +10,7 @@
 
 ## 📦 Repository Overview · `password_manager_system`
 
-> **Theme:** `PLASMA MAGENTA` &nbsp;|&nbsp; **Primary Language:** `HTML` &nbsp;|&nbsp; **Stars:** `★ 1` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/password_manager_system](https://github.com/shiva4040/password_manager_system)
+> **Theme:** `SOLAR FLARE` &nbsp;|&nbsp; **Primary Language:** `HTML` &nbsp;|&nbsp; **Stars:** `★ 1` &nbsp;|&nbsp; **Source:** [https://github.com/shiva4040/password_manager_system](https://github.com/shiva4040/password_manager_system)
 
 ### ✨ What It Does
 A simple and secure **Password Manager** built with **Flask** and **HTML/CSS/JavaScript**. It allows users to store, retrieve, and manage passwords for different websites/apps securely. ✅ **Offline Mode** – Works without an internet connection. ✅ **Store & Retrieve Passwords** – Securely save credentials for different accounts.
@@ -115,6 +115,6 @@ Got ideas or impro
 
 <div align="center">
 
-[◀ Prev: `AI-Career-Guidance-System`](./AI-Career-Guidance-System.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/password_manager_system) &nbsp;·&nbsp; [Next: `MoodifyAI` ▶](./MoodifyAI.md)
+[◀ Prev: `AI-Career-Guidance-System`](./AI-Career-Guidance-System.md) &nbsp;·&nbsp; [📦 Back to Repo Hub](../repos.md) &nbsp;·&nbsp; [🚀 Open on GitHub](https://github.com/shiva4040/password_manager_system) &nbsp;·&nbsp; [Next: `AXION` ▶](./AXION.md)
 
 </div>
