@@ -1,4 +1,4 @@
-// GitHub Plasma 3D Skin & Theme Center v2.4.3
+// GitHub Plasma 3D Skin & Theme Center v2.4.4
 // Default: Restored v2.0.0 Plasma 3D + WinterIsComing Box Snow, plus Change Themes Menu Bar Studio with 7 Distinct Archetypes
 (() => {
   const BOX_SELECTOR =
@@ -125,6 +125,26 @@
       hfont: 'Georgia, "Times New Roman", serif',
       bg3d: false,
       snow: false,
+      tilt: false,
+    },
+    {
+      id: 'obsidian-linear',
+      name: 'Obsidian Linear',
+      cls: 'theme-obsidian-linear',
+      bg: '#08090e',
+      s1: 'rgba(13, 16, 26, 0.88)',
+      s2: 'rgba(17, 21, 34, 0.92)',
+      a1: '#6366f1',
+      a2: '#38bdf8',
+      a3: '#818cf8',
+      text: '#f8fafc',
+      muted: '#94a3b8',
+      border: 'rgba(148, 163, 184, 0.24)',
+      radius: '12px',
+      font: '-apple-system, BlinkMacSystemFont, "Inter", sans-serif',
+      hfont: '"Inter", "Space Grotesk", sans-serif',
+      bg3d: true,
+      snow: true,
       tilt: false,
     },
     {
@@ -265,7 +285,7 @@
     const isOff = !customMode && t.id === 'native-github';
     const html = document.documentElement;
 
-    document.body.classList.remove('theme-arctic', 'theme-crt', 'theme-editorial', 'theme-linear', 'theme-retro-amber', 'theme-pop-zine');
+    document.body.classList.remove('theme-arctic', 'theme-crt', 'theme-editorial', 'theme-linear', 'theme-obsidian-linear', 'theme-retro-amber', 'theme-pop-zine');
     document.body.classList.toggle('shiva-plasma-theme', !isOff);
     if (isOff) {
       if (html.getAttribute('data-color-mode') !== ORIG_COLOR_MODE) {
@@ -341,8 +361,25 @@
       <text x="34" y="156" fill="#27272a" font-family="'Segoe UI', sans-serif" font-size="14.5" font-weight="600">${esc(sub)}</text>
     </svg>`;
 
+  const makeObsidianBannerHtml = (tag, title) => {
+    const shortTag = String(tag || 'GITHUB').split('/')[0].trim().split(/\s+/)[0] || 'GITHUB';
+    const cleanTitle = String(title || 'GitHub').replace(/\s+/g, ' ').trim();
+    return `
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 94" role="img" aria-label="${esc(cleanTitle)}">
+      <rect width="960" height="94" rx="12" fill="#0b0e17"/>
+      <text x="26" y="34" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">${esc(shortTag)}</text>
+      <text x="26" y="66" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="24" font-weight="800">${esc(cleanTitle)}</text>
+      <g transform="translate(788, 28)">
+        <rect width="144" height="32" rx="16" fill="#111827" stroke="rgba(148, 163, 184, 0.35)" stroke-width="1"/>
+        <circle cx="20" cy="16" r="4.5" fill="#38bdf8"/>
+        <text x="32" y="20" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="12" font-weight="600">Obsidian Linear</text>
+      </g>
+    </svg>`;
+  };
+
   const makeBannerHtml = (tag, title, sub, c1, c2) => {
     if (!customMode && themeId === 'retro-pop') return makePopZineBannerHtml(tag, title, sub);
+    if (!customMode && themeId === 'obsidian-linear') return makeObsidianBannerHtml(tag, title);
     return `
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 175" role="img" aria-label="${esc(title)}">
       <defs>

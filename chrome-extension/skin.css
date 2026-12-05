@@ -1,4 +1,4 @@
-/* GitHub Plasma 3D Skin & Theme Center v2.4.3
+/* GitHub Plasma 3D Skin & Theme Center v2.4.4
    Default: Plasma 3D Classic (v2.0.0 restored) + 6 Completely Distinct Theme Archetypes */
 
 body.shiva-plasma-theme,
@@ -684,6 +684,49 @@ body.shiva-plasma-theme.theme-arctic .js-yearly-contributions .border {
   backdrop-filter: blur(22px) saturate(180%) !important;
   background: linear-gradient(145deg, rgba(14, 34, 58, 0.72), rgba(8, 22, 42, 0.78)) !important;
   box-shadow: 0 12px 36px rgba(56, 189, 248, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.22) !important;
+}
+
+/* Archetype: Obsidian Linear (Sleek Midnight Glass, Hairline Borders, 3D Wireframe + Snow) */
+body.shiva-plasma-theme.theme-obsidian-linear {
+  background: radial-gradient(circle at 20% 10%, rgba(99, 102, 241, 0.12), transparent 42%), #08090e !important;
+}
+body.shiva-plasma-theme.theme-obsidian-linear .pinned-item-list-item,
+body.shiva-plasma-theme.theme-obsidian-linear #user-repositories-list > ul > li,
+body.shiva-plasma-theme.theme-obsidian-linear .h-card,
+body.shiva-plasma-theme.theme-obsidian-linear .js-yearly-contributions .border,
+body.shiva-plasma-theme.theme-obsidian-linear .activity-overview-box,
+body.shiva-plasma-theme.theme-obsidian-linear .contribution-activity-listing,
+body.shiva-plasma-theme.theme-obsidian-linear .repository-content .Box,
+body.shiva-plasma-theme.theme-obsidian-linear .Layout-sidebar .BorderGrid-cell,
+body.shiva-plasma-theme.theme-obsidian-linear .blankslate,
+body.shiva-plasma-theme.theme-obsidian-linear .Box--spacious,
+body.shiva-plasma-theme.theme-obsidian-linear footer.footer,
+body.shiva-plasma-theme.theme-obsidian-linear .shiva-injected-banner {
+  animation: none !important;
+  background: rgba(13, 16, 26, 0.86) !important;
+  border: 1px solid rgba(148, 163, 184, 0.22) !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.42) !important;
+}
+body.shiva-plasma-theme.theme-obsidian-linear .h-card .p-name,
+body.shiva-plasma-theme.theme-obsidian-linear #user-repositories-list h3 a,
+body.shiva-plasma-theme.theme-obsidian-linear .pinned-item-list-item .repo {
+  background: none !important;
+  -webkit-text-fill-color: #f8fafc !important;
+  color: #f8fafc !important;
+}
+body.shiva-plasma-theme.theme-obsidian-linear .UnderlineNav-item.selected,
+body.shiva-plasma-theme.theme-obsidian-linear .UnderlineNav-item[aria-current="page"] {
+  border-bottom-color: #6366f1 !important;
+  color: #f8fafc !important;
+}
+body.shiva-plasma-theme.theme-obsidian-linear #shiva-plasma-bar {
+  background: rgba(10, 12, 22, 0.92) !important;
+  border: 1px solid rgba(129, 140, 248, 0.45) !important;
+}
+body.shiva-plasma-theme.theme-obsidian-linear .shiva-hud-btn.active {
+  border-color: #818cf8 !important;
+  background: rgba(99, 102, 241, 0.22) !important;
+  color: #e0e7ff !important;
 }
 
 /* Archetype: Linear Executive Dark (Restrained, Minimal, No Pulse) */

@@ -1,4 +1,4 @@
-# GitHub Plasma 3D Skin & Theme Center (`v2.4.3`)
+# GitHub Plasma 3D Skin & Theme Center (`v2.4.4`)
 
 Restores your full **`Plasma 3D (Yours)`** heavy-animated theme as the default experience while adding a **`Change Themes`** Theme Center in GitHub's menu bar and bottom-right dock with **7 completely distinct theme archetypes** and a **live Custom Theme Builder**.
 
@@ -23,8 +23,9 @@ Restores your full **`Plasma 3D (Yours)`** heavy-animated theme as the default e
 3. **Retro Amber Arcade:** Crisp amber (`#ffb000`) & phosphor green (`#33ff00`) bevelled pixel boxes with hard offset shadows and cleanly spaced retro badge/bubble pills.
 3. **Arctic Frosted:** Translucent ice-glass panels with snowfall and frosted cyan borders.
 3. **Retro CRT Matrix:** Phosphor green-on-black terminal, `0px` sharp square boxes, scanline overlay, and monospace everywhere.
-4. **Editorial Ivory:** Warm ivory paper (`#f6f3eb`), crisp white cards with hard ink borders (`2px solid #18181b`) and offset shadows, and serif headings.
-5. **Linear Carbon:** Minimalist obsidian dark UI with clean `1px` hairlines and zero distracting pulses.
+5. **Editorial Ivory:** Warm ivory paper (`#f6f3eb`), crisp white cards with hard ink borders (`2px solid #18181b`) and offset shadows, and serif headings.
+6. **Obsidian Linear:** Sleek midnight glass (`#08090e`) with crisp hairline borders, subtle 3D wireframe cube & gentle snowfall.
+7. **Linear Carbon:** Minimalist obsidian dark UI with clean `1px` hairlines and zero distracting pulses.
 6. **Solar Flare HUD:** Molten amber & crimson cybernetic theme with 3D canvas backdrop.
 7. **GitHub Stock:** Instant one-click revert to native GitHub styling.
 8. **Custom Theme Builder:** Live color pickers (**Background**, **Card Surface**, **Primary & Secondary Accents**), **Font Style**, **Card Corners**, and independent **3D / Tilt / Snow / Fairy Lights / Density / Wind / Speed** controls.
@@ -32,7 +33,7 @@ Restores your full **`Plasma 3D (Yours)`** heavy-animated theme as the default e
 ---
 
 ## 📦 Install in Chrome / Edge / Brave (Free)
-1. Download [`github-plasma-3d-skin-v2.4.3.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.4.3.zip) and unzip it.
+1. Download [`github-plasma-3d-skin-v2.4.4.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.4.4.zip) and unzip it.
 2. Open `chrome://extensions` (or `edge://extensions`) and enable **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder.
 4. Refresh GitHub — your **Plasma 3D + Snow** look loads automatically, and you can switch or customize themes anytime via **`🎨 Change Themes`**!
