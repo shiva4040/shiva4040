@@ -1,4 +1,4 @@
-// GitHub Plasma 3D Skin v1.4.0 — Animated Section Banners, 2-Col Bento Cards, 3D Tilt & Snow HUD
+// GitHub Plasma 3D Skin v1.5.0 — Heavy Animated Section Banners, Ambient Plasma Particle Stream, 3D Tilt & Snow HUD
 (() => {
   const TILT_SELECTOR =
     '.pinned-item-list-item, #user-repositories-list > ul > li, .Layout-sidebar .BorderGrid-cell, .timeline-comment, .col-12.d-block.width-full.py-4.border-bottom';
@@ -15,38 +15,57 @@
   let snowEnabled = localStorage.getItem('shiva_snow') === '1';
   let themeIdx = Number(localStorage.getItem('shiva_theme_idx') || 0) % THEMES.length;
 
-  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const esc = (s) =>
+    String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   const makeBannerHtml = (tag, title, sub, c1, c2) => `
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 150" role="img" aria-label="${esc(title)}">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 175" role="img" aria-label="${esc(title)}">
       <defs>
         <linearGradient id="sbBg" x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stop-color="#050816"/><stop offset="55%" stop-color="#0e0b26"/><stop offset="100%" stop-color="#041220"/>
         </linearGradient>
         <linearGradient id="sbBr" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="${c2}"/>
+          <stop offset="0%" stop-color="${c1}"/><stop offset="50%" stop-color="${c2}"/><stop offset="100%" stop-color="#fde047"/>
         </linearGradient>
       </defs>
-      <rect width="960" height="150" fill="url(#sbBg)"/>
-      <circle cx="840" cy="75" r="88" fill="${c1}" fill-opacity="0.16">
-        <animate attributeName="r" values="76;98;76" dur="5s" repeatCount="indefinite"/>
+      <rect width="960" height="175" fill="url(#sbBg)"/>
+      <circle cx="820" cy="86" r="100" fill="${c1}" fill-opacity="0.18">
+        <animate attributeName="r" values="80;112;80" dur="4.2s" repeatCount="indefinite"/>
       </circle>
-      <path fill="${c1}" fill-opacity="0.22">
-        <animate attributeName="d" dur="6s" repeatCount="indefinite"
-          values="M 0 118 C 220 82, 480 142, 740 100 C 860 82, 910 120, 960 96 L 960 150 L 0 150 Z;
-                  M 0 100 C 220 138, 480 84, 740 124 C 860 140, 910 88, 960 112 L 960 150 L 0 150 Z;
-                  M 0 118 C 220 82, 480 142, 740 100 C 860 82, 910 120, 960 96 L 960 150 L 0 150 Z"/>
+      <circle cx="240" cy="145" r="78" fill="${c2}" fill-opacity="0.16">
+        <animate attributeName="cx" values="180;340;180" dur="6.5s" repeatCount="indefinite"/>
+      </circle>
+      <path fill="${c1}" fill-opacity="0.24">
+        <animate attributeName="d" dur="5.5s" repeatCount="indefinite"
+          values="M 0 132 C 220 92, 480 162, 740 112 C 860 90, 910 136, 960 108 L 960 175 L 0 175 Z;
+                  M 0 110 C 220 156, 480 92, 740 138 C 860 156, 910 96, 960 124 L 960 175 L 0 175 Z;
+                  M 0 132 C 220 92, 480 162, 740 112 C 860 90, 910 136, 960 108 L 960 175 L 0 175 Z"/>
       </path>
-      <g transform="translate(860, 75)">
-        <circle r="34" fill="none" stroke="${c1}" stroke-opacity="0.5" stroke-dasharray="6 4">
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+      <path fill="${c2}" fill-opacity="0.2">
+        <animate attributeName="d" dur="7.5s" repeatCount="indefinite"
+          values="M 0 144 C 240 168, 500 100, 760 144 C 860 162, 910 112, 960 138 L 960 175 L 0 175 Z;
+                  M 0 124 C 240 96, 500 164, 760 116 C 860 96, 910 148, 960 118 L 960 175 L 0 175 Z;
+                  M 0 144 C 240 168, 500 100, 760 144 C 860 162, 910 112, 960 138 L 960 175 L 0 175 Z"/>
+      </path>
+      <g transform="translate(856, 86)">
+        <circle r="44" fill="none" stroke="${c1}" stroke-opacity="0.55" stroke-dasharray="8 5">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
         </circle>
-        <polygon points="0,-20 18,0 0,20 -18,0" fill="${c2}" fill-opacity="0.65" stroke="#ffffff" stroke-opacity="0.7"/>
+        <circle r="32" fill="none" stroke="${c2}" stroke-opacity="0.5" stroke-dasharray="4 6">
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6s" repeatCount="indefinite"/>
+        </circle>
+        <polygon points="0,-22 20,0 0,22 -20,0" fill="${c2}" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.8">
+          <animateTransform attributeName="transform" type="scale" values="0.92;1.12;0.92" dur="2.6s" repeatCount="indefinite"/>
+        </polygon>
       </g>
-      <text x="34" y="42" fill="${c1}" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">${esc(tag)}</text>
-      <text x="34" y="84" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="30" font-weight="900">${esc(title)}</text>
-      <text x="34" y="114" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="14">${esc(sub)}</text>
-      <rect x="1" y="1" width="958" height="148" rx="19" fill="none" stroke="url(#sbBr)" stroke-width="2"/>
+      <circle cy="34" r="3" fill="${c1}">
+        <animate attributeName="cx" values="20;940" dur="4.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;1;0" dur="4.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="36" y="46" fill="${c1}" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">${esc(tag)}</text>
+      <text x="36" y="92" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="32" font-weight="900">${esc(title)}</text>
+      <text x="36" y="124" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="14.5">${esc(sub)}</text>
+      <rect x="1" y="1" width="958" height="173" rx="20" fill="none" stroke="url(#sbBr)" stroke-width="2"/>
     </svg>`;
 
   const injectSectionBanner = () => {
@@ -65,19 +84,22 @@
 
     if (tab === 'repositories') {
       host = document.querySelector('#user-repositories-list')?.parentElement || document.querySelector('.Layout-main');
-      cfg = ['REPOSITORIES UNIVERSE // PLASMA BENTO GRID', `${pathParts[0] || 'GitHub'} Repositories`, 'All public systems stylized with alternating plasma glass cards & 3D tilt.', '#22d3ee', '#ec4899'];
+      cfg = ['REPOSITORIES UNIVERSE // PLASMA BENTO GRID', `${pathParts[0] || 'GitHub'} Repositories`, 'All public systems transformed into animated 2-column plasma glass cards with 3D tilt.', '#22d3ee', '#ec4899'];
     } else if (tab === 'projects') {
       host = document.querySelector('.Layout-main');
       cfg = ['PROJECTS MATRIX // 3D ROADMAP ENGINE', `${pathParts[0] || 'GitHub'} Projects`, 'Interactive project boards and roadmap views inside the Plasma 3D theme.', '#a855f7', '#fbbf24'];
     } else if (tab === 'packages') {
       host = document.querySelector('.Layout-main');
-      cfg = ['PACKAGES & CONTAINERS // ARTIFACT VAULT', `${pathParts[0] || 'GitHub'} Packages`, 'Container registries and published packages framed in plasma glass.', '#10b981', '#22d3ee'];
+      cfg = ['PACKAGES & CONTAINERS // ARTIFACT VAULT', `${pathParts[0] || 'GitHub'} Packages`, 'Container registries and published packages framed in animated plasma glass.', '#10b981', '#22d3ee'];
     } else if (tab === 'stars') {
       host = document.querySelector('.Layout-main');
-      cfg = ['STARRED CONSTELLATION // CURATED GALAXY', `${pathParts[0] || 'GitHub'} Starred Repositories`, 'Highlighted open-source stars rendered in cosmic plasma cards.', '#f59e0b', '#fb7185'];
+      cfg = ['STARRED CONSTELLATION // CURATED GALAXY', `${pathParts[0] || 'GitHub'} Starred Repositories`, 'Highlighted open-source stars rendered in cosmic plasma Bento cards.', '#f59e0b', '#fb7185'];
     } else if (pathParts.length >= 2 && document.querySelector('.repository-content')) {
       host = document.querySelector('.repository-content');
       cfg = ['REPOSITORY CORE // DEEP PLASMA VIEW', `${pathParts[0]} / ${pathParts[1]}`, 'File tree, code viewer, commits, README, Issues, Actions & Settings unified in Plasma 3D.', '#22d3ee', '#a855f7'];
+    } else if (pathParts.length === 1 && !tab && document.querySelector('.js-yearly-contributions') && !document.querySelector('.profile-readme img[src*="v2-hero-fusion"]')) {
+      host = document.querySelector('.Layout-main');
+      cfg = ['PROFILE OVERVIEW // PLASMA 3D ENGINE', `@${pathParts[0]} · GitHub Overview`, 'Neon contribution calendar, glowing Popular cards, Activity Overview & drifting plasma.', '#22d3ee', '#ec4899'];
     }
 
     if (!host || !cfg) {
@@ -164,6 +186,16 @@
     resize();
     window.addEventListener('resize', resize);
 
+    // Ambient Plasma Motes + Optional WinterIsComing Snowflakes
+    const plasmaMotes = Array.from({ length: 36 }, (_, i) => ({
+      x: Math.random() * window.innerWidth,
+      y: Math.random() * window.innerHeight,
+      r: 1.5 + (i % 3) * 0.8,
+      vx: ((i % 5) - 2) * 0.25,
+      vy: ((i % 3) - 1) * 0.22 - 0.15,
+      col: ['#22d3ee', '#ec4899', '#a855f7', '#34d399'][i % 4],
+    }));
+
     const flakes = Array.from({ length: 110 }, () => ({
       x: Math.random() * window.innerWidth,
       y: Math.random() * window.innerHeight,
@@ -172,25 +204,40 @@
       vx: -0.35 + Math.random() * 0.7,
     }));
 
-    let rafId = 0;
     const loop = () => {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      if (!snowEnabled) return;
-      ctx.fillStyle = 'rgba(224, 242, 254, 0.82)';
-      for (const f of flakes) {
-        f.y += f.vy;
-        f.x += f.vx;
-        if (f.y > canvas.height) { f.y = -6; f.x = Math.random() * canvas.width; }
-        if (f.x > canvas.width) f.x = 0;
-        if (f.x < 0) f.x = canvas.width;
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fill();
+
+      if (skinEnabled) {
+        for (const m of plasmaMotes) {
+          m.x = (m.x + m.vx + canvas.width) % canvas.width;
+          m.y = (m.y + m.vy + canvas.height) % canvas.height;
+          ctx.beginPath();
+          ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+          ctx.fillStyle = m.col;
+          ctx.globalAlpha = 0.42;
+          ctx.fill();
+        }
+        ctx.globalAlpha = 1;
       }
-      rafId = requestAnimationFrame(loop);
+
+      if (snowEnabled) {
+        ctx.fillStyle = 'rgba(224, 242, 254, 0.82)';
+        for (const f of flakes) {
+          f.y += f.vy;
+          f.x += f.vx;
+          if (f.y > canvas.height) { f.y = -6; f.x = Math.random() * canvas.width; }
+          if (f.x > canvas.width) f.x = 0;
+          if (f.x < 0) f.x = canvas.width;
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+
+      requestAnimationFrame(loop);
     };
 
-    if (snowEnabled) loop();
+    requestAnimationFrame(loop);
 
     skinBtn.addEventListener('click', () => {
       skinEnabled = !skinEnabled;
@@ -219,9 +266,6 @@
       localStorage.setItem('shiva_snow', snowEnabled ? '1' : '0');
       snowBtn.classList.toggle('active', snowEnabled);
       snowBtn.textContent = snowEnabled ? '❄️ Snow: ON' : '❄️ Snow: OFF';
-      cancelAnimationFrame(rafId);
-      if (snowEnabled) loop();
-      else ctx.clearRect(0, 0, canvas.width, canvas.height);
     });
   };
 
