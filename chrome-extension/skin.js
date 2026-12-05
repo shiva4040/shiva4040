@@ -1,4 +1,4 @@
-// GitHub Plasma 3D Skin & Theme Center v2.2.0
+// GitHub Plasma 3D Skin & Theme Center v2.4.2
 // Default: Restored v2.0.0 Plasma 3D + WinterIsComing Box Snow, plus Change Themes Menu Bar Studio with 7 Distinct Archetypes
 (() => {
   const BOX_SELECTOR =
@@ -368,7 +368,10 @@
     let cfg = null;
     let host = null;
 
-    if (tab === 'repositories') {
+    if (url.pathname.startsWith('/notifications')) {
+      host = document.querySelector('.PageLayout-content') || document.querySelector('.js-notifications-container') || document.querySelector('main .container-xl');
+      cfg = ['NOTIFICATION CENTER // INBOX', 'GitHub Notifications', 'Triage alerts, mentions, reviews & activity styled cleanly inside your active theme.', c1, c2];
+    } else if (tab === 'repositories') {
       host = document.querySelector('#user-repositories-list')?.parentElement || document.querySelector('.Layout-main');
       cfg = ['REPOSITORIES UNIVERSE // BENTO GRID', `${parts[0] || 'GitHub'} Repositories`, 'All repositories styled with live theme cards, 3D tilt & custom typography.', c1, c2];
     } else if (tab === 'projects') {

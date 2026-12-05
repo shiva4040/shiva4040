@@ -1,5 +1,44 @@
-/* GitHub Plasma 3D Skin & Theme Center v2.2.0
+/* GitHub Plasma 3D Skin & Theme Center v2.4.2
    Default: Plasma 3D Classic (v2.0.0 restored) + 6 Completely Distinct Theme Archetypes */
+
+body.shiva-plasma-theme,
+body.shiva-plasma-theme [data-color-mode],
+body.shiva-plasma-theme [data-dark-theme],
+body.shiva-plasma-theme [data-light-theme],
+body.shiva-plasma-theme #__primerPortalRoot__,
+body.shiva-plasma-theme [data-portal-root] {
+  --bgColor-default: var(--sp-bg) !important;
+  --bgColor-muted: var(--sp-surface) !important;
+  --bgColor-inset: var(--sp-bg) !important;
+  --overlay-bgColor: var(--sp-surface) !important;
+  --overlay-borderColor: var(--sp-border) !important;
+  --overlay-backdrop-bgColor: rgba(3, 5, 13, 0.56) !important;
+  --color-canvas-default: var(--sp-bg) !important;
+  --color-canvas-subtle: var(--sp-surface) !important;
+  --color-canvas-inset: var(--sp-bg) !important;
+  --color-canvas-overlay: var(--sp-surface) !important;
+  --borderColor-default: var(--sp-border) !important;
+  --borderColor-muted: var(--sp-border) !important;
+  --color-border-default: var(--sp-border) !important;
+  --color-border-muted: var(--sp-border) !important;
+  --fgColor-default: var(--sp-text) !important;
+  --color-fg-default: var(--sp-text) !important;
+  --fgColor-muted: var(--sp-muted) !important;
+  --color-fg-muted: var(--sp-muted) !important;
+  --color-fg-subtle: var(--sp-muted) !important;
+  --color-accent-fg: var(--sp-accent1) !important;
+  --fgColor-accent: var(--sp-accent1) !important;
+  --fgColor-link: var(--sp-accent1) !important;
+  --control-bgColor-rest: var(--sp-surface) !important;
+  --control-bgColor-hover: color-mix(in srgb, var(--sp-accent1) 18%, var(--sp-surface)) !important;
+  --control-fgColor-rest: var(--sp-text) !important;
+  --control-borderColor-rest: var(--sp-border) !important;
+  --button-default-bgColor-rest: var(--sp-surface) !important;
+  --button-default-bgColor-hover: color-mix(in srgb, var(--sp-accent1) 20%, var(--sp-surface)) !important;
+  --button-default-fgColor-rest: var(--sp-text) !important;
+  --button-default-borderColor-rest: var(--sp-border) !important;
+  --buttonCounter-default-bgColor-rest: color-mix(in srgb, var(--sp-accent1) 22%, transparent) !important;
+}
 
 body.shiva-plasma-theme {
   --sp-bg: #03050d;
@@ -16,23 +55,6 @@ body.shiva-plasma-theme {
   --sp-font: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --sp-heading-font: "Space Grotesk", "Segoe UI", sans-serif;
 
-  --bgColor-default: var(--sp-bg) !important;
-  --bgColor-muted: var(--sp-surface) !important;
-  --bgColor-inset: var(--sp-bg) !important;
-  --color-canvas-default: var(--sp-bg) !important;
-  --color-canvas-subtle: var(--sp-surface) !important;
-  --color-canvas-inset: var(--sp-bg) !important;
-  --borderColor-default: var(--sp-border) !important;
-  --borderColor-muted: var(--sp-border) !important;
-  --color-border-default: var(--sp-border) !important;
-  --color-border-muted: var(--sp-border) !important;
-  --fgColor-default: var(--sp-text) !important;
-  --color-fg-default: var(--sp-text) !important;
-  --fgColor-muted: var(--sp-muted) !important;
-  --color-fg-muted: var(--sp-muted) !important;
-  --color-accent-fg: var(--sp-accent1) !important;
-  --fgColor-accent: var(--sp-accent1) !important;
-
   background:
     radial-gradient(circle at 14% 10%, color-mix(in srgb, var(--sp-accent1) 20%, transparent), transparent 38%),
     radial-gradient(circle at 86% 18%, color-mix(in srgb, var(--sp-accent2) 18%, transparent), transparent 40%),
@@ -47,18 +69,121 @@ body.shiva-plasma-theme {
    ======================================================================== */
 
 /* Archetype: Swiss Editorial Light (Crisp Ivory Paper, Hard Shadows, Serif Headings) */
+body.shiva-plasma-theme.theme-editorial,
+body.shiva-plasma-theme.theme-editorial [data-color-mode],
+body.shiva-plasma-theme.theme-editorial [data-dark-theme],
+body.shiva-plasma-theme.theme-editorial [data-light-theme],
+body.shiva-plasma-theme.theme-editorial #__primerPortalRoot__,
+body.shiva-plasma-theme.theme-editorial [data-portal-root] {
+  --bgColor-default: #f6f3eb !important;
+  --bgColor-muted: #ffffff !important;
+  --bgColor-inset: #ede8dc !important;
+  --overlay-bgColor: #ffffff !important;
+  --overlay-borderColor: #18181b !important;
+  --overlay-backdrop-bgColor: rgba(24, 24, 27, 0.42) !important;
+  --color-canvas-default: #f6f3eb !important;
+  --color-canvas-subtle: #ffffff !important;
+  --color-canvas-inset: #ede8dc !important;
+  --color-canvas-overlay: #ffffff !important;
+  --control-bgColor-rest: #ffffff !important;
+  --control-bgColor-hover: #f4f4f5 !important;
+  --control-bgColor-active: #e4e4e7 !important;
+  --control-fgColor-rest: #18181b !important;
+  --control-borderColor-rest: #18181b !important;
+  --button-default-bgColor-rest: #ffffff !important;
+  --button-default-bgColor-hover: #f4f4f5 !important;
+  --button-default-fgColor-rest: #18181b !important;
+  --button-default-borderColor-rest: #18181b !important;
+  --buttonCounter-default-bgColor-rest: #e4e4e7 !important;
+  --fgColor-default: #18181b !important;
+  --color-fg-default: #18181b !important;
+  --fgColor-muted: #52525b !important;
+  --color-fg-muted: #52525b !important;
+  --fgColor-link: #b91c1c !important;
+  --borderColor-default: #18181b !important;
+  --borderColor-muted: rgba(24, 24, 27, 0.28) !important;
+}
 body.shiva-plasma-theme.theme-editorial {
   background: #f6f3eb !important;
+  color: #18181b !important;
 }
+body.shiva-plasma-theme.theme-editorial .AppHeader,
+body.shiva-plasma-theme.theme-editorial #repository-container-header,
+body.shiva-plasma-theme.theme-editorial .pagehead {
+  background: rgba(246, 243, 235, 0.96) !important;
+  backdrop-filter: none !important;
+  border-bottom: 2px solid #18181b !important;
+  color: #18181b !important;
+  z-index: 120 !important;
+}
+body.shiva-plasma-theme.theme-editorial .AppHeader a,
+body.shiva-plasma-theme.theme-editorial .UnderlineNav-item,
+body.shiva-plasma-theme.theme-editorial .markdown-body,
+body.shiva-plasma-theme.theme-editorial .color-fg-muted {
+  color: #27272a !important;
+}
+body.shiva-plasma-theme.theme-editorial .Overlay,
+body.shiva-plasma-theme.theme-editorial [role="dialog"]:not(#shiva-theme-panel),
+body.shiva-plasma-theme.theme-editorial dialog,
+body.shiva-plasma-theme.theme-editorial [popover]:not(#shiva-theme-panel),
+body.shiva-plasma-theme.theme-editorial anchored-position,
+body.shiva-plasma-theme.theme-editorial [role="menu"],
+body.shiva-plasma-theme.theme-editorial [role="listbox"],
+body.shiva-plasma-theme.theme-editorial #__primerPortalRoot__ > div,
+body.shiva-plasma-theme.theme-editorial [data-portal-root] > div,
+body.shiva-plasma-theme.theme-editorial .dropdown-menu,
+body.shiva-plasma-theme.theme-editorial .SelectMenu-modal,
+body.shiva-plasma-theme.theme-editorial .Popover-message,
+body.shiva-plasma-theme.theme-editorial .details-menu,
+body.shiva-plasma-theme.theme-editorial details-menu,
+body.shiva-plasma-theme.theme-editorial ul[role="menu"],
+body.shiva-plasma-theme.theme-editorial ul[role="listbox"],
+body.shiva-plasma-theme.theme-editorial [class*="prc-Dialog-Dialog"],
+body.shiva-plasma-theme.theme-editorial [class*="prc-Overlay"] {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #18181b !important;
+  border: 2px solid #18181b !important;
+  box-shadow: 5px 5px 0 #18181b !important;
+  z-index: 9999 !important;
+}
+body.shiva-plasma-theme.theme-editorial .Overlay-header,
+body.shiva-plasma-theme.theme-editorial .Overlay-body,
+body.shiva-plasma-theme.theme-editorial .Overlay-footer,
+body.shiva-plasma-theme.theme-editorial .ActionListWrap,
+body.shiva-plasma-theme.theme-editorial .SelectMenu-header,
+body.shiva-plasma-theme.theme-editorial .SelectMenu-list,
+body.shiva-plasma-theme.theme-editorial .SelectMenu-footer,
+body.shiva-plasma-theme.theme-editorial [role="dialog"]:not(#shiva-theme-panel) > div,
+body.shiva-plasma-theme.theme-editorial [role="dialog"]:not(#shiva-theme-panel) nav,
+body.shiva-plasma-theme.theme-editorial dialog > div {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #18181b !important;
+}
+body.shiva-plasma-theme.theme-editorial [role="dialog"]:not(#shiva-theme-panel) *,
+body.shiva-plasma-theme.theme-editorial [role="menu"] *,
+body.shiva-plasma-theme.theme-editorial .Overlay *,
+body.shiva-plasma-theme.theme-editorial .dropdown-menu *,
+body.shiva-plasma-theme.theme-editorial .SelectMenu-modal *,
+body.shiva-plasma-theme.theme-editorial .Popover-message * {
+  color: #18181b !important;
+}
+body.shiva-plasma-theme.theme-editorial .notifications-list,
+body.shiva-plasma-theme.theme-editorial .notifications-list-item,
+body.shiva-plasma-theme.theme-editorial .notification-list-item,
+body.shiva-plasma-theme.theme-editorial .js-notification-shelf,
 body.shiva-plasma-theme.theme-editorial .pinned-item-list-item,
 body.shiva-plasma-theme.theme-editorial #user-repositories-list > ul > li,
 body.shiva-plasma-theme.theme-editorial .h-card,
 body.shiva-plasma-theme.theme-editorial .js-yearly-contributions .border,
 body.shiva-plasma-theme.theme-editorial .activity-overview-box,
 body.shiva-plasma-theme.theme-editorial .repository-content .Box,
-body.shiva-plasma-theme.theme-editorial .Layout-sidebar .BorderGrid-cell {
+body.shiva-plasma-theme.theme-editorial .Layout-sidebar .BorderGrid-cell,
+body.shiva-plasma-theme.theme-editorial .Box {
   background: #ffffff !important;
   border: 2px solid #18181b !important;
+  color: #18181b !important;
   box-shadow: 5px 5px 0 #18181b !important;
   animation: none !important;
 }
@@ -70,23 +195,83 @@ body.shiva-plasma-theme.theme-editorial .pinned-item-list-item .repo {
   color: #18181b !important;
   font-family: Georgia, "Times New Roman", serif !important;
 }
+body.shiva-plasma-theme.theme-editorial .starring-container,
+body.shiva-plasma-theme.theme-editorial .BtnGroup,
+body.shiva-plasma-theme.theme-editorial [data-component="ButtonGroup"] {
+  display: inline-flex !important;
+  align-items: stretch !important;
+  flex-wrap: nowrap !important;
+  width: auto !important;
+  max-width: none !important;
+  overflow: visible !important;
+}
+body.shiva-plasma-theme.theme-editorial .btn:not(.btn-primary):not([data-variant="primary"]),
+body.shiva-plasma-theme.theme-editorial .Button:not(.Button--primary):not([data-variant="primary"]),
+body.shiva-plasma-theme.theme-editorial [class*="Button--secondary"],
+body.shiva-plasma-theme.theme-editorial [class*="Button--default"],
+body.shiva-plasma-theme.theme-editorial button[data-component="IconButton"],
+body.shiva-plasma-theme.theme-editorial .AppHeader-button,
+body.shiva-plasma-theme.theme-editorial .BtnGroup-item,
+body.shiva-plasma-theme.theme-editorial .social-count,
+body.shiva-plasma-theme.theme-editorial [class*="prc-Button"] {
+  background: #ffffff !important;
+  color: #18181b !important;
+  border: 1.8px solid #18181b !important;
+  width: auto !important;
+  min-width: max-content !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+  margin-left: 0 !important;
+}
 
 /* Archetype: Retro Pop Zine (Sneakerbumb Cream, Canary Yellow, Coral Red & Royal Blue Neo-Brutalist) */
-body.shiva-plasma-theme.theme-pop-zine {
+body.shiva-plasma-theme.theme-pop-zine,
+body.shiva-plasma-theme.theme-pop-zine [data-color-mode],
+body.shiva-plasma-theme.theme-pop-zine [data-dark-theme],
+body.shiva-plasma-theme.theme-pop-zine [data-light-theme],
+body.shiva-plasma-theme.theme-pop-zine #__primerPortalRoot__,
+body.shiva-plasma-theme.theme-pop-zine [data-portal-root] {
   --bgColor-default: #f7f2e7 !important;
   --bgColor-muted: #ffffff !important;
   --bgColor-inset: #f0eadc !important;
+  --bgColor-emphasis: #111111 !important;
   --overlay-bgColor: #ffffff !important;
+  --overlay-borderColor: #111111 !important;
+  --overlay-backdrop-bgColor: rgba(17, 17, 17, 0.38) !important;
+  --color-canvas-default: #f7f2e7 !important;
+  --color-canvas-subtle: #ffffff !important;
+  --color-canvas-inset: #f0eadc !important;
   --color-canvas-overlay: #ffffff !important;
   --control-bgColor-rest: #ffffff !important;
   --control-bgColor-hover: #fef08a !important;
   --control-bgColor-active: #facc15 !important;
+  --control-bgColor-selected: #fef08a !important;
   --control-fgColor-rest: #111111 !important;
+  --control-fgColor-placeholder: #52525b !important;
+  --control-borderColor-rest: #111111 !important;
+  --control-borderColor-emphasis: #111111 !important;
+  --button-default-bgColor-rest: #ffffff !important;
+  --button-default-bgColor-hover: #fef08a !important;
+  --button-default-bgColor-active: #facc15 !important;
+  --button-default-bgColor-selected: #fef08a !important;
+  --button-default-fgColor-rest: #111111 !important;
+  --button-default-borderColor-rest: #111111 !important;
+  --button-default-borderColor-hover: #111111 !important;
+  --buttonCounter-default-bgColor-rest: #facc15 !important;
   --fgColor-default: #111111 !important;
+  --color-fg-default: #111111 !important;
   --fgColor-muted: #3f3f46 !important;
+  --color-fg-muted: #3f3f46 !important;
+  --color-fg-subtle: #52525b !important;
+  --fgColor-link: #2563eb !important;
+  --color-accent-fg: #2563eb !important;
   --borderColor-default: #111111 !important;
   --borderColor-muted: rgba(17, 17, 17, 0.25) !important;
-
+  --color-border-default: #111111 !important;
+  --color-border-muted: rgba(17, 17, 17, 0.25) !important;
+}
+body.shiva-plasma-theme.theme-pop-zine {
   background:
     linear-gradient(to right, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
@@ -94,51 +279,198 @@ body.shiva-plasma-theme.theme-pop-zine {
   background-size: 32px 32px !important;
   color: #111111 !important;
 }
-/* Fix ALL GitHub Popups, Menus, Dialogs, Dropdowns & Controls in Retro Pop Zine */
+/* Fix ALL GitHub Popups, Drawers, Menus, Dialogs, Modals, Dropdowns, Portals & Notifications in Retro Pop Zine */
 body.shiva-plasma-theme.theme-pop-zine .Overlay,
-body.shiva-plasma-theme.theme-pop-zine [role="dialog"],
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel),
+body.shiva-plasma-theme.theme-pop-zine dialog,
+body.shiva-plasma-theme.theme-pop-zine [popover]:not(#shiva-theme-panel),
+body.shiva-plasma-theme.theme-pop-zine anchored-position,
 body.shiva-plasma-theme.theme-pop-zine [role="menu"],
+body.shiva-plasma-theme.theme-pop-zine [role="listbox"],
+body.shiva-plasma-theme.theme-pop-zine #__primerPortalRoot__ > div,
 body.shiva-plasma-theme.theme-pop-zine [data-portal-root] > div,
 body.shiva-plasma-theme.theme-pop-zine .dropdown-menu,
 body.shiva-plasma-theme.theme-pop-zine .SelectMenu-modal,
 body.shiva-plasma-theme.theme-pop-zine .Popover-message,
 body.shiva-plasma-theme.theme-pop-zine .details-menu,
+body.shiva-plasma-theme.theme-pop-zine details-menu,
 body.shiva-plasma-theme.theme-pop-zine ul[role="menu"],
-body.shiva-plasma-theme.theme-pop-zine ul[role="listbox"] {
+body.shiva-plasma-theme.theme-pop-zine ul[role="listbox"],
+body.shiva-plasma-theme.theme-pop-zine .Box--overlay,
+body.shiva-plasma-theme.theme-pop-zine [class*="prc-Dialog-Dialog"],
+body.shiva-plasma-theme.theme-pop-zine [class*="prc-Overlay"],
+body.shiva-plasma-theme.theme-pop-zine [class*="ActionMenu"] {
   background: #ffffff !important;
+  background-color: #ffffff !important;
   color: #111111 !important;
   border: 2.5px solid #111111 !important;
   border-radius: 10px !important;
   box-shadow: 5px 5px 0 #111111 !important;
+  z-index: 9999 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .Overlay-header,
+body.shiva-plasma-theme.theme-pop-zine .Overlay-body,
+body.shiva-plasma-theme.theme-pop-zine .Overlay-footer,
+body.shiva-plasma-theme.theme-pop-zine .Overlay-headerContentWrap,
+body.shiva-plasma-theme.theme-pop-zine .ActionListWrap,
+body.shiva-plasma-theme.theme-pop-zine .ActionList,
+body.shiva-plasma-theme.theme-pop-zine .SelectMenu-header,
+body.shiva-plasma-theme.theme-pop-zine .SelectMenu-list,
+body.shiva-plasma-theme.theme-pop-zine .SelectMenu-footer,
+body.shiva-plasma-theme.theme-pop-zine .SelectMenu-filter,
+body.shiva-plasma-theme.theme-pop-zine [class*="prc-ActionList"],
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) > div,
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) nav,
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) header,
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) section,
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) ul,
+body.shiva-plasma-theme.theme-pop-zine dialog > div,
+body.shiva-plasma-theme.theme-pop-zine [popover]:not(#shiva-theme-panel) > div,
+body.shiva-plasma-theme.theme-pop-zine anchored-position > div,
+body.shiva-plasma-theme.theme-pop-zine #__primerPortalRoot__ > div > div,
+body.shiva-plasma-theme.theme-pop-zine [data-portal-root] > div > div {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine dialog::backdrop,
+body.shiva-plasma-theme.theme-pop-zine .Overlay-backdrop,
+body.shiva-plasma-theme.theme-pop-zine .details-overlay-dark[open] > summary::before {
+  background: rgba(17, 17, 17, 0.38) !important;
+  background-color: rgba(17, 17, 17, 0.38) !important;
 }
 body.shiva-plasma-theme.theme-pop-zine .Overlay *,
-body.shiva-plasma-theme.theme-pop-zine [role="dialog"] *,
+body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) *,
+body.shiva-plasma-theme.theme-pop-zine dialog *,
+body.shiva-plasma-theme.theme-pop-zine [popover]:not(#shiva-theme-panel) *,
+body.shiva-plasma-theme.theme-pop-zine anchored-position *,
 body.shiva-plasma-theme.theme-pop-zine [role="menu"] *,
+body.shiva-plasma-theme.theme-pop-zine [role="listbox"] *,
 body.shiva-plasma-theme.theme-pop-zine .dropdown-menu *,
 body.shiva-plasma-theme.theme-pop-zine .SelectMenu-modal *,
-body.shiva-plasma-theme.theme-pop-zine .Popover-message * {
+body.shiva-plasma-theme.theme-pop-zine .Popover-message *,
+body.shiva-plasma-theme.theme-pop-zine .details-menu * {
   color: #111111 !important;
 }
 body.shiva-plasma-theme.theme-pop-zine [role="menuitem"]:hover,
 body.shiva-plasma-theme.theme-pop-zine [role="option"]:hover,
 body.shiva-plasma-theme.theme-pop-zine .dropdown-item:hover,
-body.shiva-plasma-theme.theme-pop-zine .SelectMenu-item:hover {
+body.shiva-plasma-theme.theme-pop-zine .SelectMenu-item:hover,
+body.shiva-plasma-theme.theme-pop-zine .ActionListItem:hover,
+body.shiva-plasma-theme.theme-pop-zine .ActionListContent:hover,
+body.shiva-plasma-theme.theme-pop-zine .filter-item:hover,
+body.shiva-plasma-theme.theme-pop-zine .navigation-focus {
   background: #fef08a !important;
+  background-color: #fef08a !important;
   color: #111111 !important;
 }
-body.shiva-plasma-theme.theme-pop-zine .btn,
-body.shiva-plasma-theme.theme-pop-zine button[data-component="IconButton"],
-body.shiva-plasma-theme.theme-pop-zine .AppHeader-button {
+/* Fix Notification Inbox, Sidebar, Filter Lists & Form Controls */
+body.shiva-plasma-theme.theme-pop-zine .notifications-v2,
+body.shiva-plasma-theme.theme-pop-zine .js-notifications-container,
+body.shiva-plasma-theme.theme-pop-zine .notifications-list,
+body.shiva-plasma-theme.theme-pop-zine .js-notification-shelf,
+body.shiva-plasma-theme.theme-pop-zine .notification-shelf,
+body.shiva-plasma-theme.theme-pop-zine .Box,
+body.shiva-plasma-theme.theme-pop-zine .Box-header,
+body.shiva-plasma-theme.theme-pop-zine .Box-body,
+body.shiva-plasma-theme.theme-pop-zine .Box-footer,
+body.shiva-plasma-theme.theme-pop-zine .Box-row,
+body.shiva-plasma-theme.theme-pop-zine .SideNav,
+body.shiva-plasma-theme.theme-pop-zine .SideNav-item,
+body.shiva-plasma-theme.theme-pop-zine .menu,
+body.shiva-plasma-theme.theme-pop-zine .menu-item,
+body.shiva-plasma-theme.theme-pop-zine .Subhead,
+body.shiva-plasma-theme.theme-pop-zine .FilterList,
+body.shiva-plasma-theme.theme-pop-zine .filter-item,
+body.shiva-plasma-theme.theme-pop-zine .PageLayout-pane,
+body.shiva-plasma-theme.theme-pop-zine .PageLayout-content {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #111111 !important;
+  border-color: #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .notifications-list-item.notification-unread,
+body.shiva-plasma-theme.theme-pop-zine .notification-unread {
+  background: #fef9c3 !important;
+  background-color: #fef9c3 !important;
+  border-left: 5px solid #2563eb !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .notifications-list-item *,
+body.shiva-plasma-theme.theme-pop-zine .notification-list-item *,
+body.shiva-plasma-theme.theme-pop-zine .js-notification-shelf * {
+  color: #111111 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine input.form-control,
+body.shiva-plasma-theme.theme-pop-zine input[type="text"],
+body.shiva-plasma-theme.theme-pop-zine input[type="search"],
+body.shiva-plasma-theme.theme-pop-zine textarea,
+body.shiva-plasma-theme.theme-pop-zine select,
+body.shiva-plasma-theme.theme-pop-zine .form-select,
+body.shiva-plasma-theme.theme-pop-zine #your-repos-filter,
+body.shiva-plasma-theme.theme-pop-zine .subnav-search-input {
   background: #ffffff !important;
   color: #111111 !important;
   border: 2px solid #111111 !important;
+  border-radius: 8px !important;
+}
+/* Fix Star Split Button, Action Buttons & Group Overlap */
+body.shiva-plasma-theme.theme-pop-zine .starring-container,
+body.shiva-plasma-theme.theme-pop-zine .BtnGroup,
+body.shiva-plasma-theme.theme-pop-zine [data-component="ButtonGroup"],
+body.shiva-plasma-theme.theme-pop-zine [class*="ButtonGroup"] {
+  display: inline-flex !important;
+  align-items: stretch !important;
+  flex-wrap: nowrap !important;
+  gap: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  overflow: visible !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .starring-container > *,
+body.shiva-plasma-theme.theme-pop-zine .BtnGroup-parent {
+  display: inline-flex !important;
+  width: auto !important;
+  max-width: none !important;
+  flex: 0 0 auto !important;
+  margin-left: 0 !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .btn:not(.btn-primary):not([data-variant="primary"]),
+body.shiva-plasma-theme.theme-pop-zine .Button:not(.Button--primary):not([data-variant="primary"]),
+body.shiva-plasma-theme.theme-pop-zine [class*="Button--secondary"],
+body.shiva-plasma-theme.theme-pop-zine [class*="Button--default"],
+body.shiva-plasma-theme.theme-pop-zine summary.btn,
+body.shiva-plasma-theme.theme-pop-zine summary.Button,
+body.shiva-plasma-theme.theme-pop-zine .BtnGroup-item,
+body.shiva-plasma-theme.theme-pop-zine .social-count,
+body.shiva-plasma-theme.theme-pop-zine .select-menu-button,
+body.shiva-plasma-theme.theme-pop-zine button[data-component="IconButton"],
+body.shiva-plasma-theme.theme-pop-zine [data-component="Button"]:not([data-variant="primary"]),
+body.shiva-plasma-theme.theme-pop-zine [class*="prc-Button"]:not([data-variant="primary"]),
+body.shiva-plasma-theme.theme-pop-zine .AppHeader-button {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+  color: #111111 !important;
+  border: 2px solid #111111 !important;
+  width: auto !important;
+  max-width: none !important;
+  min-width: max-content !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+  margin-left: 0 !important;
 }
 body.shiva-plasma-theme.theme-pop-zine .AppHeader,
 body.shiva-plasma-theme.theme-pop-zine #repository-container-header,
 body.shiva-plasma-theme.theme-pop-zine .pagehead {
-  background: rgba(247, 242, 231, 0.94) !important;
+  background: rgba(247, 242, 231, 0.96) !important;
+  backdrop-filter: none !important;
   border-bottom: 2.5px solid #111111 !important;
   color: #111111 !important;
+  z-index: 120 !important;
 }
 body.shiva-plasma-theme.theme-pop-zine .AppHeader a,
 body.shiva-plasma-theme.theme-pop-zine .UnderlineNav-item,
@@ -370,10 +702,65 @@ body.shiva-plasma-theme.theme-linear .repository-content .Box {
 }
 
 body.shiva-plasma-theme .application-main,
-body.shiva-plasma-theme header,
 body.shiva-plasma-theme footer {
   position: relative;
   z-index: 2;
+}
+
+body.shiva-plasma-theme header,
+body.shiva-plasma-theme .AppHeader {
+  position: relative;
+  z-index: 120 !important;
+}
+
+/* Global Overlay, Portal, Dialog, Dropdown & Notification Contrast Guardrails (Dark Themes) */
+body.shiva-plasma-theme .Overlay,
+body.shiva-plasma-theme [role="dialog"]:not(#shiva-theme-panel),
+body.shiva-plasma-theme dialog,
+body.shiva-plasma-theme [popover]:not(#shiva-theme-panel),
+body.shiva-plasma-theme anchored-position,
+body.shiva-plasma-theme [role="menu"],
+body.shiva-plasma-theme [role="listbox"],
+body.shiva-plasma-theme #__primerPortalRoot__ > div,
+body.shiva-plasma-theme [data-portal-root] > div,
+body.shiva-plasma-theme .dropdown-menu,
+body.shiva-plasma-theme .SelectMenu-modal,
+body.shiva-plasma-theme .Popover-message,
+body.shiva-plasma-theme .details-menu,
+body.shiva-plasma-theme details-menu,
+body.shiva-plasma-theme .Overlay-header,
+body.shiva-plasma-theme .Overlay-body,
+body.shiva-plasma-theme .Overlay-footer,
+body.shiva-plasma-theme .ActionListWrap,
+body.shiva-plasma-theme .SelectMenu-header,
+body.shiva-plasma-theme .SelectMenu-list,
+body.shiva-plasma-theme .SelectMenu-footer,
+body.shiva-plasma-theme .notifications-list,
+body.shiva-plasma-theme .notifications-list-item,
+body.shiva-plasma-theme .notification-list-item,
+body.shiva-plasma-theme .js-notification-shelf,
+body.shiva-plasma-theme .notification-shelf {
+  background-color: var(--sp-surface) !important;
+  color: var(--sp-text) !important;
+  border-color: var(--sp-border) !important;
+}
+body.shiva-plasma-theme .Overlay,
+body.shiva-plasma-theme [role="dialog"]:not(#shiva-theme-panel),
+body.shiva-plasma-theme dialog,
+body.shiva-plasma-theme [popover]:not(#shiva-theme-panel),
+body.shiva-plasma-theme anchored-position,
+body.shiva-plasma-theme #__primerPortalRoot__ > div,
+body.shiva-plasma-theme [data-portal-root] > div,
+body.shiva-plasma-theme .dropdown-menu,
+body.shiva-plasma-theme .SelectMenu-modal,
+body.shiva-plasma-theme .Popover-message,
+body.shiva-plasma-theme .details-menu {
+  z-index: 9999 !important;
+}
+body.shiva-plasma-theme dialog::backdrop,
+body.shiva-plasma-theme .Overlay-backdrop,
+body.shiva-plasma-theme .details-overlay-dark[open] > summary::before {
+  background: rgba(3, 5, 13, 0.56) !important;
 }
 
 /* Injected Animated Section Banner */
