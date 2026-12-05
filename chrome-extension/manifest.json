@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "GitHub Plasma 3D Skin (Universal)",
-  "version": "1.3.0",
-  "description": "Transforms every GitHub profile, repository, file explorer, code viewer, contribution graph, Activity Overview, Issues, PRs, Actions, and Settings with fluid plasma glass UI, 3D tilt, theme presets, and WinterIsComing snow.",
+  "version": "1.4.0",
+  "description": "Transforms every GitHub section (Overview, Repositories, Projects, Packages, Stars, Sidebar, Footer, and deep inside every Repository) with animated SVG banners, 2-column Bento cards, 3D tilt, theme presets, and WinterIsComing snow.",
   "content_scripts": [
     {
       "matches": [

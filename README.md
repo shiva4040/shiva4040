@@ -13,7 +13,7 @@
 [![Research Lab](https://img.shields.io/badge/🔬_RESEARCH_LAB-NEURAL_PODS-8b5cf6?style=for-the-badge&labelColor=100826)](./pages/research.md)
 [![GitSkins 3D City](https://img.shields.io/badge/🏙️_GITSKINS-3D_CITY-10b981?style=for-the-badge&labelColor=031b16)](https://www.gitskins.com/readme-builder?username=shiva4040&theme=github-dark&template=contribution-city)
 [![Ramen 3D Portfolio](https://img.shields.io/badge/🍜_3D_WORLD-RAMEN_SHOP-fb7185?style=for-the-badge&labelColor=1f0814)](https://www.gitskins.com/portfolio/shiva4040/build?template=ramen-shop)
-[![Chrome Extension](https://img.shields.io/badge/🧩_CHROME_SKIN-DOWNLOAD_EXT-22d3ee?style=for-the-badge&labelColor=050814)](https://github.com/shiva4040/shiva4040/releases/latest/download/shiva4040-plasma-3d-extension.zip)
+[![Chrome Extension](https://img.shields.io/badge/🧩_CHROME_SKIN-DOWNLOAD_EXT-22d3ee?style=for-the-badge&labelColor=050814)](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v1.4.0.zip)
 [![Winter Snow Flow](https://img.shields.io/badge/❄️_SNOW_FLOW-WINTER_IS_COMING-38bdf8?style=for-the-badge&labelColor=06182c)](https://github.com/shivamprasad1001/winter-is-coming-gnome)
 
 </div>
@@ -28,12 +28,12 @@
 </div>
 
 <details>
-<summary><b>🧩 Want the Native Popular Repos &amp; Contribution Graph Styled Too?</b> — Download the Chrome Extension (`v1.0.0`)</summary>
+<summary><b>🧩 Want Every GitHub Tab &amp; Repo Styled Too?</b> — Download the Universal Chrome Extension (`v1.4.0`)</summary>
 <br/>
 
-1. **Download:** [shiva4040-plasma-3d-extension.zip](https://github.com/shiva4040/shiva4040/releases/latest/download/shiva4040-plasma-3d-extension.zip) (or browse [`chrome-extension/`](./chrome-extension)) and unzip it.
+1. **Download:** [github-plasma-3d-skin-v1.4.0.zip](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v1.4.0.zip) from [github-plasma-3d-skin](https://github.com/shiva4040/github-plasma-3d-skin) and unzip it.
 2. **Load in Chrome:** Open `chrome://extensions`, toggle **Developer mode**, and click **Load unpacked** on the extracted folder.
-3. **Refresh `github.com/shiva4040`:** GitHub's native **Popular repositories**, **Contribution Graph**, and **Activity Overview** cards below this README will transform into animated plasma glass boxes with neon tiles and 3D tilt.
+3. **Refresh any GitHub page:** Transforms Overview, Popular/Pinned cards, Contribution Graph, **Repositories** (2-column Bento grid + animated SVG banner), **Projects**, **Packages**, **Stars**, and deep inside every repository!
 
 </details>
 
