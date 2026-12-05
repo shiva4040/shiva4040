@@ -1,4 +1,4 @@
-// GitHub Plasma 3D Skin & Theme Center v2.4.2
+// GitHub Plasma 3D Skin & Theme Center v2.4.3
 // Default: Restored v2.0.0 Plasma 3D + WinterIsComing Box Snow, plus Change Themes Menu Bar Studio with 7 Distinct Archetypes
 (() => {
   const BOX_SELECTOR =
@@ -249,13 +249,41 @@
 
   const activeTheme = () => THEMES.find((t) => t.id === themeId) || THEMES[0];
 
+  const ORIG_COLOR_MODE = document.documentElement.getAttribute('data-color-mode') || 'auto';
+  const isHexLight = (hex) => {
+    const m = /^#?([0-9a-f]{6})$/i.exec(String(hex || '').trim());
+    if (!m) return false;
+    const n = parseInt(m[1], 16);
+    const r = (n >> 16) & 255;
+    const g = (n >> 8) & 255;
+    const b = n & 255;
+    return 0.299 * r + 0.587 * g + 0.114 * b > 155;
+  };
+
   const applyTheme = () => {
     const t = activeTheme();
     const isOff = !customMode && t.id === 'native-github';
+    const html = document.documentElement;
 
     document.body.classList.remove('theme-arctic', 'theme-crt', 'theme-editorial', 'theme-linear', 'theme-retro-amber', 'theme-pop-zine');
     document.body.classList.toggle('shiva-plasma-theme', !isOff);
-    if (isOff) return;
+    if (isOff) {
+      if (html.getAttribute('data-color-mode') !== ORIG_COLOR_MODE) {
+        html.setAttribute('data-color-mode', ORIG_COLOR_MODE);
+      }
+      return;
+    }
+
+    const isLight = customMode ? isHexLight(customBg) : (t.id === 'retro-pop' || t.id === 'editorial-ivory');
+    const targetMode = isLight ? 'light' : 'dark';
+    if (html.getAttribute('data-color-mode') !== targetMode) {
+      html.setAttribute('data-color-mode', targetMode);
+    }
+    document.querySelectorAll('#__primerPortalRoot__ [data-color-mode], [data-portal-root] [data-color-mode]').forEach((el) => {
+      if (el.getAttribute('data-color-mode') !== targetMode) {
+        el.setAttribute('data-color-mode', targetMode);
+      }
+    });
 
     if (!customMode && t.cls) document.body.classList.add(t.cls);
 
@@ -267,8 +295,8 @@
       b.setProperty('--sp-accent1', customAcc);
       b.setProperty('--sp-accent2', customAcc2);
       b.setProperty('--sp-accent3', customAcc);
-      b.setProperty('--sp-text', '#f8fafc');
-      b.setProperty('--sp-muted', '#94a3b8');
+      b.setProperty('--sp-text', isLight ? '#18181b' : '#f8fafc');
+      b.setProperty('--sp-muted', isLight ? '#52525b' : '#94a3b8');
       b.setProperty('--sp-border', customAcc);
       b.setProperty('--sp-radius', customRadius);
       b.setProperty('--sp-font', FONT_MAP[customFont] || FONT_MAP.sans);
