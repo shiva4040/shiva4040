@@ -1,276 +1,343 @@
-// GitHub Theme Studio Pro v2.1.0 — Menu Bar 'Change Themes', 8 Pro Templates, Customizer & Optional Effects
+// GitHub Plasma 3D Skin & Theme Center v2.2.0
+// Default: Restored v2.0.0 Plasma 3D + WinterIsComing Box Snow, plus Change Themes Menu Bar Studio with 7 Distinct Archetypes
 (() => {
-  const TEMPLATES = [
+  const BOX_SELECTOR =
+    '.pinned-item-list-item, #user-repositories-list > ul > li, .js-yearly-contributions .border, .activity-overview-box, .h-card, .repository-content .Box, .shiva-injected-banner, .blankslate';
+  const TILT_SELECTOR =
+    '.pinned-item-list-item, #user-repositories-list > ul > li, .Layout-sidebar .BorderGrid-cell, .timeline-comment, .col-12.d-block.width-full.py-4.border-bottom';
+
+  const THEMES = [
     {
-      id: 'obsidian-linear',
-      name: 'Obsidian Linear',
-      bg: '#09090b',
-      surface: '#111115',
-      surfaceHover: '#18181f',
-      border: 'rgba(255,255,255,0.1)',
-      borderHover: 'rgba(99,102,241,0.55)',
-      accent: '#6366f1',
-      accent2: '#22d3ee',
-      text: '#f4f4f5',
-      muted: '#a1a1aa',
-      radius: '14px',
-      font: '-apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif',
-      headingFont: '"Space Grotesk", "Inter", sans-serif',
-    },
-    {
-      id: 'vercel-minimal',
-      name: 'Vercel Minimal',
-      bg: '#000000',
-      surface: '#0a0a0a',
-      surfaceHover: '#141414',
-      border: 'rgba(255,255,255,0.12)',
-      borderHover: 'rgba(255,255,255,0.35)',
-      accent: '#0070f3',
-      accent2: '#38bdf8',
-      text: '#ededed',
-      muted: '#888888',
-      radius: '10px',
-      font: '-apple-system, BlinkMacSystemFont, "Geist", "Inter", sans-serif',
-      headingFont: '"Geist", "Inter", sans-serif',
-    },
-    {
-      id: 'tokyo-night',
-      name: 'Tokyo Night Pro',
-      bg: '#16161e',
-      surface: '#1f2335',
-      surfaceHover: '#292e42',
-      border: 'rgba(122,162,247,0.18)',
-      borderHover: 'rgba(122,162,247,0.55)',
-      accent: '#7aa2f7',
-      accent2: '#73daca',
-      text: '#c0caf5',
-      muted: '#7982a9',
-      radius: '14px',
-      font: '"Inter", -apple-system, sans-serif',
-      headingFont: '"Space Grotesk", sans-serif',
-    },
-    {
-      id: 'catppuccin',
-      name: 'Catppuccin Mocha',
-      bg: '#181825',
-      surface: '#1e1e2e',
-      surfaceHover: '#313244',
-      border: 'rgba(180,190,254,0.16)',
-      borderHover: 'rgba(203,166,247,0.55)',
-      accent: '#cba6f7',
-      accent2: '#fab387',
-      text: '#cdd6f4',
-      muted: '#a6adc8',
-      radius: '16px',
-      font: '"Inter", -apple-system, sans-serif',
-      headingFont: '"Plus Jakarta Sans", sans-serif',
-    },
-    {
-      id: 'nord-frost',
-      name: 'Nordic Frost',
-      bg: '#242933',
-      surface: '#2e3440',
-      surfaceHover: '#3b4252',
-      border: 'rgba(136,192,208,0.18)',
-      borderHover: 'rgba(136,192,208,0.55)',
-      accent: '#88c0d0',
-      accent2: '#81a1c1',
-      text: '#eceff4',
-      muted: '#aeb8cb',
-      radius: '12px',
-      font: '"Inter", -apple-system, sans-serif',
-      headingFont: '"Space Grotesk", sans-serif',
-    },
-    {
-      id: 'editorial-light',
-      name: 'Editorial Ivory',
-      bg: '#f6f5f1',
-      surface: '#ffffff',
-      surfaceHover: '#fafaf8',
-      border: 'rgba(24,24,27,0.1)',
-      borderHover: 'rgba(37,99,235,0.45)',
-      accent: '#2563eb',
-      accent2: '#0d9488',
-      text: '#18181b',
-      muted: '#52525b',
-      radius: '12px',
-      font: '"Plus Jakarta Sans", -apple-system, sans-serif',
-      headingFont: 'Georgia, "Instrument Serif", serif',
-    },
-    {
-      id: 'emerald-mono',
-      name: 'Emerald Terminal',
-      bg: '#040b0a',
-      surface: '#091513',
-      surfaceHover: '#0f221f',
-      border: 'rgba(16,185,129,0.2)',
-      borderHover: 'rgba(52,211,153,0.55)',
-      accent: '#10b981',
-      accent2: '#34d399',
-      text: '#ecfdf5',
-      muted: '#6ee7b7',
-      radius: '10px',
-      font: '"JetBrains Mono", ui-monospace, monospace',
-      headingFont: '"JetBrains Mono", ui-monospace, monospace',
-    },
-    {
-      id: 'plasma-fusion',
-      name: 'Plasma Fusion',
-      bg: '#050814',
-      surface: '#0c1124',
-      surfaceHover: '#141b38',
-      border: 'rgba(34,211,238,0.24)',
-      borderHover: 'rgba(236,72,153,0.6)',
-      accent: '#22d3ee',
-      accent2: '#ec4899',
+      id: 'plasma-classic',
+      name: 'Plasma 3D (Yours)',
+      cls: '',
+      bg: '#03050d',
+      s1: 'rgba(11, 16, 36, 0.9)',
+      s2: 'rgba(18, 10, 36, 0.88)',
+      a1: '#22d3ee',
+      a2: '#ec4899',
+      a3: '#8b5cf6',
       text: '#f8fafc',
       muted: '#94a3b8',
+      border: 'rgba(34, 211, 238, 0.48)',
       radius: '18px',
+      font: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+      hfont: '"Space Grotesk", "Segoe UI", sans-serif',
+      bg3d: true,
+      snow: true,
+      tilt: true,
+    },
+    {
+      id: 'arctic-frost',
+      name: 'Arctic Frosted',
+      cls: 'theme-arctic',
+      bg: '#061526',
+      s1: 'rgba(14, 34, 58, 0.76)',
+      s2: 'rgba(8, 22, 42, 0.82)',
+      a1: '#7dd3fc',
+      a2: '#a5f3fc',
+      a3: '#38bdf8',
+      text: '#f0f9ff',
+      muted: '#bae6fd',
+      border: 'rgba(125, 211, 252, 0.45)',
+      radius: '20px',
       font: '"Plus Jakarta Sans", -apple-system, sans-serif',
-      headingFont: '"Space Grotesk", sans-serif',
+      hfont: '"Space Grotesk", sans-serif',
+      bg3d: false,
+      snow: true,
+      tilt: true,
+    },
+    {
+      id: 'retro-crt',
+      name: 'Retro CRT Matrix',
+      cls: 'theme-crt',
+      bg: '#020803',
+      s1: '#041207',
+      s2: '#06180a',
+      a1: '#22c55e',
+      a2: '#84cc16',
+      a3: '#10b981',
+      text: '#dcfce7',
+      muted: '#86efac',
+      border: 'rgba(34, 197, 94, 0.55)',
+      radius: '2px',
+      font: '"JetBrains Mono", "Courier New", monospace',
+      hfont: '"JetBrains Mono", "Courier New", monospace',
+      bg3d: false,
+      snow: false,
+      tilt: false,
+    },
+    {
+      id: 'editorial-ivory',
+      name: 'Editorial Ivory',
+      cls: 'theme-editorial',
+      bg: '#f6f3eb',
+      s1: '#ffffff',
+      s2: '#faf8f2',
+      a1: '#2563eb',
+      a2: '#0f172a',
+      a3: '#d97706',
+      text: '#18181b',
+      muted: '#52525b',
+      border: '#18181b',
+      radius: '6px',
+      font: '"Plus Jakarta Sans", -apple-system, sans-serif',
+      hfont: 'Georgia, "Times New Roman", serif',
+      bg3d: false,
+      snow: false,
+      tilt: false,
+    },
+    {
+      id: 'linear-dark',
+      name: 'Linear Carbon',
+      cls: 'theme-linear',
+      bg: '#09090b',
+      s1: '#111115',
+      s2: '#141419',
+      a1: '#6366f1',
+      a2: '#38bdf8',
+      a3: '#818cf8',
+      text: '#f4f4f5',
+      muted: '#a1a1aa',
+      border: 'rgba(255, 255, 255, 0.12)',
+      radius: '12px',
+      font: '-apple-system, BlinkMacSystemFont, "Inter", sans-serif',
+      hfont: '"Inter", sans-serif',
+      bg3d: false,
+      snow: false,
+      tilt: false,
+    },
+    {
+      id: 'solar-cyber',
+      name: 'Solar Flare HUD',
+      cls: '',
+      bg: '#120703',
+      s1: 'rgba(34, 15, 7, 0.92)',
+      s2: 'rgba(32, 10, 18, 0.9)',
+      a1: '#f59e0b',
+      a2: '#fb7185',
+      a3: '#ea580c',
+      text: '#fffbeb',
+      muted: '#fcd34d',
+      border: 'rgba(245, 158, 11, 0.5)',
+      radius: '14px',
+      font: '"Space Grotesk", sans-serif',
+      hfont: '"Space Grotesk", sans-serif',
+      bg3d: true,
+      snow: false,
+      tilt: true,
+    },
+    {
+      id: 'native-github',
+      name: 'GitHub Stock',
+      cls: 'native-off',
+      bg: '',
+      s1: '',
+      s2: '',
+      a1: '#2f81f7',
+      a2: '#2f81f7',
+      a3: '#2f81f7',
+      text: '',
+      muted: '',
+      border: '',
+      radius: '6px',
+      font: '',
+      hfont: '',
+      bg3d: false,
+      snow: false,
+      tilt: false,
     },
   ];
 
-  const FONT_PRESETS = {
-    sans: '-apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif',
-    serif: 'Georgia, "Instrument Serif", "Times New Roman", serif',
-    mono: '"JetBrains Mono", ui-monospace, SFMono-Regular, monospace',
-    display: '"Space Grotesk", "Trebuchet MS", sans-serif',
+  const FONT_MAP = {
+    sans: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+    display: '"Space Grotesk", "Segoe UI", sans-serif',
+    serif: 'Georgia, "Times New Roman", serif',
+    mono: '"JetBrains Mono", "Courier New", monospace',
   };
 
-  const state = {
-    enabled: localStorage.getItem('ghs_enabled') !== '0',
-    templateId: localStorage.getItem('ghs_tpl') || 'obsidian-linear',
-    customMode: localStorage.getItem('ghs_custom') === '1',
-    customBg: localStorage.getItem('ghs_c_bg') || '#09090b',
-    customSurface: localStorage.getItem('ghs_c_surf') || '#111115',
-    customAccent: localStorage.getItem('ghs_c_acc') || '#6366f1',
-    customFont: localStorage.getItem('ghs_c_font') || 'sans',
-    customRadius: localStorage.getItem('ghs_c_rad') || '14px',
-    showStrip: localStorage.getItem('ghs_strip') !== '0',
-    show3dBg: localStorage.getItem('ghs_3dbg') === '1',
-    snowOn: localStorage.getItem('ghs_snow') === '1',
-    snowDensity: Number(localStorage.getItem('ghs_snow_d') || 110),
+  const SNOW_LAYERS = [
+    { sizeMin: 1.8, sizeMax: 3.0, speedMin: 24, speedMax: 42, alphaMin: 0.35, alphaMax: 0.55, swayMin: 6, swayMax: 12, wind: 0.55 },
+    { sizeMin: 3.0, sizeMax: 4.8, speedMin: 44, speedMax: 72, alphaMin: 0.62, alphaMax: 0.85, swayMin: 10, swayMax: 18, wind: 0.85 },
+    { sizeMin: 4.8, sizeMax: 7.2, speedMin: 74, speedMax: 112, alphaMin: 0.85, alphaMax: 1.0, swayMin: 14, swayMax: 26, wind: 1.15 },
+  ];
+  const BULB_COLORS = ['#22d3ee', '#ec4899', '#a855f7', '#34d399', '#fbbf24'];
+  const SPREAD = [[0, 1.0], [-1, 0.75], [1, 0.75], [-2, 0.45], [2, 0.45], [-3, 0.2], [3, 0.2]];
+  const COL_W = 4;
+
+  // Defaults match v2.0.0 ("plasma-classic")
+  let themeId = localStorage.getItem('sp22_tpl') || 'plasma-classic';
+  let customMode = localStorage.getItem('sp22_custom') === '1';
+  let customBg = localStorage.getItem('sp22_c_bg') || '#03050d';
+  let customSurf = localStorage.getItem('sp22_c_surf') || '#0b1024';
+  let customAcc = localStorage.getItem('sp22_c_acc') || '#22d3ee';
+  let customAcc2 = localStorage.getItem('sp22_c_acc2') || '#ec4899';
+  let customFont = localStorage.getItem('sp22_c_font') || 'display';
+  let customRadius = localStorage.getItem('sp22_c_rad') || '18px';
+
+  let bg3dEnabled = localStorage.getItem('sp22_3d') !== '0';
+  let tiltEnabled = localStorage.getItem('sp22_tilt') !== '0';
+  let snowEnabled = localStorage.getItem('sp22_snow') !== '0';
+  let boxAccum = localStorage.getItem('sp22_accum') !== '0';
+  let fairyLights = localStorage.getItem('sp22_lights') !== '0';
+  let snowDensity = Number(localStorage.getItem('sp22_dens') || 160);
+  let windForce = Number(localStorage.getItem('sp22_wind') || 24);
+  let snowSpeed = Number(localStorage.getItem('sp22_spd') || 1.2);
+  let clearSnowFlag = false;
+
+  const save = () => {
+    localStorage.setItem('sp22_tpl', themeId);
+    localStorage.setItem('sp22_custom', customMode ? '1' : '0');
+    localStorage.setItem('sp22_c_bg', customBg);
+    localStorage.setItem('sp22_c_surf', customSurf);
+    localStorage.setItem('sp22_c_acc', customAcc);
+    localStorage.setItem('sp22_c_acc2', customAcc2);
+    localStorage.setItem('sp22_c_font', customFont);
+    localStorage.setItem('sp22_c_rad', customRadius);
+    localStorage.setItem('sp22_3d', bg3dEnabled ? '1' : '0');
+    localStorage.setItem('sp22_tilt', tiltEnabled ? '1' : '0');
+    localStorage.setItem('sp22_snow', snowEnabled ? '1' : '0');
+    localStorage.setItem('sp22_accum', boxAccum ? '1' : '0');
+    localStorage.setItem('sp22_lights', fairyLights ? '1' : '0');
+    localStorage.setItem('sp22_dens', String(snowDensity));
+    localStorage.setItem('sp22_wind', String(windForce));
+    localStorage.setItem('sp22_spd', String(snowSpeed));
   };
 
-  const saveState = () => {
-    localStorage.setItem('ghs_enabled', state.enabled ? '1' : '0');
-    localStorage.setItem('ghs_tpl', state.templateId);
-    localStorage.setItem('ghs_custom', state.customMode ? '1' : '0');
-    localStorage.setItem('ghs_c_bg', state.customBg);
-    localStorage.setItem('ghs_c_surf', state.customSurface);
-    localStorage.setItem('ghs_c_acc', state.customAccent);
-    localStorage.setItem('ghs_c_font', state.customFont);
-    localStorage.setItem('ghs_c_rad', state.customRadius);
-    localStorage.setItem('ghs_strip', state.showStrip ? '1' : '0');
-    localStorage.setItem('ghs_3dbg', state.show3dBg ? '1' : '0');
-    localStorage.setItem('ghs_snow', state.snowOn ? '1' : '0');
-    localStorage.setItem('ghs_snow_d', String(state.snowDensity));
-  };
+  const esc = (s) =>
+    String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-  const applyTokens = () => {
-    document.body.classList.toggle('ghstudio-active', state.enabled);
-    if (!state.enabled) return;
+  const activeTheme = () => THEMES.find((t) => t.id === themeId) || THEMES[0];
 
-    const tpl = TEMPLATES.find((t) => t.id === state.templateId) || TEMPLATES[0];
+  const applyTheme = () => {
+    const t = activeTheme();
+    const isOff = !customMode && t.id === 'native-github';
+
+    document.body.classList.remove('theme-arctic', 'theme-crt', 'theme-editorial', 'theme-linear');
+    document.body.classList.toggle('shiva-plasma-theme', !isOff);
+    if (isOff) return;
+
+    if (!customMode && t.cls) document.body.classList.add(t.cls);
+
     const b = document.body.style;
-
-    if (state.customMode) {
-      b.setProperty('--gs-bg', state.customBg);
-      b.setProperty('--gs-surface', state.customSurface);
-      b.setProperty('--gs-surface-hover', state.customSurface);
-      b.setProperty('--gs-border', 'rgba(255,255,255,0.12)');
-      b.setProperty('--gs-border-hover', state.customAccent);
-      b.setProperty('--gs-accent', state.customAccent);
-      b.setProperty('--gs-accent2', state.customAccent);
-      b.setProperty('--gs-text', '#f4f4f5');
-      b.setProperty('--gs-muted', '#a1a1aa');
-      b.setProperty('--gs-radius', state.customRadius);
-      b.setProperty('--gs-font', FONT_PRESETS[state.customFont] || FONT_PRESETS.sans);
-      b.setProperty('--gs-heading-font', FONT_PRESETS[state.customFont] || FONT_PRESETS.display);
+    if (customMode) {
+      b.setProperty('--sp-bg', customBg);
+      b.setProperty('--sp-surface', customSurf);
+      b.setProperty('--sp-surface-2', customSurf);
+      b.setProperty('--sp-accent1', customAcc);
+      b.setProperty('--sp-accent2', customAcc2);
+      b.setProperty('--sp-accent3', customAcc);
+      b.setProperty('--sp-text', '#f8fafc');
+      b.setProperty('--sp-muted', '#94a3b8');
+      b.setProperty('--sp-border', customAcc);
+      b.setProperty('--sp-radius', customRadius);
+      b.setProperty('--sp-font', FONT_MAP[customFont] || FONT_MAP.sans);
+      b.setProperty('--sp-heading-font', FONT_MAP[customFont] || FONT_MAP.display);
     } else {
-      b.setProperty('--gs-bg', tpl.bg);
-      b.setProperty('--gs-surface', tpl.surface);
-      b.setProperty('--gs-surface-hover', tpl.surfaceHover);
-      b.setProperty('--gs-border', tpl.border);
-      b.setProperty('--gs-border-hover', tpl.borderHover);
-      b.setProperty('--gs-accent', tpl.accent);
-      b.setProperty('--gs-accent2', tpl.accent2);
-      b.setProperty('--gs-text', tpl.text);
-      b.setProperty('--gs-muted', tpl.muted);
-      b.setProperty('--gs-radius', tpl.radius);
-      b.setProperty('--gs-font', tpl.font);
-      b.setProperty('--gs-heading-font', tpl.headingFont);
+      b.setProperty('--sp-bg', t.bg);
+      b.setProperty('--sp-surface', t.s1);
+      b.setProperty('--sp-surface-2', t.s2);
+      b.setProperty('--sp-accent1', t.a1);
+      b.setProperty('--sp-accent2', t.a2);
+      b.setProperty('--sp-accent3', t.a3);
+      b.setProperty('--sp-text', t.text);
+      b.setProperty('--sp-muted', t.muted);
+      b.setProperty('--sp-border', t.border);
+      b.setProperty('--sp-radius', t.radius);
+      b.setProperty('--sp-font', t.font);
+      b.setProperty('--sp-heading-font', t.hfont);
     }
   };
 
-  const injectSectionStrip = () => {
-    const old = document.getElementById('ghstudio-section-strip');
-    if (!state.enabled || !state.showStrip) {
-      if (old) old.remove();
+  const makeBannerHtml = (tag, title, sub, c1, c2) => `
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 175" role="img" aria-label="${esc(title)}">
+      <defs>
+        <linearGradient id="sbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#050816"/><stop offset="55%" stop-color="#0e0b26"/><stop offset="100%" stop-color="#041220"/>
+        </linearGradient>
+        <linearGradient id="sbBr" x1="0%" y1="0%" x2="100%" y2="0%">
+          <stop offset="0%" stop-color="${c1}"/><stop offset="50%" stop-color="${c2}"/><stop offset="100%" stop-color="#fde047"/>
+        </linearGradient>
+      </defs>
+      <rect width="960" height="175" fill="url(#sbBg)"/>
+      <circle cx="820" cy="86" r="100" fill="${c1}" fill-opacity="0.18">
+        <animate attributeName="r" values="80;112;80" dur="4s" repeatCount="indefinite"/>
+      </circle>
+      <path fill="${c1}" fill-opacity="0.24">
+        <animate attributeName="d" dur="5s" repeatCount="indefinite"
+          values="M 0 132 C 220 92, 480 162, 740 112 C 860 90, 910 136, 960 108 L 960 175 L 0 175 Z;
+                  M 0 110 C 220 156, 480 92, 740 138 C 860 156, 910 96, 960 124 L 960 175 L 0 175 Z;
+                  M 0 132 C 220 92, 480 162, 740 112 C 860 90, 910 136, 960 108 L 960 175 L 0 175 Z"/>
+      </path>
+      <g transform="translate(856, 86)">
+        <circle r="46" fill="none" stroke="${c1}" stroke-opacity="0.58" stroke-dasharray="8 5">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7.5s" repeatCount="indefinite"/>
+        </circle>
+        <polygon points="0,-24 22,0 0,24 -22,0" fill="${c2}" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.85">
+          <animateTransform attributeName="transform" type="scale" values="0.9;1.14;0.9" dur="2.4s" repeatCount="indefinite"/>
+        </polygon>
+      </g>
+      <text x="36" y="46" fill="${c1}" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.6">${esc(tag)}</text>
+      <text x="36" y="92" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="32" font-weight="900">${esc(title)}</text>
+      <text x="36" y="124" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="14.5">${esc(sub)}</text>
+      <rect x="1" y="1" width="958" height="173" rx="20" fill="none" stroke="url(#sbBr)" stroke-width="2"/>
+    </svg>`;
+
+  const injectSectionBanner = () => {
+    const existing = document.getElementById('shiva-injected-banner');
+    const isOff = !customMode && themeId === 'native-github';
+    if (isOff) {
+      if (existing) existing.remove();
       return;
     }
 
     const url = new URL(window.location.href);
     const tab = url.searchParams.get('tab');
     const parts = url.pathname.split('/').filter(Boolean);
-    let tag = '';
-    let title = '';
+    const t = activeTheme();
+    const c1 = customMode ? customAcc : t.a1;
+    const c2 = customMode ? customAcc2 : t.a2;
+
+    let cfg = null;
     let host = null;
 
     if (tab === 'repositories') {
       host = document.querySelector('#user-repositories-list')?.parentElement || document.querySelector('.Layout-main');
-      tag = 'REPOSITORIES';
-      title = `${parts[0] || 'GitHub'} · Repositories`;
+      cfg = ['REPOSITORIES UNIVERSE // BENTO GRID', `${parts[0] || 'GitHub'} Repositories`, 'All repositories styled with live theme cards, 3D tilt & custom typography.', c1, c2];
     } else if (tab === 'projects') {
       host = document.querySelector('.Layout-main');
-      tag = 'PROJECTS';
-      title = `${parts[0] || 'GitHub'} · Projects`;
+      cfg = ['PROJECTS MATRIX // ROADMAP', `${parts[0] || 'GitHub'} Projects`, 'Project boards and tracking views styled inside your active theme.', c1, c2];
     } else if (tab === 'packages') {
       host = document.querySelector('.Layout-main');
-      tag = 'PACKAGES';
-      title = `${parts[0] || 'GitHub'} · Packages`;
+      cfg = ['PACKAGES & CONTAINERS // VAULT', `${parts[0] || 'GitHub'} Packages`, 'Published packages and container artifacts styled inside your active theme.', c1, c2];
     } else if (tab === 'stars') {
       host = document.querySelector('.Layout-main');
-      tag = 'STARRED';
-      title = `${parts[0] || 'GitHub'} · Stars`;
+      cfg = ['STARRED CONSTELLATION // GALAXY', `${parts[0] || 'GitHub'} Starred Repositories`, 'Curated open-source stars rendered in matching Bento cards.', c1, c2];
     } else if (parts.length >= 2 && document.querySelector('.repository-content')) {
       host = document.querySelector('.repository-content');
-      tag = 'REPOSITORY';
-      title = `${parts[0]} / ${parts[1]}`;
+      cfg = ['REPOSITORY CORE // DEEP VIEW', `${parts[0]} / ${parts[1]}`, 'File tree, code viewer, commits, README, Issues, Actions & Settings unified.', c1, c2];
+    } else if (parts.length === 1 && !tab && document.querySelector('.js-yearly-contributions') && !document.querySelector('.profile-readme img[src*="v2-hero-fusion"]')) {
+      host = document.querySelector('.Layout-main');
+      cfg = ['PROFILE OVERVIEW // THEME ENGINE', `@${parts[0]} · GitHub Overview`, 'Contribution calendar, Popular cards, Activity Overview & 3D canvas.', c1, c2];
     }
 
-    if (!host || !title) {
-      if (old) old.remove();
+    if (!host || !cfg) {
+      if (existing) existing.remove();
       return;
     }
 
-    const key = `${url.pathname}${url.search}`;
-    if (old && old.dataset.key === key) return;
-    if (old) old.remove();
+    const key = `${url.pathname}${url.search}:${themeId}:${customMode ? customAcc : '0'}`;
+    if (existing && existing.dataset.key === key) return;
+    if (existing) existing.remove();
 
-    const tpl = TEMPLATES.find((t) => t.id === state.templateId) || TEMPLATES[0];
-    const strip = document.createElement('div');
-    strip.id = 'ghstudio-section-strip';
-    strip.className = 'ghstudio-section-strip';
-    strip.dataset.key = key;
-    strip.innerHTML = `
-      <div>
-        <div class="ghstudio-strip-tag">${tag}</div>
-        <div class="ghstudio-strip-title">${title}</div>
-      </div>
-      <button type="button" class="ghstudio-menubar-btn" id="ghstudio-strip-btn">
-        <span class="ghstudio-swatch-dot"></span>
-        <span>${state.customMode ? 'Custom Theme' : tpl.name}</span>
-      </button>
-    `;
-    host.prepend(strip);
-    strip.querySelector('#ghstudio-strip-btn').addEventListener('click', () => {
-      document.getElementById('ghstudio-panel')?.classList.toggle('open');
-    });
+    const banner = document.createElement('div');
+    banner.id = 'shiva-injected-banner';
+    banner.className = 'shiva-injected-banner';
+    banner.dataset.key = key;
+    banner.innerHTML = makeBannerHtml(...cfg);
+    host.prepend(banner);
   };
 
-  // Inject 'Change Themes' button right into GitHub's top Menu Bar
   const injectMenuBarButton = () => {
     if (document.getElementById('ghstudio-menubar-btn')) return;
     const target =
@@ -285,13 +352,33 @@
     btn.className = 'ghstudio-menubar-btn';
     btn.innerHTML = `<span class="ghstudio-swatch-dot"></span><span>Change Themes</span>`;
     btn.addEventListener('click', () => {
-      document.getElementById('ghstudio-panel')?.classList.toggle('open');
+      document.getElementById('shiva-theme-panel')?.classList.toggle('open');
     });
     target.prepend(btn);
   };
 
-  const setupStudioUI = () => {
-    if (document.getElementById('ghstudio-dock')) return;
+  const applyAll = () => {
+    applyTheme();
+    injectMenuBarButton();
+    injectSectionBanner();
+    document.querySelectorAll(TILT_SELECTOR).forEach((card) => {
+      if (card.dataset.plasmaBound) return;
+      card.dataset.plasmaBound = '1';
+      card.addEventListener('mousemove', (e) => {
+        if ((!customMode && themeId === 'native-github') || !tiltEnabled) return;
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width - 0.5;
+        const y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = `perspective(900px) rotateX(${(-y * 4.5).toFixed(2)}deg) rotateY(${(x * 4.5).toFixed(2)}deg) translateY(-4px)`;
+      });
+      card.addEventListener('mouseleave', () => {
+        card.style.transform = '';
+      });
+    });
+  };
+
+  const setupEngines = () => {
+    if (document.getElementById('shiva-plasma-dock')) return;
 
     const bgCanvas = document.createElement('canvas');
     bgCanvas.id = 'shiva-bg-canvas';
@@ -304,126 +391,170 @@
     const snowCtx = snowCanvas.getContext('2d');
 
     const dock = document.createElement('div');
-    dock.id = 'ghstudio-dock';
+    dock.id = 'shiva-plasma-dock';
 
     const panel = document.createElement('div');
-    panel.id = 'ghstudio-panel';
+    panel.id = 'shiva-theme-panel';
 
-    const tplButtons = TEMPLATES.map(
+    const tplMarkup = THEMES.map(
       (t) => `
-      <button type="button" class="ghstudio-tpl-card ${!state.customMode && state.templateId === t.id ? 'active' : ''}" data-tpl="${t.id}">
-        <span class="ghstudio-tpl-swatch" style="background:linear-gradient(135deg,${t.bg} 45%,${t.accent})"></span>
+      <button type="button" class="sp-tpl-card ${!customMode && themeId === t.id ? 'active' : ''}" data-tpl="${t.id}">
+        <span class="sp-tpl-swatch" style="background:${t.id === 'native-github' ? '#30363d' : `linear-gradient(135deg,${t.bg || '#111'} 45%,${t.a1})`}"></span>
         <span>${t.name}</span>
       </button>`
     ).join('');
 
     panel.innerHTML = `
-      <div class="ghstudio-panel-head">
-        <span class="ghstudio-panel-title">Change Themes · Studio</span>
-        <button type="button" class="ghstudio-btn" id="ghs-close">✕</button>
+      <div class="sp-row" style="border-bottom:1px solid rgba(148,163,184,0.2);padding-bottom:8px;">
+        <span style="font-weight:800;color:#67e8f9;">🎨 Theme Center · Change Themes</span>
+        <button type="button" class="shiva-hud-btn" id="sp-close">✕</button>
       </div>
 
       <div>
-        <div class="ghstudio-section-label">Curated Pro Templates</div>
-        <div class="ghstudio-templates-grid">${tplButtons}</div>
+        <div class="sp-sec-label">Theme Archetypes (Pick Any Style)</div>
+        <div class="sp-tpl-grid">${tplMarkup}</div>
       </div>
 
-      <div class="ghstudio-custom-grid">
-        <div class="ghstudio-section-label" style="margin:0;">Customize Your Theme</div>
-        <label class="ghstudio-row"><span>Background</span><input type="color" id="ghs-bg" value="${state.customBg}"></label>
-        <label class="ghstudio-row"><span>Card Surface</span><input type="color" id="ghs-surf" value="${state.customSurface}"></label>
-        <label class="ghstudio-row"><span>Accent Color</span><input type="color" id="ghs-acc" value="${state.customAccent}"></label>
-        <label class="ghstudio-row">
-          <span>Typography</span>
-          <select id="ghs-font" class="ghstudio-select">
-            <option value="sans" ${state.customFont === 'sans' ? 'selected' : ''}>Inter / Sans</option>
-            <option value="display" ${state.customFont === 'display' ? 'selected' : ''}>Space Grotesk</option>
-            <option value="serif" ${state.customFont === 'serif' ? 'selected' : ''}>Editorial Serif</option>
-            <option value="mono" ${state.customFont === 'mono' ? 'selected' : ''}>JetBrains Mono</option>
+      <div class="sp-box">
+        <div class="sp-sec-label" style="margin:0;">Custom Theme Builder</div>
+        <label class="sp-row"><span>Background</span><input type="color" id="sp-c-bg" value="${customBg}"></label>
+        <label class="sp-row"><span>Card Surface</span><input type="color" id="sp-c-surf" value="${customSurf}"></label>
+        <label class="sp-row"><span>Primary Accent</span><input type="color" id="sp-c-acc" value="${customAcc}"></label>
+        <label class="sp-row"><span>Secondary Accent</span><input type="color" id="sp-c-acc2" value="${customAcc2}"></label>
+        <label class="sp-row">
+          <span>Font Style</span>
+          <select id="sp-c-font" class="sp-select">
+            <option value="display" ${customFont === 'display' ? 'selected' : ''}>Space Grotesk</option>
+            <option value="sans" ${customFont === 'sans' ? 'selected' : ''}>Clean Sans</option>
+            <option value="serif" ${customFont === 'serif' ? 'selected' : ''}>Editorial Serif</option>
+            <option value="mono" ${customFont === 'mono' ? 'selected' : ''}>JetBrains Mono</option>
           </select>
         </label>
-        <label class="ghstudio-row">
+        <label class="sp-row">
           <span>Card Corners</span>
-          <select id="ghs-rad" class="ghstudio-select">
-            <option value="8px" ${state.customRadius === '8px' ? 'selected' : ''}>Crisp (8px)</option>
-            <option value="14px" ${state.customRadius === '14px' ? 'selected' : ''}>Balanced (14px)</option>
-            <option value="20px" ${state.customRadius === '20px' ? 'selected' : ''}>Soft (20px)</option>
+          <select id="sp-c-rad" class="sp-select">
+            <option value="2px" ${customRadius === '2px' ? 'selected' : ''}>Sharp Terminal (2px)</option>
+            <option value="12px" ${customRadius === '12px' ? 'selected' : ''}>Balanced (12px)</option>
+            <option value="18px" ${customRadius === '18px' ? 'selected' : ''}>Plasma Glass (18px)</option>
           </select>
         </label>
       </div>
 
-      <div class="ghstudio-custom-grid">
-        <div class="ghstudio-section-label" style="margin:0;">Optional Visuals</div>
-        <label class="ghstudio-row"><span>Theme Active</span><input type="checkbox" id="ghs-en" ${state.enabled ? 'checked' : ''}></label>
-        <label class="ghstudio-row"><span>Section Header Strip</span><input type="checkbox" id="ghs-strip" ${state.showStrip ? 'checked' : ''}></label>
-        <label class="ghstudio-row"><span>Subtle 3D Wireframe Bg</span><input type="checkbox" id="ghs-3d" ${state.show3dBg ? 'checked' : ''}></label>
-        <label class="ghstudio-row"><span>Winter Snowfall</span><input type="checkbox" id="ghs-snow" ${state.snowOn ? 'checked' : ''}></label>
+      <div class="sp-box">
+        <div class="sp-sec-label" style="margin:0;">3D &amp; Winter Snow Controls</div>
+        <label class="sp-row"><span>3D Hypercube + Plasma Waves</span><input type="checkbox" id="sp-3d" ${bg3dEnabled ? 'checked' : ''}></label>
+        <label class="sp-row"><span>3D Card Hover Tilt</span><input type="checkbox" id="sp-tilt" ${tiltEnabled ? 'checked' : ''}></label>
+        <label class="sp-row"><span>Winter Snowfall</span><input type="checkbox" id="sp-snow" ${snowEnabled ? 'checked' : ''}></label>
+        <label class="sp-row"><span>Box Snow Accumulation</span><input type="checkbox" id="sp-accum" ${boxAccum ? 'checked' : ''}></label>
+        <label class="sp-row"><span>Box Fairy Lights</span><input type="checkbox" id="sp-lights" ${fairyLights ? 'checked' : ''}></label>
+        <label class="sp-row"><span>Density (<b id="sp-dens-v">${snowDensity}</b>)</span><input type="range" id="sp-dens" min="40" max="320" step="20" value="${snowDensity}"></label>
+        <label class="sp-row"><span>Wind (<b id="sp-wind-v">${windForce}</b>)</span><input type="range" id="sp-wind" min="-120" max="120" step="8" value="${windForce}"></label>
+        <label class="sp-row"><span>Speed (<b id="sp-spd-v">${snowSpeed.toFixed(1)}x</b>)</span><input type="range" id="sp-spd" min="0.5" max="2.5" step="0.1" value="${snowSpeed}"></label>
+        <button type="button" id="sp-shake" class="shiva-hud-btn active" style="width:100%;padding:6px;">Shake Snow Off Boxes</button>
       </div>
     `;
 
     const bar = document.createElement('div');
-    bar.className = 'ghstudio-pill-bar';
-    bar.innerHTML = `
-      <button type="button" class="ghstudio-btn active" id="ghs-open-btn">🎨 Change Themes</button>
-      <button type="button" class="ghstudio-btn ${state.snowOn ? 'active' : ''}" id="ghs-quick-snow">${state.snowOn ? '❄️ Snow: ON' : '❄️ Snow: OFF'}</button>
-    `;
+    bar.id = 'shiva-plasma-bar';
 
+    const themesBtn = document.createElement('button');
+    themesBtn.type = 'button';
+    themesBtn.className = 'shiva-hud-btn active';
+    themesBtn.textContent = '🎨 Change Themes';
+
+    const snowBtn = document.createElement('button');
+    snowBtn.type = 'button';
+    snowBtn.className = `shiva-hud-btn ${snowEnabled ? 'active' : ''}`;
+    snowBtn.textContent = snowEnabled ? '❄️ Snow: ON' : '❄️ Snow: OFF';
+
+    const fxBtn = document.createElement('button');
+    fxBtn.type = 'button';
+    fxBtn.className = `shiva-hud-btn ${bg3dEnabled ? 'active' : ''}`;
+    fxBtn.textContent = bg3dEnabled ? '⚡ 3D FX: ON' : '⚡ 3D FX: OFF';
+
+    bar.append(themesBtn, snowBtn, fxBtn);
     dock.append(panel, bar);
     document.body.appendChild(dock);
 
-    const syncUI = () => {
-      panel.querySelectorAll('.ghstudio-tpl-card').forEach((c) => {
-        c.classList.toggle('active', !state.customMode && c.dataset.tpl === state.templateId);
+    const refreshPanelState = () => {
+      panel.querySelectorAll('.sp-tpl-card').forEach((c) => {
+        c.classList.toggle('active', !customMode && c.dataset.tpl === themeId);
       });
-      const qs = bar.querySelector('#ghs-quick-snow');
-      qs.classList.toggle('active', state.snowOn);
-      qs.textContent = state.snowOn ? '❄️ Snow: ON' : '❄️ Snow: OFF';
-      applyTokens();
-      injectSectionStrip();
-      const sb = document.getElementById('ghstudio-strip-btn');
-      if (sb) {
-        const tpl = TEMPLATES.find((t) => t.id === state.templateId) || TEMPLATES[0];
-        sb.querySelector('span:last-child').textContent = state.customMode ? 'Custom Theme' : tpl.name;
-      }
-      saveState();
+      panel.querySelector('#sp-3d').checked = bg3dEnabled;
+      panel.querySelector('#sp-tilt').checked = tiltEnabled;
+      panel.querySelector('#sp-snow').checked = snowEnabled;
+      snowBtn.classList.toggle('active', snowEnabled);
+      snowBtn.textContent = snowEnabled ? '❄️ Snow: ON' : '❄️ Snow: OFF';
+      fxBtn.classList.toggle('active', bg3dEnabled);
+      fxBtn.textContent = bg3dEnabled ? '⚡ 3D FX: ON' : '⚡ 3D FX: OFF';
+      save();
+      applyAll();
     };
 
-    bar.querySelector('#ghs-open-btn').addEventListener('click', () => panel.classList.toggle('open'));
-    panel.querySelector('#ghs-close').addEventListener('click', () => panel.classList.remove('open'));
-    bar.querySelector('#ghs-quick-snow').addEventListener('click', () => {
-      state.snowOn = !state.snowOn;
-      panel.querySelector('#ghs-snow').checked = state.snowOn;
-      syncUI();
-    });
+    themesBtn.addEventListener('click', () => panel.classList.toggle('open'));
+    panel.querySelector('#sp-close').addEventListener('click', () => panel.classList.remove('open'));
 
-    panel.querySelectorAll('.ghstudio-tpl-card').forEach((card) => {
-      card.addEventListener('click', () => {
-        state.templateId = card.dataset.tpl;
-        state.customMode = false;
-        state.enabled = true;
-        panel.querySelector('#ghs-en').checked = true;
-        syncUI();
+    snowBtn.addEventListener('click', () => { snowEnabled = !snowEnabled; refreshPanelState(); });
+    fxBtn.addEventListener('click', () => { bg3dEnabled = !bg3dEnabled; refreshPanelState(); });
+
+    panel.querySelectorAll('.sp-tpl-card').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        themeId = btn.dataset.tpl;
+        customMode = false;
+        const t = activeTheme();
+        bg3dEnabled = t.bg3d;
+        snowEnabled = t.snow;
+        tiltEnabled = t.tilt;
+        refreshPanelState();
       });
     });
 
-    ['#ghs-bg', '#ghs-surf', '#ghs-acc', '#ghs-font', '#ghs-rad'].forEach((sel) => {
+    ['#sp-c-bg', '#sp-c-surf', '#sp-c-acc', '#sp-c-acc2', '#sp-c-font', '#sp-c-rad'].forEach((sel) => {
       panel.querySelector(sel).addEventListener('input', () => {
-        state.customMode = true;
-        state.customBg = panel.querySelector('#ghs-bg').value;
-        state.customSurface = panel.querySelector('#ghs-surf').value;
-        state.customAccent = panel.querySelector('#ghs-acc').value;
-        state.customFont = panel.querySelector('#ghs-font').value;
-        state.customRadius = panel.querySelector('#ghs-rad').value;
-        syncUI();
+        customMode = true;
+        customBg = panel.querySelector('#sp-c-bg').value;
+        customSurf = panel.querySelector('#sp-c-surf').value;
+        customAcc = panel.querySelector('#sp-c-acc').value;
+        customAcc2 = panel.querySelector('#sp-c-acc2').value;
+        customFont = panel.querySelector('#sp-c-font').value;
+        customRadius = panel.querySelector('#sp-c-rad').value;
+        refreshPanelState();
       });
     });
 
-    panel.querySelector('#ghs-en').addEventListener('change', (e) => { state.enabled = e.target.checked; syncUI(); });
-    panel.querySelector('#ghs-strip').addEventListener('change', (e) => { state.showStrip = e.target.checked; syncUI(); });
-    panel.querySelector('#ghs-3d').addEventListener('change', (e) => { state.show3dBg = e.target.checked; syncUI(); });
-    panel.querySelector('#ghs-snow').addEventListener('change', (e) => { state.snowOn = e.target.checked; syncUI(); });
+    panel.querySelector('#sp-3d').addEventListener('change', (e) => { bg3dEnabled = e.target.checked; refreshPanelState(); });
+    panel.querySelector('#sp-tilt').addEventListener('change', (e) => { tiltEnabled = e.target.checked; refreshPanelState(); });
+    panel.querySelector('#sp-snow').addEventListener('change', (e) => { snowEnabled = e.target.checked; refreshPanelState(); });
+    panel.querySelector('#sp-accum').addEventListener('change', (e) => { boxAccum = e.target.checked; refreshPanelState(); });
+    panel.querySelector('#sp-lights').addEventListener('change', (e) => { fairyLights = e.target.checked; refreshPanelState(); });
+    panel.querySelector('#sp-dens').addEventListener('input', (e) => {
+      snowDensity = Number(e.target.value);
+      panel.querySelector('#sp-dens-v').textContent = String(snowDensity);
+      save();
+    });
+    panel.querySelector('#sp-wind').addEventListener('input', (e) => {
+      windForce = Number(e.target.value);
+      panel.querySelector('#sp-wind-v').textContent = String(windForce);
+      save();
+    });
+    panel.querySelector('#sp-spd').addEventListener('input', (e) => {
+      snowSpeed = Number(e.target.value);
+      panel.querySelector('#sp-spd-v').textContent = `${snowSpeed.toFixed(1)}x`;
+      save();
+    });
+    panel.querySelector('#sp-shake').addEventListener('click', () => { clearSnowFlag = true; });
 
-    // Optional restrained 3D wireframe + Winter snowfall loop
+    let pointerX = 0;
+    let pointerY = 0;
+    let mouseAbsX = -9999;
+    let mouseAbsY = -9999;
+    window.addEventListener('pointermove', (e) => {
+      mouseAbsX = e.clientX;
+      mouseAbsY = e.clientY;
+      pointerX = (e.clientX / window.innerWidth - 0.5) * 2;
+      pointerY = (e.clientY / window.innerHeight - 0.5) * 2;
+    }, { passive: true });
+
     const resize = () => {
       bgCanvas.width = snowCanvas.width = window.innerWidth;
       bgCanvas.height = snowCanvas.height = window.innerHeight;
@@ -433,36 +564,126 @@
 
     const cubeVerts = [[-1,-1,-1],[1,-1,-1],[1,1,-1],[-1,1,-1],[-1,-1,1],[1,-1,1],[1,1,1],[-1,1,1]];
     const cubeEdges = [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]];
-    const flakes = Array.from({ length: 120 }, () => ({
+    const motes = Array.from({ length: 58 }, (_, i) => ({
       x: Math.random() * window.innerWidth,
       y: Math.random() * window.innerHeight,
-      r: 1.2 + Math.random() * 2.2,
-      vy: 0.65 + Math.random() * 1.2,
-      vx: -0.25 + Math.random() * 0.5,
+      vx: ((i % 7) - 3) * 0.28,
+      vy: ((i % 5) - 2) * 0.25,
+      r: 1.6 + (i % 3) * 0.9,
+      col: ['#22d3ee', '#ec4899', '#a855f7', '#34d399', '#fbbf24'][i % 5],
     }));
 
+    const rnd = (a, b) => a + Math.random() * (b - a);
+    const makeFlake = (randomY = false) => {
+      const L = SNOW_LAYERS[Math.floor(Math.random() * SNOW_LAYERS.length)];
+      return {
+        x: rnd(0, window.innerWidth),
+        y: randomY ? rnd(0, window.innerHeight) : rnd(-40, -4),
+        vy: rnd(L.speedMin, L.speedMax),
+        size: rnd(L.sizeMin, L.sizeMax),
+        alpha: rnd(L.alphaMin, L.alphaMax),
+        swayAmp: rnd(L.swayMin, L.swayMax),
+        swayFreq: rnd(0.8, 1.8),
+        phase: rnd(0, Math.PI * 2),
+        windFactor: L.wind,
+      };
+    };
+    const flakes = Array.from({ length: 320 }, () => makeFlake(true));
+    let boxPiles = new Map();
+
+    const syncBoxPiles = () => {
+      const els = document.querySelectorAll(BOX_SELECTOR);
+      const next = new Map();
+      els.forEach((el, idx) => {
+        const r = el.getBoundingClientRect();
+        if (r.width < 80 || r.bottom < 0 || r.top > window.innerHeight) return;
+        const key = el.dataset.spSnowId || (el.dataset.spSnowId = `b-${idx}`);
+        const cols = Math.max(4, Math.ceil(r.width / COL_W));
+        let pile = boxPiles.get(key);
+        if (!pile || pile.cols !== cols) {
+          const h = new Float32Array(cols);
+          const maxH = 13;
+          const caps = new Float32Array(cols);
+          for (let i = 0; i < cols; i++) {
+            const edge = Math.min(i + 0.5, cols - i - 0.5) * COL_W;
+            caps[i] = maxH * Math.sqrt(Math.min(1, edge / (maxH * 2.2)));
+          }
+          pile = { cols, h, caps, rect: r };
+        } else {
+          pile.rect = r;
+        }
+        next.set(key, pile);
+      });
+      boxPiles = next;
+    };
+
+    let last = performance.now();
     let t = 0;
-    const loop = () => {
-      t += 0.012;
+    const tick = (now) => {
+      const dt = Math.min(0.05, (now - last) / 1000);
+      last = now;
+      t += dt;
+
       const w = bgCanvas.width;
       const h = bgCanvas.height;
       bgCtx.clearRect(0, 0, w, h);
       snowCtx.clearRect(0, 0, w, h);
 
-      if (state.enabled && state.show3dBg) {
-        const cx = w * 0.88;
-        const cy = h * 0.34;
-        const sc = Math.min(w, h) * 0.085;
+      const isOff = !customMode && themeId === 'native-github';
+      if (!isOff && bg3dEnabled) {
+        for (let layer = 0; layer < 3; layer++) {
+          bgCtx.beginPath();
+          const yBase = h * (0.28 + layer * 0.24);
+          for (let x = 0; x <= w; x += 28) {
+            const y = yBase + Math.sin(x * 0.004 + t * 1.4 + layer * 1.4) * 40 + Math.cos(x * 0.008 - t * 1.1) * 18 + pointerY * 22;
+            if (x === 0) bgCtx.moveTo(x, y);
+            else bgCtx.lineTo(x, y);
+          }
+          bgCtx.strokeStyle = layer === 0 ? 'rgba(34,211,238,0.22)' : layer === 1 ? 'rgba(236,72,153,0.18)' : 'rgba(139,92,246,0.2)';
+          bgCtx.lineWidth = 2.4;
+          bgCtx.stroke();
+        }
+
+        for (let i = 0; i < motes.length; i++) {
+          const m = motes[i];
+          m.x = (m.x + m.vx + w) % w;
+          m.y = (m.y + m.vy + h) % h;
+          bgCtx.beginPath();
+          bgCtx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+          bgCtx.fillStyle = m.col;
+          bgCtx.globalAlpha = 0.72;
+          bgCtx.fill();
+          for (let j = i + 1; j < motes.length; j++) {
+            const m2 = motes[j];
+            const dist = Math.hypot(m.x - m2.x, m.y - m2.y);
+            if (dist < 115) {
+              bgCtx.beginPath();
+              bgCtx.moveTo(m.x, m.y);
+              bgCtx.lineTo(m2.x, m2.y);
+              bgCtx.strokeStyle = m.col;
+              bgCtx.globalAlpha = (1 - dist / 115) * 0.22;
+              bgCtx.lineWidth = 1;
+              bgCtx.stroke();
+            }
+          }
+        }
+        bgCtx.globalAlpha = 1;
+
+        const cx = w * 0.88 + pointerX * 24;
+        const cy = h * 0.36 + pointerY * 24;
+        const sc = Math.min(w, h) * 0.095;
+        const ax = t * 0.8 + pointerY * 0.45;
+        const ay = t * 1.1 + pointerX * 0.45;
         const proj = cubeVerts.map(([x, y, z]) => {
-          const y1 = y * Math.cos(t * 0.6) - z * Math.sin(t * 0.6);
-          const z1 = y * Math.sin(t * 0.6) + z * Math.cos(t * 0.6);
-          const x2 = x * Math.cos(t * 0.8) + z1 * Math.sin(t * 0.8);
-          const z2 = -x * Math.sin(t * 0.8) + z1 * Math.cos(t * 0.8);
-          const d = 3.6 / (3.6 - z2);
+          const y1 = y * Math.cos(ax) - z * Math.sin(ax);
+          const z1 = y * Math.sin(ax) + z * Math.cos(ax);
+          const x2 = x * Math.cos(ay) + z1 * Math.sin(ay);
+          const z2 = -x * Math.sin(ay) + z1 * Math.cos(ay);
+          const d = 3.5 / (3.5 - z2);
           return [cx + x2 * sc * d, cy + y1 * sc * d];
         });
-        bgCtx.strokeStyle = 'rgba(148, 163, 184, 0.2)';
-        bgCtx.lineWidth = 1.2;
+        bgCtx.strokeStyle = 'rgba(103, 232, 249, 0.38)';
+        bgCtx.lineWidth = 1.6;
         for (const [a, b] of cubeEdges) {
           bgCtx.beginPath();
           bgCtx.moveTo(proj[a][0], proj[a][1]);
@@ -471,35 +692,108 @@
         }
       }
 
-      if (state.snowOn) {
-        snowCtx.fillStyle = 'rgba(224, 242, 254, 0.78)';
-        for (const f of flakes) {
-          f.y += f.vy;
-          f.x += f.vx;
-          if (f.y > h) { f.y = -6; f.x = Math.random() * w; }
-          if (f.x > w) f.x = 0;
-          if (f.x < 0) f.x = w;
+      if (clearSnowFlag) {
+        boxPiles.clear();
+        clearSnowFlag = false;
+      }
+
+      if (!isOff && snowEnabled) {
+        syncBoxPiles();
+        const activeFlakes = Math.min(flakes.length, snowDensity);
+
+        if (fairyLights) {
+          boxPiles.forEach((pile) => {
+            const r = pile.rect;
+            let bIdx = 0;
+            for (let bx = r.left + 20; bx <= r.right - 20; bx += 34) {
+              const col = BULB_COLORS[bIdx % BULB_COLORS.length];
+              const pulse = 0.55 + 0.45 * Math.sin(t * 3.4 + bIdx * 0.9);
+              const by = r.top + 2 + Math.sin((bx - r.left) * 0.05) * 2;
+              snowCtx.beginPath();
+              snowCtx.arc(bx, by, 6.5, 0, Math.PI * 2);
+              snowCtx.fillStyle = col;
+              snowCtx.globalAlpha = 0.18 * pulse;
+              snowCtx.fill();
+
+              snowCtx.beginPath();
+              snowCtx.arc(bx, by, 2.2, 0, Math.PI * 2);
+              snowCtx.fillStyle = col;
+              snowCtx.globalAlpha = 0.65 + 0.35 * pulse;
+              snowCtx.fill();
+              bIdx++;
+            }
+          });
+          snowCtx.globalAlpha = 1;
+        }
+
+        for (let i = 0; i < activeFlakes; i++) {
+          const f = flakes[i];
+          const sway = Math.cos(t * f.swayFreq + f.phase) * f.swayAmp;
+          f.x += (windForce * f.windFactor + sway) * dt;
+          f.y += f.vy * snowSpeed * dt;
+          if (f.x < -10) f.x = w + 10;
+          if (f.x > w + 10) f.x = -10;
+
+          if (boxAccum) {
+            let landed = false;
+            boxPiles.forEach((pile) => {
+              if (landed) return;
+              const r = pile.rect;
+              if (f.x >= r.left + 8 && f.x <= r.right - 8 && f.y >= r.top - 4 && f.y <= r.top + 7) {
+                const c = Math.floor((f.x - r.left) / COL_W);
+                if (c >= 0 && c < pile.cols) {
+                  for (let k = 0; k < SPREAD.length; k++) {
+                    const ci = c + SPREAD[k][0];
+                    if (ci >= 0 && ci < pile.cols) pile.h[ci] = Math.min(pile.caps[ci], pile.h[ci] + 0.55 * SPREAD[k][1]);
+                  }
+                  landed = true;
+                }
+              }
+            });
+            if (landed) Object.assign(f, makeFlake(false));
+          }
+
+          if (f.y > h + 12) Object.assign(f, makeFlake(false));
+
           snowCtx.beginPath();
-          snowCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          snowCtx.arc(f.x, f.y, f.size * 0.5, 0, Math.PI * 2);
+          snowCtx.fillStyle = '#e0f2fe';
+          snowCtx.globalAlpha = f.alpha;
           snowCtx.fill();
         }
+        snowCtx.globalAlpha = 1;
+
+        if (boxAccum) {
+          boxPiles.forEach((pile) => {
+            const r = pile.rect;
+            if (mouseAbsY >= r.top - 16 && mouseAbsY <= r.top + 12 && mouseAbsX >= r.left && mouseAbsX <= r.right) {
+              const mc = Math.floor((mouseAbsX - r.left) / COL_W);
+              for (let d = -4; d <= 4; d++) {
+                const ci = mc + d;
+                if (ci >= 0 && ci < pile.cols) pile.h[ci] = Math.max(0, pile.h[ci] - 1.2);
+              }
+            }
+            snowCtx.beginPath();
+            snowCtx.moveTo(r.left + 14, r.top + 1);
+            for (let c = 0; c < pile.cols; c++) {
+              const px = r.left + (c + 0.5) * COL_W;
+              if (px < r.left + 14 || px > r.right - 14) continue;
+              snowCtx.lineTo(px, r.top + 1 - pile.h[c]);
+            }
+            snowCtx.lineTo(r.right - 14, r.top + 1);
+            snowCtx.closePath();
+            snowCtx.fillStyle = 'rgba(224, 242, 254, 0.85)';
+            snowCtx.fill();
+          });
+        }
       }
-      requestAnimationFrame(loop);
+      requestAnimationFrame(tick);
     };
-    requestAnimationFrame(loop);
+    requestAnimationFrame(tick);
   };
 
-  const boot = () => {
-    applyTokens();
-    injectMenuBarButton();
-    injectSectionStrip();
-    setupStudioUI();
-  };
-
-  boot();
-  ['turbo:load', 'pjax:end', 'popstate'].forEach((evt) => window.addEventListener(evt, boot));
-  new MutationObserver(() => {
-    injectMenuBarButton();
-    injectSectionStrip();
-  }).observe(document.body, { childList: true, subtree: true });
+  applyAll();
+  setupEngines();
+  ['turbo:load', 'pjax:end', 'popstate'].forEach((evt) => window.addEventListener(evt, () => { applyAll(); setupEngines(); }));
+  new MutationObserver(applyAll).observe(document.body, { childList: true, subtree: true });
 })();

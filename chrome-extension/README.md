@@ -1,6 +1,6 @@
-# GitHub Theme Studio Pro (`v2.1.0`)
+# GitHub Plasma 3D Skin & Theme Center (`v2.2.0`)
 
-A refined, developer-grade Manifest V3 Chrome/Edge extension for **all of GitHub (`https://github.com/*`)**. Adds a **`Change Themes`** button directly to GitHub's top menu bar (and floating bottom-right pill) with **8 curated professional templates**, a **live custom theme builder**, and optional subtle 3D/snow toggles.
+Restores your full **`Plasma 3D (Yours)`** heavy-animated theme as the default experience while adding a **`Change Themes`** Theme Center in GitHub's menu bar and bottom-right dock with **7 completely distinct theme archetypes** and a **live Custom Theme Builder**.
 
 ---
 
@@ -17,21 +17,20 @@ A refined, developer-grade Manifest V3 Chrome/Edge extension for **all of GitHub
 
 ---
 
-## 🎨 `Change Themes` Panel & Curated Templates (`v2.1.0`)
-- **8 Pro Templates Ready Out of the Box:**
-  - **Obsidian Linear** (Default — deep carbon, crisp `1px` hairlines, indigo accent)
-  - **Vercel Minimal** (pure black high-contrast developer aesthetic)
-  - **Tokyo Night Pro** · **Catppuccin Mocha** · **Nordic Frost**
-  - **Editorial Ivory** (clean warm light theme with serif headings)
-  - **Emerald Terminal** · **Plasma Fusion**
-- **Custom Theme Builder:** Customize **Background**, **Card Surface**, **Accent Color**, **Typography** (`Inter`, `Space Grotesk`, `Editorial Serif`, `JetBrains Mono`), and **Card Corners** (`8px`, `14px`, `20px`) live.
-- **Full GitHub Coverage:** Restyles Overview, Sidebar, Popular/Pinned cards, Contribution Calendar, Repositories (2-column Bento grid), Projects, Packages, Stars, and deep inside every repository (File Explorer, Code Viewer, README, Issues, PRs, Actions, Settings) with crisp micro-interactions.
-- **Optional Effects:** Toggle **Section Header Strip**, **Subtle 3D Wireframe Bg**, and **Winter Snowfall** anytime.
+## 🎨 Theme Center Archetypes (`v2.2.0`)
+1. **Plasma 3D (Yours — Default):** Rotating 3D wireframe hypercube, flowing plasma wave ribbons, constellation network, animated SVG banners, 2-column Bento grid, neon contribution tiles, and *WinterIsComing* box-top snow piles & fairy lights.
+2. **Arctic Frosted:** Translucent ice-glass panels with snowfall and frosted cyan borders.
+3. **Retro CRT Matrix:** Phosphor green-on-black terminal, `0px` sharp square boxes, scanline overlay, and monospace everywhere.
+4. **Editorial Ivory:** Warm ivory paper (`#f6f3eb`), crisp white cards with hard ink borders (`2px solid #18181b`) and offset shadows, and serif headings.
+5. **Linear Carbon:** Minimalist obsidian dark UI with clean `1px` hairlines and zero distracting pulses.
+6. **Solar Flare HUD:** Molten amber & crimson cybernetic theme with 3D canvas backdrop.
+7. **GitHub Stock:** Instant one-click revert to native GitHub styling.
+8. **Custom Theme Builder:** Live color pickers (**Background**, **Card Surface**, **Primary & Secondary Accents**), **Font Style**, **Card Corners**, and independent **3D / Tilt / Snow / Fairy Lights / Density / Wind / Speed** controls.
 
 ---
 
 ## 📦 Install in Chrome / Edge / Brave (Free)
-1. Download [`github-plasma-3d-skin-v2.1.0.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.1.0.zip) and unzip it.
+1. Download [`github-plasma-3d-skin-v2.2.0.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.2.0.zip) and unzip it.
 2. Open `chrome://extensions` (or `edge://extensions`) and enable **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder.
-4. Open any `github.com` page and click **`Change Themes`** in the top menu bar or bottom-right dock!
+4. Refresh GitHub — your **Plasma 3D + Snow** look loads automatically, and you can switch or customize themes anytime via **`🎨 Change Themes`**!

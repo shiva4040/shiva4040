@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "GitHub Theme Studio Pro (Universal)",
-  "version": "2.1.0",
-  "description": "Professional, aesthetic theme studio for GitHub: adds a 'Change Themes' menu bar button with 8 curated developer templates (Obsidian Linear, Vercel Minimal, Tokyo Night, Catppuccin, Nord, Editorial Light, Emerald, Plasma), custom color/font builder, and optional snow/3D effects.",
+  "name": "GitHub Plasma 3D Skin & Theme Center",
+  "version": "2.2.0",
+  "description": "Restores your heavy-animated Plasma 3D + WinterIsComing Snow default look and adds a 'Change Themes' Theme Center with 7 completely distinct theme archetypes and a live custom theme builder.",
   "content_scripts": [
     {
       "matches": [
