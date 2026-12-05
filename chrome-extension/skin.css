@@ -1,50 +1,45 @@
-/* GitHub Plasma 3D Skin v1.5.0 — Heavy-Animated Deep Inside-Out GitHub Overhaul */
+/* GitHub Plasma 3D Skin v2.0.0 — Heavy-Loaded 3D Animations + WinterIsComing Box Snow & Fairy Lights */
 
 body.shiva-plasma-theme {
   --sp-accent1: #22d3ee;
   --sp-accent2: #ec4899;
   --sp-accent3: #8b5cf6;
-  --sp-glass: linear-gradient(145deg, rgba(8, 13, 32, 0.9), rgba(16, 10, 34, 0.86));
+  --sp-glass: linear-gradient(145deg, rgba(8, 13, 32, 0.88), rgba(16, 10, 34, 0.84));
 
   --bgColor-default: #050814 !important;
-  --bgColor-muted: rgba(10, 15, 34, 0.88) !important;
-  --bgColor-inset: rgba(4, 7, 18, 0.92) !important;
+  --bgColor-muted: rgba(10, 15, 34, 0.86) !important;
+  --bgColor-inset: rgba(4, 7, 18, 0.9) !important;
   --color-canvas-default: #050814 !important;
-  --color-canvas-subtle: rgba(10, 15, 34, 0.88) !important;
-  --color-canvas-inset: rgba(4, 7, 18, 0.92) !important;
-  --borderColor-default: rgba(56, 189, 248, 0.32) !important;
-  --borderColor-muted: rgba(139, 92, 246, 0.24) !important;
-  --color-border-default: rgba(56, 189, 248, 0.32) !important;
-  --color-border-muted: rgba(139, 92, 246, 0.24) !important;
+  --color-canvas-subtle: rgba(10, 15, 34, 0.86) !important;
+  --color-canvas-inset: rgba(4, 7, 18, 0.9) !important;
+  --borderColor-default: rgba(56, 189, 248, 0.34) !important;
+  --borderColor-muted: rgba(139, 92, 246, 0.26) !important;
+  --color-border-default: rgba(56, 189, 248, 0.34) !important;
+  --color-border-muted: rgba(139, 92, 246, 0.26) !important;
   --color-accent-fg: var(--sp-accent1) !important;
   --fgColor-accent: var(--sp-accent1) !important;
 
   background:
-    radial-gradient(circle at 14% 10%, color-mix(in srgb, var(--sp-accent1) 18%, transparent), transparent 36%),
-    radial-gradient(circle at 86% 18%, color-mix(in srgb, var(--sp-accent2) 17%, transparent), transparent 38%),
-    radial-gradient(circle at 50% 86%, color-mix(in srgb, var(--sp-accent3) 18%, transparent), transparent 42%),
+    radial-gradient(circle at 14% 10%, color-mix(in srgb, var(--sp-accent1) 20%, transparent), transparent 38%),
+    radial-gradient(circle at 86% 18%, color-mix(in srgb, var(--sp-accent2) 18%, transparent), transparent 40%),
+    radial-gradient(circle at 50% 86%, color-mix(in srgb, var(--sp-accent3) 20%, transparent), transparent 42%),
     #03050d !important;
 }
 
 @keyframes plasmaBorderGlow {
   0%, 100% {
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.48), 0 0 22px color-mix(in srgb, var(--sp-accent1) 28%, transparent);
-    border-color: color-mix(in srgb, var(--sp-accent1) 58%, transparent);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.48), 0 0 22px color-mix(in srgb, var(--sp-accent1) 30%, transparent);
+    border-color: color-mix(in srgb, var(--sp-accent1) 62%, transparent);
   }
   50% {
-    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.54), 0 0 28px color-mix(in srgb, var(--sp-accent2) 34%, transparent);
-    border-color: color-mix(in srgb, var(--sp-accent2) 65%, transparent);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.54), 0 0 30px color-mix(in srgb, var(--sp-accent2) 36%, transparent);
+    border-color: color-mix(in srgb, var(--sp-accent2) 68%, transparent);
   }
-}
-
-@keyframes cardFloatPulse {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-2.5px); }
 }
 
 @keyframes tilePulse {
-  0%, 100% { opacity: 0.85; filter: brightness(1); }
-  50% { opacity: 1; filter: brightness(1.32); }
+  0%, 100% { opacity: 0.82; filter: brightness(1); transform: scale(1); }
+  50% { opacity: 1; filter: brightness(1.4); transform: scale(1.08); }
 }
 
 @keyframes shimmerSweep {
@@ -53,14 +48,22 @@ body.shiva-plasma-theme {
   100% { background-position: 0% 50%; }
 }
 
+/* Keep GitHub main layout above the fixed 3D plasma background canvas */
+body.shiva-plasma-theme .application-main,
+body.shiva-plasma-theme header,
+body.shiva-plasma-theme footer {
+  position: relative;
+  z-index: 2;
+}
+
 /* Injected Animated Section Plasma Banner */
 .shiva-injected-banner {
   width: 100%;
   margin-bottom: 18px;
   border-radius: 22px;
   overflow: hidden;
-  border: 1.8px solid color-mix(in srgb, var(--sp-accent1) 55%, transparent);
-  animation: plasmaBorderGlow 4.5s ease-in-out infinite;
+  border: 1.8px solid color-mix(in srgb, var(--sp-accent1) 58%, transparent);
+  animation: plasmaBorderGlow 4s ease-in-out infinite;
 }
 
 .shiva-injected-banner svg {
@@ -73,9 +76,9 @@ body.shiva-plasma-theme {
 body.shiva-plasma-theme .AppHeader,
 body.shiva-plasma-theme #repository-container-header,
 body.shiva-plasma-theme .pagehead {
-  background: rgba(6, 9, 22, 0.86) !important;
+  background: rgba(6, 9, 22, 0.84) !important;
   backdrop-filter: blur(18px) saturate(165%) !important;
-  border-bottom: 1.5px solid color-mix(in srgb, var(--sp-accent1) 35%, transparent) !important;
+  border-bottom: 1.5px solid color-mix(in srgb, var(--sp-accent1) 36%, transparent) !important;
 }
 
 body.shiva-plasma-theme .UnderlineNav-item.selected,
@@ -90,22 +93,22 @@ body.shiva-plasma-theme footer.footer {
   padding: 20px 24px !important;
   border-radius: 22px !important;
   background: var(--sp-glass) !important;
-  border: 1.5px solid rgba(56, 189, 248, 0.34) !important;
-  animation: plasmaBorderGlow 6s ease-in-out infinite !important;
+  border: 1.5px solid rgba(56, 189, 248, 0.36) !important;
+  animation: plasmaBorderGlow 5.5s ease-in-out infinite !important;
 }
 
 /* Left Profile Sidebar */
 body.shiva-plasma-theme .h-card {
   background: var(--sp-glass) !important;
-  border: 1.8px solid rgba(56, 189, 248, 0.42) !important;
+  border: 1.8px solid rgba(56, 189, 248, 0.45) !important;
   border-radius: 24px !important;
   padding: 20px !important;
-  animation: plasmaBorderGlow 5.5s ease-in-out infinite !important;
+  animation: plasmaBorderGlow 5s ease-in-out infinite !important;
 }
 
 body.shiva-plasma-theme .h-card .avatar-user {
   border: 2.5px solid var(--sp-accent1) !important;
-  box-shadow: 0 0 32px color-mix(in srgb, var(--sp-accent1) 48%, transparent), 0 0 54px color-mix(in srgb, var(--sp-accent2) 26%, transparent) !important;
+  box-shadow: 0 0 32px color-mix(in srgb, var(--sp-accent1) 52%, transparent), 0 0 56px color-mix(in srgb, var(--sp-accent2) 28%, transparent) !important;
 }
 
 body.shiva-plasma-theme .h-card .p-name {
@@ -116,14 +119,14 @@ body.shiva-plasma-theme .h-card .p-name {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent !important;
-  animation: shimmerSweep 5s linear infinite;
+  animation: shimmerSweep 4s linear infinite;
 }
 
 /* Overview: Profile README, Popular/Pinned, Contribution Graph & Activity Timeline */
 body.shiva-plasma-theme .profile-readme,
 body.shiva-plasma-theme .Layout-main .Box.mt-4 {
-  background: rgba(6, 10, 24, 0.8) !important;
-  border: 1.6px solid rgba(56, 189, 248, 0.36) !important;
+  background: rgba(6, 10, 24, 0.78) !important;
+  border: 1.6px solid rgba(56, 189, 248, 0.38) !important;
   border-radius: 22px !important;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.48) !important;
 }
@@ -131,10 +134,10 @@ body.shiva-plasma-theme .Layout-main .Box.mt-4 {
 body.shiva-plasma-theme .pinned-item-list-item,
 body.shiva-plasma-theme .js-pinned-items-reorder-list > li > div {
   background: var(--sp-glass) !important;
-  border: 1.6px solid rgba(34, 211, 238, 0.5) !important;
+  border: 1.6px solid rgba(34, 211, 238, 0.52) !important;
   border-radius: 18px !important;
-  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease !important;
-  animation: plasmaBorderGlow 4.8s ease-in-out infinite !important;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease !important;
+  animation: plasmaBorderGlow 4.5s ease-in-out infinite !important;
 }
 
 body.shiva-plasma-theme .pinned-item-list-item .repo {
@@ -142,33 +145,35 @@ body.shiva-plasma-theme .pinned-item-list-item .repo {
   font-weight: 800 !important;
   font-size: 16px !important;
   background: linear-gradient(90deg, var(--sp-accent1), var(--sp-accent2));
+  background-size: 200% auto;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent !important;
+  animation: shimmerSweep 4.5s linear infinite;
 }
 
 body.shiva-plasma-theme .js-yearly-contributions .border,
 body.shiva-plasma-theme .graph-before-activity-overview {
-  background: linear-gradient(155deg, rgba(5, 8, 22, 0.95), rgba(12, 18, 42, 0.92)) !important;
-  border: 1.8px solid rgba(45, 212, 191, 0.52) !important;
+  background: linear-gradient(155deg, rgba(5, 8, 22, 0.94), rgba(12, 18, 42, 0.9)) !important;
+  border: 1.8px solid rgba(45, 212, 191, 0.55) !important;
   border-radius: 22px !important;
   padding: 18px !important;
-  animation: plasmaBorderGlow 5.2s ease-in-out infinite !important;
+  animation: plasmaBorderGlow 5s ease-in-out infinite !important;
 }
 
 body.shiva-plasma-theme .ContributionCalendar-day[data-level="1"] { fill: #0d9488 !important; background-color: #0d9488 !important; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="2"] { fill: #22d3ee !important; background-color: #22d3ee !important; animation: tilePulse 2.8s ease-in-out infinite; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="3"] { fill: #a855f7 !important; background-color: #a855f7 !important; animation: tilePulse 2.2s ease-in-out infinite; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="4"] { fill: #f472b6 !important; background-color: #f472b6 !important; animation: tilePulse 1.7s ease-in-out infinite; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="2"] { fill: #22d3ee !important; background-color: #22d3ee !important; animation: tilePulse 2.4s ease-in-out infinite; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="3"] { fill: #a855f7 !important; background-color: #a855f7 !important; animation: tilePulse 2s ease-in-out infinite; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="4"] { fill: #f472b6 !important; background-color: #f472b6 !important; animation: tilePulse 1.5s ease-in-out infinite; }
 
 body.shiva-plasma-theme .activity-overview-box,
 body.shiva-plasma-theme .contribution-activity-listing {
   background: var(--sp-glass) !important;
-  border: 1.6px solid rgba(168, 85, 247, 0.48) !important;
+  border: 1.6px solid rgba(168, 85, 247, 0.5) !important;
   border-radius: 18px !important;
   padding: 16px !important;
   margin-bottom: 14px !important;
-  animation: plasmaBorderGlow 5.6s ease-in-out infinite !important;
+  animation: plasmaBorderGlow 5.2s ease-in-out infinite !important;
 }
 
 body.shiva-plasma-theme .js-year-link.selected {
@@ -202,12 +207,12 @@ body.shiva-plasma-theme .col-12.d-block.width-full.py-4.border-bottom {
   flex-direction: column !important;
   justify-content: space-between !important;
   background: var(--sp-glass) !important;
-  border: 1.6px solid rgba(56, 189, 248, 0.42) !important;
+  border: 1.6px solid rgba(56, 189, 248, 0.45) !important;
   border-radius: 20px !important;
   padding: 20px !important;
   margin: 0 !important;
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
-  animation: plasmaBorderGlow 5.4s ease-in-out infinite !important;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease !important;
+  animation: plasmaBorderGlow 5s ease-in-out infinite !important;
 }
 
 body.shiva-plasma-theme #user-repositories-list h3 a,
@@ -220,10 +225,10 @@ body.shiva-plasma-theme .col-12 h3 a {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent !important;
-  animation: shimmerSweep 6s linear infinite;
+  animation: shimmerSweep 5s linear infinite;
 }
 
-/* Projects, Packages, Blankslates & Stars Cards */
+/* Projects, Packages, Blankslates & Stars */
 body.shiva-plasma-theme .blankslate,
 body.shiva-plasma-theme .Box--spacious,
 body.shiva-plasma-theme .projects-card {
@@ -231,7 +236,7 @@ body.shiva-plasma-theme .projects-card {
   border: 1.6px solid rgba(168, 85, 247, 0.5) !important;
   border-radius: 22px !important;
   padding: 28px !important;
-  animation: plasmaBorderGlow 5s ease-in-out infinite !important;
+  animation: plasmaBorderGlow 4.8s ease-in-out infinite !important;
 }
 
 /* Deep Inside Every Repository */
@@ -243,7 +248,7 @@ body.shiva-plasma-theme #repository-container-header strong a {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent !important;
-  animation: shimmerSweep 5s linear infinite;
+  animation: shimmerSweep 4.5s linear infinite;
 }
 
 body.shiva-plasma-theme .repository-content .Box,
@@ -260,7 +265,7 @@ body.shiva-plasma-theme .SideNav,
 body.shiva-plasma-theme .menu,
 body.shiva-plasma-theme .Subhead {
   background: rgba(7, 11, 26, 0.88) !important;
-  border-color: rgba(56, 189, 248, 0.34) !important;
+  border-color: rgba(56, 189, 248, 0.36) !important;
 }
 
 body.shiva-plasma-theme .repository-content .Box,
@@ -269,11 +274,11 @@ body.shiva-plasma-theme .timeline-comment,
 body.shiva-plasma-theme .file,
 body.shiva-plasma-theme .SideNav,
 body.shiva-plasma-theme .menu {
-  border: 1.6px solid rgba(56, 189, 248, 0.38) !important;
+  border: 1.6px solid rgba(56, 189, 248, 0.4) !important;
   border-radius: 18px !important;
   overflow: hidden !important;
   margin-bottom: 14px !important;
-  animation: plasmaBorderGlow 6.2s ease-in-out infinite !important;
+  animation: plasmaBorderGlow 5.8s ease-in-out infinite !important;
 }
 
 body.shiva-plasma-theme .Layout-sidebar .BorderGrid-cell { padding: 18px !important; }
@@ -300,7 +305,7 @@ body.shiva-plasma-theme .ActionListItem {
 body.shiva-plasma-theme tr.react-directory-row:hover,
 body.shiva-plasma-theme .Box-row:hover,
 body.shiva-plasma-theme .ActionListItem:hover {
-  background: color-mix(in srgb, var(--sp-accent1) 13%, transparent) !important;
+  background: color-mix(in srgb, var(--sp-accent1) 14%, transparent) !important;
 }
 
 body.shiva-plasma-theme .repository-content article.markdown-body,
@@ -324,12 +329,59 @@ body.shiva-plasma-theme [data-variant="primary"] {
   font-weight: 800 !important;
 }
 
-/* Floating Universal Plasma HUD & Ambient Canvas */
-#shiva-plasma-bar {
+/* Canvases & Floating Control HUD */
+#shiva-bg-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 1;
+}
+
+#shiva-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 9998;
+}
+
+#shiva-plasma-dock {
   position: fixed;
   right: 18px;
   bottom: 18px;
   z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  font-family: ui-monospace, SFMono-Regular, monospace;
+}
+
+#shiva-plasma-panel {
+  width: 264px;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(5, 8, 22, 0.94);
+  backdrop-filter: blur(18px);
+  border: 1.6px solid rgba(34, 211, 238, 0.55);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
+  display: grid;
+  gap: 9px;
+  font-size: 11.5px;
+  color: #e0f2fe;
+}
+
+#shiva-plasma-panel label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+#shiva-plasma-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -340,14 +392,13 @@ body.shiva-plasma-theme [data-variant="primary"] {
   backdrop-filter: blur(16px);
   border: 1.6px solid rgba(34, 211, 238, 0.6);
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
-  font-family: ui-monospace, SFMono-Regular, monospace;
   font-size: 11px;
   color: #e0f2fe;
 }
 
 .shiva-hud-btn {
   border: 1px solid rgba(148, 163, 184, 0.3);
-  background: rgba(15, 23, 42, 0.75);
+  background: rgba(15, 23, 42, 0.78);
   color: #e0f2fe;
   border-radius: 999px;
   padding: 4px 10px;
@@ -357,15 +408,6 @@ body.shiva-plasma-theme [data-variant="primary"] {
 
 .shiva-hud-btn.active {
   border-color: #22d3ee;
-  background: rgba(34, 211, 238, 0.22);
+  background: rgba(34, 211, 238, 0.24);
   color: #67e8f9;
-}
-
-#shiva-snow-canvas {
-  position: fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
-  pointer-events: none;
-  z-index: 9998;
 }

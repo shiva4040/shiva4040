@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "GitHub Plasma 3D Skin (Universal)",
-  "version": "1.5.0",
-  "description": "Heavy-animated Plasma 3D Glass UI/UX across every GitHub section: Overview, Popular Cards, Neon Contribution Tiles, Repositories Bento Grid, Projects, Packages, Stars, and deep inside every Repository.",
+  "version": "2.0.0",
+  "description": "Heavy-loaded 3D Plasma & WinterIsComing Extension for GitHub: 3D rotating wireframe cube, flowing plasma waves, constellation particles, WinterIsComing box-top snow accumulation, fairy lights, animated section banners, and 2-column Bento cards.",
   "content_scripts": [
     {
       "matches": [

@@ -1,12 +1,12 @@
-# GitHub Plasma 3D Skin (`v1.5.0`)
+# GitHub Plasma 3D Skin (`v2.0.0`)
 
-A universal, zero-tracking Manifest V3 Chrome/Edge extension that transforms **every GitHub profile, tab, and repository page** (`https://github.com/*`) with heavy-animated SVG plasma banners, glowing 2-column Bento repository cards, pulsing neon contribution tiles, ambient plasma particles, 3D card tilt, theme presets, and optional *WinterIsComing* snowfall.
+A universal, heavy-animated Manifest V3 browser extension for **all of GitHub (`https://github.com/*`)**, combining a live **3D Rotating Hypercube & Plasma Wave Canvas** with **WinterIsComing box-top snow accumulation & twinkling fairy lights**.
 
 ---
 
-## ✨ Visual Previews
+## ✨ Live Previews
 
-### Overview, Profile Hero & Identity
+### Overview, Profile Hero & Cyber Identity
 ![Profile Overview Preview](./docs/preview-overview.png)
 
 ### Animated Activity Radar, 3D Contribution Skyline & Repo Galaxy
@@ -17,17 +17,19 @@ A universal, zero-tracking Manifest V3 Chrome/Edge extension that transforms **e
 
 ---
 
-## 🚀 Every GitHub Section Covered
-- **Overview Tab:** Animated plasma profile banner, glowing sidebar `.h-card`, Popular/Pinned cards with 3D tilt, pulsing neon Contribution Calendar squares, Activity Overview, and Contribution Timeline.
-- **Repositories Tab (`?tab=repositories`):** Injected animated **Repositories Universe** SVG banner + responsive 2-column Bento card grid with shimmer titles and glowing borders.
-- **Projects, Packages & Stars Tabs:** Dedicated animated plasma SVG banners + stylized glass cards on every tab.
-- **Deep Inside Every Repository:** Injected **Repository Core** animated banner, frosted file tree & commit bar, dark-plasma code/blob viewer, README cards, Issues, Pull Requests, Actions, and Settings.
-- **Floating Control HUD:** Toggle **`⚡ Skin`**, cycle **`🎨 Fusion / Cyber / Emerald / Solar`**, toggle **`3D Tilt`**, and toggle **`❄️ Snow`** anytime.
+## 🔥 Heavy Animations & Features (`v2.0.0`)
+- **Live 3D Canvas Backdrop:** Rotating 3D wireframe hypercube, 3 flowing plasma wave ribbons, and an interactive mouse-reactive constellation particle network.
+- **Modified *WinterIsComing* Snow Physics:** 3-layer parallax snowflakes that **accumulate on top of every GitHub box**, twinkling colored fairy lights along box edges, mouse-sweep snow scattering, plus live controls (`Density`, `Wind`, `Speed`, `Box Accumulation`, `Fairy Lights`, and `Shake Snow Off Boxes`).
+- **Every GitHub Tab & Deep View Styled:**
+  - **Overview:** Glowing sidebar `.h-card`, Popular/Pinned cards, pulsing neon Contribution Calendar squares, Activity Overview, and timeline.
+  - **Repositories (`?tab=repositories`):** Injected animated SVG banner + 2-column Bento grid with shimmer titles and 3D hover tilt.
+  - **Projects, Packages & Stars:** Injected animated plasma banners + glowing glass cards.
+  - **Deep Inside Every Repository:** Animated Repository Core banner, frosted file tree & commit bar, dark-plasma code/blob viewer, README cards, Issues, PRs, Actions, and Settings.
 
 ---
 
 ## 📦 Install in Chrome / Edge / Brave (Free)
-1. Download [`github-plasma-3d-skin-v1.5.0.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v1.5.0.zip) and unzip it.
+1. Download [`github-plasma-3d-skin-v2.0.0.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.0.0.zip) and unzip it.
 2. Open `chrome://extensions` (or `edge://extensions`) and enable **Developer mode**.
 3. Click **Load unpacked** and select the extracted folder.
 4. Open or refresh any `github.com` profile or repository!
