@@ -1,4 +1,4 @@
-// GitHub Plasma 3D Skin & Theme Center v2.5.0
+// GitHub Plasma 3D Skin & Theme Center v2.5.1
 // Default: Restored v2.0.0 Plasma 3D + WinterIsComing Box Snow, plus Change Themes Menu Bar Studio with 7 Distinct Archetypes
 (() => {
   const BOX_SELECTOR =

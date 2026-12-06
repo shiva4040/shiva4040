@@ -1,4 +1,4 @@
-/* GitHub Plasma 3D Skin & Theme Center v2.5.0
+/* GitHub Plasma 3D Skin & Theme Center v2.5.1
    Default: Plasma 3D Classic (v2.0.0 restored) + 6 Completely Distinct Theme Archetypes */
 
 body.shiva-plasma-theme,
@@ -38,6 +38,12 @@ body.shiva-plasma-theme [data-portal-root] {
   --button-default-fgColor-rest: var(--sp-text) !important;
   --button-default-borderColor-rest: var(--sp-border) !important;
   --buttonCounter-default-bgColor-rest: color-mix(in srgb, var(--sp-accent1) 22%, transparent) !important;
+  --fgColor-onEmphasis: #ffffff !important;
+  --contribution-default-bgColor-0: rgba(148, 163, 184, 0.14) !important;
+  --contribution-default-bgColor-1: color-mix(in srgb, var(--sp-accent1) 36%, #052e2b) !important;
+  --contribution-default-bgColor-2: var(--sp-accent1) !important;
+  --contribution-default-bgColor-3: var(--sp-accent3) !important;
+  --contribution-default-bgColor-4: var(--sp-accent2) !important;
 }
 
 body.shiva-plasma-theme {
@@ -102,6 +108,12 @@ body.shiva-plasma-theme.theme-editorial [data-portal-root] {
   --fgColor-link: #b91c1c !important;
   --borderColor-default: #18181b !important;
   --borderColor-muted: rgba(24, 24, 27, 0.28) !important;
+  --fgColor-onEmphasis: #ffffff !important;
+  --contribution-default-bgColor-0: #e7e1d3 !important;
+  --contribution-default-bgColor-1: #cbd5e1 !important;
+  --contribution-default-bgColor-2: #93c5fd !important;
+  --contribution-default-bgColor-3: #2563eb !important;
+  --contribution-default-bgColor-4: #18181b !important;
 }
 body.shiva-plasma-theme.theme-editorial {
   --color-feed-background: #f6f3eb !important;
@@ -122,6 +134,8 @@ body.shiva-plasma-theme.theme-editorial .bgColor-inset {
   background-color: transparent !important;
   color: #18181b !important;
 }
+body.shiva-plasma-theme.theme-editorial .Header-old,
+body.shiva-plasma-theme.theme-editorial .header-logged-out,
 body.shiva-plasma-theme.theme-editorial .AppHeader,
 body.shiva-plasma-theme.theme-editorial #repository-container-header,
 body.shiva-plasma-theme.theme-editorial .pagehead {
@@ -139,6 +153,10 @@ body.shiva-plasma-theme.theme-editorial .octicon-mark-github {
   box-shadow: none !important;
   color: #18181b !important;
 }
+body.shiva-plasma-theme.theme-editorial .Header-old,
+body.shiva-plasma-theme.theme-editorial .Header-old a,
+body.shiva-plasma-theme.theme-editorial .Header-old button,
+body.shiva-plasma-theme.theme-editorial .HeaderMenu-link,
 body.shiva-plasma-theme.theme-editorial .AppHeader a,
 body.shiva-plasma-theme.theme-editorial .UnderlineNav-item,
 body.shiva-plasma-theme.theme-editorial .markdown-body,
@@ -148,7 +166,7 @@ body.shiva-plasma-theme.theme-editorial .color-fg-muted {
 body.shiva-plasma-theme.theme-editorial .Overlay,
 body.shiva-plasma-theme.theme-editorial [role="dialog"]:not(#shiva-theme-panel),
 body.shiva-plasma-theme.theme-editorial dialog,
-body.shiva-plasma-theme.theme-editorial [popover]:not(#shiva-theme-panel),
+body.shiva-plasma-theme.theme-editorial [popover]:not(#shiva-theme-panel):not(tool-tip):not([role="tooltip"]),
 body.shiva-plasma-theme.theme-editorial anchored-position,
 body.shiva-plasma-theme.theme-editorial [role="menu"],
 body.shiva-plasma-theme.theme-editorial [role="listbox"],
@@ -192,6 +210,7 @@ body.shiva-plasma-theme.theme-editorial .pinned-item-list-item,
 body.shiva-plasma-theme.theme-editorial #user-repositories-list > ul > li,
 body.shiva-plasma-theme.theme-editorial .h-card,
 body.shiva-plasma-theme.theme-editorial .js-yearly-contributions .border,
+body.shiva-plasma-theme.theme-editorial .graph-before-activity-overview,
 body.shiva-plasma-theme.theme-editorial .activity-overview-box,
 body.shiva-plasma-theme.theme-editorial .repository-content .Box,
 body.shiva-plasma-theme.theme-editorial .Layout-sidebar .BorderGrid-cell,
@@ -282,6 +301,12 @@ body.shiva-plasma-theme.theme-pop-zine [data-portal-root] {
   --borderColor-muted: rgba(17, 17, 17, 0.25) !important;
   --color-border-default: #111111 !important;
   --color-border-muted: rgba(17, 17, 17, 0.25) !important;
+  --fgColor-onEmphasis: #ffffff !important;
+  --contribution-default-bgColor-0: #e5dec9 !important;
+  --contribution-default-bgColor-1: #fde047 !important;
+  --contribution-default-bgColor-2: #fb923c !important;
+  --contribution-default-bgColor-3: #ef4444 !important;
+  --contribution-default-bgColor-4: #2563eb !important;
 }
 body.shiva-plasma-theme.theme-pop-zine {
   --color-feed-background: #f7f2e7 !important;
@@ -320,7 +345,7 @@ body.shiva-plasma-theme.theme-pop-zine .octicon-mark-github {
 body.shiva-plasma-theme.theme-pop-zine .Overlay,
 body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel),
 body.shiva-plasma-theme.theme-pop-zine dialog,
-body.shiva-plasma-theme.theme-pop-zine [popover]:not(#shiva-theme-panel),
+body.shiva-plasma-theme.theme-pop-zine [popover]:not(#shiva-theme-panel):not(tool-tip):not([role="tooltip"]),
 body.shiva-plasma-theme.theme-pop-zine anchored-position,
 body.shiva-plasma-theme.theme-pop-zine [role="menu"],
 body.shiva-plasma-theme.theme-pop-zine [role="listbox"],
@@ -361,7 +386,7 @@ body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) h
 body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) section,
 body.shiva-plasma-theme.theme-pop-zine [role="dialog"]:not(#shiva-theme-panel) ul,
 body.shiva-plasma-theme.theme-pop-zine dialog > div,
-body.shiva-plasma-theme.theme-pop-zine [popover]:not(#shiva-theme-panel) > div,
+body.shiva-plasma-theme.theme-pop-zine [popover]:not(#shiva-theme-panel):not(tool-tip):not([role="tooltip"]) > div,
 body.shiva-plasma-theme.theme-pop-zine anchored-position > div,
 body.shiva-plasma-theme.theme-pop-zine #__primerPortalRoot__ > div > div,
 body.shiva-plasma-theme.theme-pop-zine [data-portal-root] > div > div {
@@ -374,6 +399,15 @@ body.shiva-plasma-theme.theme-pop-zine .Overlay-backdrop,
 body.shiva-plasma-theme.theme-pop-zine .details-overlay-dark[open] > summary::before {
   background: rgba(17, 17, 17, 0.35) !important;
   background-color: rgba(17, 17, 17, 0.35) !important;
+}
+body.shiva-plasma-theme.theme-pop-zine tool-tip:popover-open,
+body.shiva-plasma-theme.theme-pop-zine [role="tooltip"]:popover-open {
+  background: #18181b !important;
+  background-color: #18181b !important;
+  color: #ffffff !important;
+  border: 1.5px solid #111111 !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
 }
 body.shiva-plasma-theme.theme-pop-zine [role="menuitem"]:hover,
 body.shiva-plasma-theme.theme-pop-zine [role="option"]:hover,
@@ -474,6 +508,8 @@ body.shiva-plasma-theme.theme-pop-zine .AppHeader-search span {
   background: transparent !important;
   box-shadow: none !important;
 }
+body.shiva-plasma-theme.theme-pop-zine .Header-old,
+body.shiva-plasma-theme.theme-pop-zine .header-logged-out,
 body.shiva-plasma-theme.theme-pop-zine .AppHeader,
 body.shiva-plasma-theme.theme-pop-zine #repository-container-header,
 body.shiva-plasma-theme.theme-pop-zine .pagehead {
@@ -483,6 +519,10 @@ body.shiva-plasma-theme.theme-pop-zine .pagehead {
   color: #111111 !important;
   z-index: 120 !important;
 }
+body.shiva-plasma-theme.theme-pop-zine .Header-old,
+body.shiva-plasma-theme.theme-pop-zine .Header-old a,
+body.shiva-plasma-theme.theme-pop-zine .Header-old button:not(.HeaderMenu-button),
+body.shiva-plasma-theme.theme-pop-zine .HeaderMenu-link,
 body.shiva-plasma-theme.theme-pop-zine .AppHeader a,
 body.shiva-plasma-theme.theme-pop-zine .UnderlineNav-item,
 body.shiva-plasma-theme.theme-pop-zine .markdown-body,
@@ -499,6 +539,7 @@ body.shiva-plasma-theme.theme-pop-zine .pinned-item-list-item,
 body.shiva-plasma-theme.theme-pop-zine #user-repositories-list > ul > li,
 body.shiva-plasma-theme.theme-pop-zine .h-card,
 body.shiva-plasma-theme.theme-pop-zine .js-yearly-contributions .border,
+body.shiva-plasma-theme.theme-pop-zine .graph-before-activity-overview,
 body.shiva-plasma-theme.theme-pop-zine .activity-overview-box,
 body.shiva-plasma-theme.theme-pop-zine .contribution-activity-listing,
 body.shiva-plasma-theme.theme-pop-zine .repository-content .Box,
@@ -558,10 +599,32 @@ body.shiva-plasma-theme.theme-pop-zine [data-variant="primary"] {
   box-shadow: 2px 2px 0 #111111 !important;
   font-weight: 700 !important;
 }
-body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="1"] { fill: #fde047 !important; }
-body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="2"] { fill: #fb923c !important; }
-body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="3"] { fill: #ef4444 !important; }
-body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="4"] { fill: #2563eb !important; }
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day {
+  animation: none !important;
+  border-radius: 2px !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="0"] {
+  background-color: #e5dec9 !important;
+  fill: #e5dec9 !important;
+  outline: 1px solid rgba(17, 17, 17, 0.12) !important;
+}
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="1"] { background-color: #fef08a !important; fill: #fef08a !important; }
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="2"] { background-color: #fb923c !important; fill: #fb923c !important; }
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="3"] { background-color: #ef4444 !important; fill: #ef4444 !important; }
+body.shiva-plasma-theme.theme-pop-zine .ContributionCalendar-day[data-level="4"] { background-color: #2563eb !important; fill: #2563eb !important; }
+body.shiva-plasma-theme.theme-editorial .ContributionCalendar-day {
+  animation: none !important;
+  border-radius: 2px !important;
+}
+body.shiva-plasma-theme.theme-editorial .ContributionCalendar-day[data-level="0"] {
+  background-color: #e7e1d3 !important;
+  fill: #e7e1d3 !important;
+  outline: 1px solid rgba(24, 24, 27, 0.12) !important;
+}
+body.shiva-plasma-theme.theme-editorial .ContributionCalendar-day[data-level="1"] { background-color: #cbd5e1 !important; fill: #cbd5e1 !important; }
+body.shiva-plasma-theme.theme-editorial .ContributionCalendar-day[data-level="2"] { background-color: #93c5fd !important; fill: #93c5fd !important; }
+body.shiva-plasma-theme.theme-editorial .ContributionCalendar-day[data-level="3"] { background-color: #2563eb !important; fill: #2563eb !important; }
+body.shiva-plasma-theme.theme-editorial .ContributionCalendar-day[data-level="4"] { background-color: #18181b !important; fill: #18181b !important; }
 body.shiva-plasma-theme.theme-pop-zine .shiva-injected-banner {
   border: 2.5px solid #111111 !important;
   border-radius: 12px !important;
@@ -707,8 +770,8 @@ body.shiva-plasma-theme.theme-linear .repository-content .Box {
 }
 
 @keyframes tilePulse {
-  0%, 100% { opacity: 0.82; filter: brightness(1); transform: scale(1); }
-  50% { opacity: 1; filter: brightness(1.4); transform: scale(1.08); }
+  0%, 100% { opacity: 0.86; filter: brightness(1); }
+  50% { opacity: 1; filter: brightness(1.35); }
 }
 
 @keyframes shimmerSweep {
@@ -733,7 +796,7 @@ body.shiva-plasma-theme .AppHeader {
 body.shiva-plasma-theme .Overlay,
 body.shiva-plasma-theme [role="dialog"]:not(#shiva-theme-panel),
 body.shiva-plasma-theme dialog,
-body.shiva-plasma-theme [popover]:not(#shiva-theme-panel),
+body.shiva-plasma-theme [popover]:not(#shiva-theme-panel):not(tool-tip):not([role="tooltip"]),
 body.shiva-plasma-theme anchored-position,
 body.shiva-plasma-theme [role="menu"],
 body.shiva-plasma-theme [role="listbox"],
@@ -763,7 +826,7 @@ body.shiva-plasma-theme .notification-shelf {
 body.shiva-plasma-theme .Overlay,
 body.shiva-plasma-theme [role="dialog"]:not(#shiva-theme-panel),
 body.shiva-plasma-theme dialog,
-body.shiva-plasma-theme [popover]:not(#shiva-theme-panel),
+body.shiva-plasma-theme [popover]:not(#shiva-theme-panel):not(tool-tip):not([role="tooltip"]),
 body.shiva-plasma-theme anchored-position,
 body.shiva-plasma-theme #__primerPortalRoot__ > div,
 body.shiva-plasma-theme [data-portal-root] > div,
@@ -884,10 +947,11 @@ body.shiva-plasma-theme .graph-before-activity-overview {
   animation: plasmaBorderGlow 5s ease-in-out infinite !important;
 }
 
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="1"] { fill: color-mix(in srgb, var(--sp-accent1) 36%, #052e2b) !important; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="2"] { fill: var(--sp-accent1) !important; animation: tilePulse 2.4s ease-in-out infinite; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="3"] { fill: var(--sp-accent3) !important; animation: tilePulse 2s ease-in-out infinite; }
-body.shiva-plasma-theme .ContributionCalendar-day[data-level="4"] { fill: var(--sp-accent2) !important; animation: tilePulse 1.5s ease-in-out infinite; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="0"] { background-color: rgba(148, 163, 184, 0.14) !important; fill: rgba(148, 163, 184, 0.14) !important; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="1"] { background-color: color-mix(in srgb, var(--sp-accent1) 36%, #052e2b) !important; fill: color-mix(in srgb, var(--sp-accent1) 36%, #052e2b) !important; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="2"] { background-color: var(--sp-accent1) !important; fill: var(--sp-accent1) !important; animation: tilePulse 2.4s ease-in-out infinite; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="3"] { background-color: var(--sp-accent3) !important; fill: var(--sp-accent3) !important; animation: tilePulse 2s ease-in-out infinite; }
+body.shiva-plasma-theme .ContributionCalendar-day[data-level="4"] { background-color: var(--sp-accent2) !important; fill: var(--sp-accent2) !important; animation: tilePulse 1.5s ease-in-out infinite; }
 
 body.shiva-plasma-theme .activity-overview-box,
 body.shiva-plasma-theme .contribution-activity-listing {
@@ -925,6 +989,10 @@ body.shiva-plasma-theme #user-repositories-list > ul > li,
 body.shiva-plasma-theme #user-repositories-list li.public,
 body.shiva-plasma-theme #user-repositories-list li.source,
 body.shiva-plasma-theme .col-12.d-block.width-full.py-4.border-bottom {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
   width: 100% !important;
   min-width: 0 !important;
   box-sizing: border-box !important;
@@ -937,9 +1005,57 @@ body.shiva-plasma-theme .col-12.d-block.width-full.py-4.border-bottom {
   transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease !important;
   animation: plasmaBorderGlow 5s ease-in-out infinite !important;
 }
+body.shiva-plasma-theme #user-repositories-list > ul > li > .col-10,
+body.shiva-plasma-theme #user-repositories-list > ul > li > .col-9 {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+body.shiva-plasma-theme #user-repositories-list > ul > li > .col-2,
+body.shiva-plasma-theme #user-repositories-list > ul > li > .col-3 {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  margin-left: 0 !important;
+}
+body.shiva-plasma-theme .starring-container,
+body.shiva-plasma-theme .BtnGroup {
+  display: inline-flex !important;
+  align-items: stretch !important;
+  flex-wrap: nowrap !important;
+  gap: 4px !important;
+  width: auto !important;
+  max-width: none !important;
+}
+body.shiva-plasma-theme .starring-container .BtnGroup-item {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  width: auto !important;
+  min-width: max-content !important;
+  padding: 3px 9px !important;
+  margin-left: 0 !important;
+  border-radius: 6px !important;
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+}
+body.shiva-plasma-theme .starring-container .BtnGroup-item svg.octicon {
+  display: inline-block !important;
+  width: 14px !important;
+  height: 14px !important;
+  flex-shrink: 0 !important;
+}
 
-body.shiva-plasma-theme #user-repositories-list li svg {
-  max-width: 100% !important;
+body.shiva-plasma-theme #user-repositories-list .col-2 svg:not(.octicon) {
+  max-width: 110px !important;
+  height: auto !important;
+}
+body.shiva-plasma-theme #user-repositories-list h3 a,
+body.shiva-plasma-theme .col-12 h3 a {
+  font-size: 16.5px !important;
 }
 
 body.shiva-plasma-theme #user-repositories-list h3 a,
