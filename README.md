@@ -43,8 +43,9 @@ I build end-to-end AI systems, full-stack web applications, browser extensions, 
 ## ▸ GitHub Activity
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=shiva4040&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&icon_color=58A6FF&title_color=FFFFFF&text_color=8B949E&count_private=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva4040&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E" />
+  <img src="./assets/v2-activity-3d.svg" alt="Animated Activity Overview Radar and 3D Contribution City Skyline" width="100%" />
+  <br/><br/>
+  <img src="./assets/v2-repo-galaxy.svg" alt="Repo Galaxy and Language Breakdown" width="100%" />
 </div>
 
 ---
