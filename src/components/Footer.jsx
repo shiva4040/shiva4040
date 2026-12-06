@@ -26,7 +26,7 @@ export function Footer() {
             <ul className="footer-nav">
               <li><a href="#hero" onClick={scrollToTop}>Top ↑</a></li>
               <li><a href="#research">Research</a></li>
-              <li><a href="#projects">Concepts</a></li>
+              <li><a href="#projects">Projects</a></li>
               <li><a href="#about">About</a></li>
               <li><a href="#contact">Contact</a></li>
             </ul>

@@ -81,7 +81,7 @@ export function Hero() {
               onMouseMove={handleBtnMouseMove}
               onMouseLeave={handleBtnMouseLeave}
             >
-              <span>Architecture Schematics</span>
+              <span>Selected Projects</span>
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <line x1="8" y1="3" x2="8" y2="13" />
                 <polyline points="4 9 8 13 12 9" />

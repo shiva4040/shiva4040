@@ -20,6 +20,18 @@
 
 ---
 
+<!-- SECTION 00: LIVE PORTFOLIO SCREENSHOTS -->
+## ▸ Live Portfolio Preview (`shiva404.in`)
+
+<div align="center">
+  <a href="https://shiva404.in/">
+    <img src="./docs/preview-hero.png" alt="shiva404.in Hero Preview" width="49%" />
+    <img src="./docs/preview-projects.png" alt="shiva404.in Selected Projects Preview" width="49%" />
+  </a>
+</div>
+
+---
+
 <!-- SECTION 01: CYBER-EMERALD IDENTITY & CHARACTER BOX -->
 <div align="center">
   <a href="https://shiva404.in/">

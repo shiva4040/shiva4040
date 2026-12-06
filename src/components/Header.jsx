@@ -138,7 +138,7 @@ export function Header({ activeSection, onToggleMobileMenu, isMobileMenuOpen }) 
                 onMouseMove={handleCtaMouseMove}
                 onMouseLeave={handleCtaMouseLeave}
               >
-                CONCEPTS
+                PROJECTS
               </a>
             </li>
             <li className="nav-item">
