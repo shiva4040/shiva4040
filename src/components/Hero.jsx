@@ -58,7 +58,7 @@ export function Hero() {
 
           {/* 3. Supporting Elegant Sentence */}
           <p className="hero-subtitle hero-orchestrate-desc">
-            Cognitive Pipelines, FinTech AI &amp; Cross-Platform Software
+            Mathematical Foundations of Intelligent Systems
           </p>
 
           {/* 4. Action Buttons */}
