@@ -40,16 +40,6 @@ I build end-to-end AI systems, full-stack web applications, browser extensions, 
 
 ---
 
-## ▸ GitHub Activity
-
-<div align="center">
-  <img src="./assets/v2-activity-3d.svg" alt="Animated Activity Overview Radar and 3D Contribution City Skyline" width="100%" />
-  <br/><br/>
-  <img src="./assets/v2-repo-galaxy.svg" alt="Repo Galaxy and Language Breakdown" width="100%" />
-</div>
-
----
-
 ## ▸ Connect
 
 - **Portfolio:** [shiva404.in](https://www.shiva404.in/)
