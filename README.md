@@ -13,7 +13,7 @@
 [![Research Lab](https://img.shields.io/badge/🔬_RESEARCH_LAB-NEURAL_PODS-8b5cf6?style=for-the-badge&labelColor=100826)](./pages/research.md)
 [![GitSkins 3D City](https://img.shields.io/badge/🏙️_GITSKINS-3D_CITY-10b981?style=for-the-badge&labelColor=031b16)](https://www.gitskins.com/readme-builder?username=shiva4040&theme=github-dark&template=contribution-city)
 [![Ramen 3D Portfolio](https://img.shields.io/badge/🍜_3D_WORLD-RAMEN_SHOP-fb7185?style=for-the-badge&labelColor=1f0814)](https://www.gitskins.com/portfolio/shiva4040/build?template=ramen-shop)
-[![Chrome Extension](https://img.shields.io/badge/🧩_CHROME_SKIN-DOWNLOAD_EXT-22d3ee?style=for-the-badge&labelColor=050814)](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.2.zip)
+[![Chrome Extension](https://img.shields.io/badge/🧩_CHROME_SKIN-DOWNLOAD_EXT-22d3ee?style=for-the-badge&labelColor=050814)](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.3.zip)
 [![Winter Snow Flow](https://img.shields.io/badge/❄️_SNOW_FLOW-WINTER_IS_COMING-38bdf8?style=for-the-badge&labelColor=06182c)](https://github.com/shivamprasad1001/winter-is-coming-gnome)
 
 </div>
@@ -28,10 +28,10 @@
 </div>
 
 <details>
-<summary><b>🧩 Want Every GitHub Tab &amp; Repo Styled Too?</b> — Download GitHub Plasma 3D &amp; Theme Center (`v2.5.2`)</summary>
+<summary><b>🧩 Want Every GitHub Tab &amp; Repo Styled Too?</b> — Download GitHub Plasma 3D &amp; Theme Center (`v2.5.3`)</summary>
 <br/>
 
-1. **Download:** [github-plasma-3d-skin-v2.5.2.zip](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.2.zip) from [github-plasma-3d-skin](https://github.com/shiva4040/github-plasma-3d-skin) and unzip it.
+1. **Download:** [github-plasma-3d-skin-v2.5.3.zip](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.3.zip) from [github-plasma-3d-skin](https://github.com/shiva4040/github-plasma-3d-skin) and unzip it.
 2. **Load in Chrome:** Open `chrome://extensions`, toggle **Developer mode**, and click **Load unpacked** on the extracted folder.
 3. **Enjoy `Plasma 3D (Yours)` + `Change Themes`:** Loads your heavy-animated 3D hypercube, plasma waves, box-top snow piles & fairy lights by default, with a **`Change Themes`** Theme Center in GitHub's menu bar to switch between **7 distinct theme archetypes** (`Arctic Frosted`, `Retro CRT`, `Editorial Ivory`, `Linear Carbon`, `Solar Flare`, `GitHub Stock`) or build a custom theme!
 

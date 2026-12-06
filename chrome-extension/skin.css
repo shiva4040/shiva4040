@@ -1,4 +1,4 @@
-/* GitHub Plasma 3D Skin & Theme Center v2.5.2
+/* GitHub Plasma 3D Skin & Theme Center v2.5.3
    Default: Plasma 3D Classic (v2.0.0 restored) + 6 Completely Distinct Theme Archetypes */
 
 body.shiva-plasma-theme,
@@ -1006,11 +1006,12 @@ body.shiva-plasma-theme #user-repositories-list > ul > li > .col-3 {
   width: auto !important;
   min-width: 112px !important;
 }
-body.shiva-plasma-theme .starring-container,
-body.shiva-plasma-theme .BtnGroup {
-  display: inline-flex !important;
-  align-items: stretch !important;
-  flex-wrap: nowrap !important;
+body.shiva-plasma-theme .starring-container:not(.d-none):not([hidden]) {
+  gap: 4px !important;
+  width: auto !important;
+  max-width: none !important;
+}
+body.shiva-plasma-theme .starring-container .BtnGroup:not(.d-none):not([hidden]) {
   gap: 4px !important;
   width: auto !important;
   max-width: none !important;
@@ -1031,11 +1032,24 @@ body.shiva-plasma-theme .starring-container .BtnGroup-item {
   overflow: visible !important;
   box-sizing: border-box !important;
 }
-body.shiva-plasma-theme .starring-container .BtnGroup-item svg.octicon {
+body.shiva-plasma-theme .starring-container .BtnGroup-item svg.octicon,
+body.shiva-plasma-theme .starring-container .BtnGroup-item svg {
   display: inline-block !important;
   width: 14px !important;
   height: 14px !important;
+  fill: currentColor !important;
+  color: inherit !important;
+  opacity: 1 !important;
   flex-shrink: 0 !important;
+}
+body.shiva-plasma-theme .starring-container .dropdown-caret {
+  display: inline-block !important;
+  width: 0 !important;
+  height: 0 !important;
+  border-top: 5px solid currentColor !important;
+  border-right: 4px solid transparent !important;
+  border-left: 4px solid transparent !important;
+  border-bottom: 0 !important;
 }
 
 body.shiva-plasma-theme #user-repositories-list li svg {

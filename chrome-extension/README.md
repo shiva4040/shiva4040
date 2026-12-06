@@ -4,12 +4,12 @@
 
 **A lightweight Manifest V3 browser extension that transforms every GitHub page—Dashboard, Overview, Repositories, Packages, Notifications, and code views—with live 3D graphics, snowfall physics, and 10 curated themes.**
 
-[![Latest Release](https://img.shields.io/badge/Release-v2.5.2-2563eb?style=for-the-badge)](https://github.com/shiva4040/github-plasma-3d-skin/releases/tag/v2.5.2)
+[![Latest Release](https://img.shields.io/badge/Release-v2.5.3-2563eb?style=for-the-badge)](https://github.com/shiva4040/github-plasma-3d-skin/releases/tag/v2.5.3)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-111111?style=for-the-badge)](./manifest.json)
 [![Browsers](https://img.shields.io/badge/Works%20On-Chrome%20%7C%20Edge%20%7C%20Brave-facc15?style=for-the-badge&labelColor=111111)](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest)
 [![Zero Permissions](https://img.shields.io/badge/Permissions-None%20Required-16a34a?style=for-the-badge)](./manifest.json)
 
-[Download v2.5.2 (.zip)](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.2.zip) ·
+[Download v2.5.3 (.zip)](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.3.zip) ·
 [Installation Guide](#-installation) ·
 [Theme Catalog](#-theme-catalog) ·
 [Theme Studio](#-theme-studio-ed-25) ·
@@ -48,7 +48,7 @@ Works on **Google Chrome**, **Microsoft Edge**, **Brave**, **Arc**, and other Ch
 
 ### Option A: Quick Install via Release ZIP (Recommended)
 
-1. **Download the package:** Grab [`github-plasma-3d-skin-v2.5.2.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.2.zip) from the [Latest Release](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest).
+1. **Download the package:** Grab [`github-plasma-3d-skin-v2.5.3.zip`](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.3.zip) from the [Latest Release](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest).
 2. **Extract the archive:** Unzip the downloaded file to a permanent folder on your computer (for example, `Documents\github-plasma-3d-skin`).
    > **Note:** Do not delete this folder after loading—Chrome reads the extension directly from it.
 3. **Open the Extensions manager:**
