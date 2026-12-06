@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-label="Identity and Persona Box">
+  <defs>
+    <linearGradient id="idBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#021412"/>
+      <stop offset="55%" stop-color="#042220"/>
+      <stop offset="100%" stop-color="#06141e"/>
+    </linearGradient>
+    <linearGradient id="idBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#a3e635"/>
+    </linearGradient>
+    <filter id="idGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="idClip"><rect x="12" y="10" width="936" height="260" rx="22"/></clipPath>
+    <style>
+      .visorPulse { animation: vPulse 2.2s ease-in-out infinite; }
+      .haloSpin { transform-origin: 148px 140px; animation: hSpin 16s linear infinite; }
+      .eq1 { animation: eqA 1.1s ease-in-out infinite; }
+      .eq2 { animation: eqB 1.4s ease-in-out infinite; }
+      .eq3 { animation: eqC 0.9s ease-in-out infinite; }
+      @keyframes vPulse { 0%,100%{opacity:0.85} 50%{opacity:1;filter:brightness(1.3)} }
+      @keyframes hSpin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+      @keyframes eqA { 0%,100%{transform:scaleY(0.5)} 50%{transform:scaleY(1.25)} }
+      @keyframes eqB { 0%,100%{transform:scaleY(1.2)} 50%{transform:scaleY(0.45)} }
+      @keyframes eqC { 0%,100%{transform:scaleY(0.7)} 50%{transform:scaleY(1.35)} }
+    </style>
+  </defs>
+
+  <rect width="960" height="280" rx="24" fill="#020608"/>
+  <g clip-path="url(#idClip)">
+    <rect x="12" y="10" width="936" height="260" fill="url(#idBg)"/>
+
+    <!-- Fluid Wave Accent -->
+    <path fill="#10b981" fill-opacity="0.14">
+      <animate attributeName="d" dur="7s" repeatCount="indefinite"
+        values="M 12 200 C 240 160, 480 245, 720 190 C 840 165, 900 215, 948 190 L 948 270 L 12 270 Z;
+                M 12 185 C 240 235, 480 165, 720 220 C 840 245, 900 175, 948 205 L 948 270 L 12 270 Z;
+                M 12 200 C 240 160, 480 245, 720 190 C 840 165, 900 215, 948 190 L 948 270 L 12 270 Z"/>
+    </path>
+
+    <!-- Unique Cyber-Researcher Vector Character Emblem -->
+    <g>
+      <circle cx="148" cy="140" r="88" fill="#064e3b" fill-opacity="0.25" stroke="#10b981" stroke-opacity="0.4" stroke-width="1.5"/>
+      <g class="haloSpin">
+        <circle cx="148" cy="140" r="98" fill="none" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1.4" stroke-dasharray="14 8 4 8"/>
+        <circle cx="246" cy="140" r="4" fill="#a3e635" filter="url(#idGlow)"/>
+        <circle cx="50" cy="140" r="4" fill="#22d3ee" filter="url(#idGlow)"/>
+      </g>
+      <!-- Stylized Character Silhouette + Neural Visor -->
+      <path d="M 102 212 C 106 180, 124 168, 148 168 C 172 168, 190 180, 194 212 Z" fill="#0f2f2b" stroke="#34d399" stroke-width="1.5"/>
+      <circle cx="148" cy="126" r="34" fill="#0b2220" stroke="#34d399" stroke-width="2"/>
+      <!-- Glowing Neural Crown Antennae -->
+      <path d="M 130 96 L 122 76 M 148 92 L 148 70 M 166 96 L 174 76" stroke="#22d3ee" stroke-width="1.6"/>
+      <circle cx="122" cy="76" r="3.5" fill="#a3e635" filter="url(#idGlow)"/>
+      <circle cx="148" cy="70" r="4" fill="#22d3ee" filter="url(#idGlow)"/>
+      <circle cx="174" cy="76" r="3.5" fill="#a3e635" filter="url(#idGlow)"/>
+      <!-- Glowing Cyber Visor -->
+      <rect class="visorPulse" x="122" y="116" width="52" height="16" rx="8" fill="#10b981" fill-opacity="0.88" stroke="#ecfccb" stroke-width="1.2" filter="url(#idGlow)"/>
+      <!-- Animated Audio/Affect Wave inside Visor -->
+      <g transform="translate(132, 124)" fill="#022c22">
+        <rect class="eq1" x="0" y="-4" width="3" height="8" rx="1"/>
+        <rect class="eq2" x="7" y="-5" width="3" height="10" rx="1"/>
+        <rect class="eq3" x="14" y="-4" width="3" height="8" rx="1"/>
+        <rect class="eq2" x="21" y="-5" width="3" height="10" rx="1"/>
+        <rect class="eq1" x="28" y="-4" width="3" height="8" rx="1"/>
+      </g>
+    </g>
+
+    <!-- Stylized Bio Boxes on Right (Editorial Serif + Technical Sans + Mono) -->
+    <g transform="translate(278, 36)">
+      <text x="0" y="14" fill="#34d399" font-family="'Courier New', monospace" font-size="11.5" font-weight="700" letter-spacing="2">IDENTITY NODE // PERSONA &amp; RESEARCH THESIS</text>
+      <text x="0" y="48" fill="#ecfdf5" font-family="'Palatino Linotype', 'Book Antiqua', Georgia, serif" font-size="29" font-weight="700" letter-spacing="0.3">Independent AI Researcher &amp; Builder</text>
+      <text x="0" y="74" fill="#99f6e4" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="14.5" letter-spacing="0.2">Bridging facial affect perception, explainable ML, and low-latency edge deployment.</text>
+
+      <!-- 3 Mini Stylized Role Boxes -->
+      <g transform="translate(0, 98)">
+        <rect x="0" y="0" width="202" height="100" rx="14" fill="#062825" fill-opacity="0.85" stroke="#10b981" stroke-opacity="0.5"/>
+        <text x="16" y="26" fill="#a3e635" font-family="ui-monospace, monospace" font-size="11" font-weight="700">FOCUS // 01</text>
+        <text x="16" y="50" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Affective Computing</text>
+        <text x="16" y="72" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="12">Emotion → personalized action</text>
+
+        <rect x="216" y="0" width="202" height="100" rx="14" fill="#06202e" fill-opacity="0.85" stroke="#22d3ee" stroke-opacity="0.5"/>
+        <text x="232" y="26" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="11" font-weight="700">FOCUS // 02</text>
+        <text x="232" y="50" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700">On-Device TinyML</text>
+        <text x="232" y="72" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="12">Fast ONNX / native desktop</text>
+
+        <rect x="432" y="0" width="202" height="100" rx="14" fill="#102512" fill-opacity="0.85" stroke="#a3e635" stroke-opacity="0.5"/>
+        <text x="448" y="26" fill="#bef264" font-family="ui-monospace, monospace" font-size="11" font-weight="700">STATUS // LIVE</text>
+        <text x="448" y="50" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="700">Open to Collab</text>
+        <text x="448" y="72" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="12">shiva404.in · 2 followers</text>
+      </g>
+    </g>
+  </g>
+  <rect x="12" y="10" width="936" height="260" rx="22" fill="none" stroke="url(#idBorder)" stroke-width="1.8"/>
+</svg>

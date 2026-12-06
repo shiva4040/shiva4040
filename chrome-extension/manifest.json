@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Plasma 3D Skin & Theme Center",
+  "version": "2.5.3",
+  "description": "Restores your heavy-animated Plasma 3D + WinterIsComing Snow default look and adds a 'Change Themes' Theme Center with 7 completely distinct theme archetypes and a live custom theme builder.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*"
+      ],
+      "css": ["skin.css"],
+      "js": ["skin.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

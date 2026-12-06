@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 150" width="960" height="150" role="img" aria-label="Fluid Fusion Ocean Footer">
+  <defs>
+    <linearGradient id="fo1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ec4899" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="fo2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.38"/>
+    </linearGradient>
+    <clipPath id="foClip"><rect x="12" y="8" width="936" height="134" rx="22"/></clipPath>
+  </defs>
+  <rect width="960" height="150" rx="24" fill="#02040a"/>
+  <g clip-path="url(#foClip)">
+    <rect x="12" y="8" width="936" height="134" fill="#050816"/>
+    <path fill="url(#fo1)">
+      <animate attributeName="d" dur="6s" repeatCount="indefinite"
+        values="M 12 78 C 170 32, 340 120, 520 68 C 700 22, 825 110, 948 56 L 948 142 L 12 142 Z;
+                M 12 58 C 185 115, 360 28, 530 82 C 710 125, 835 34, 948 76 L 948 142 L 12 142 Z;
+                M 12 78 C 170 32, 340 120, 520 68 C 700 22, 825 110, 948 56 L 948 142 L 12 142 Z"/>
+    </path>
+    <path fill="url(#fo2)">
+      <animate attributeName="d" dur="8.5s" repeatCount="indefinite"
+        values="M 12 94 C 210 124, 410 40, 610 92 C 760 124, 860 44, 948 86 L 948 142 L 12 142 Z;
+                M 12 72 C 200 36, 420 122, 600 72 C 770 30, 865 114, 948 64 L 948 142 L 12 142 Z;
+                M 12 94 C 210 124, 410 40, 610 92 C 760 124, 860 44, 948 86 L 948 142 L 12 142 Z"/>
+    </path>
+    <text x="480" y="54" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="15.5" font-weight="800">
+      Building AI systems that understand humans — not just patterns.
+    </text>
+    <text x="480" y="82" text-anchor="middle" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">
+      SHIVA4040 // SHIVA404.IN // HEAVY 3D FLUID FUSION UI/UX
+    </text>
+  </g>
+  <rect x="12" y="8" width="936" height="134" rx="22" fill="none" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="1.5"/>
+</svg>
