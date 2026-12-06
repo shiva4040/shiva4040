@@ -73,7 +73,7 @@ export function MobileDrawer({ isOpen, onClose }) {
           <a href="#hero" onClick={(e) => handleLinkClick(e, 'hero')}>Home</a>
         </div>
         <div className="mobile-nav-item">
-          <a href="#research" onClick={(e) => handleLinkClick(e, 'research')}>Research</a>
+          <a href="#research" onClick={(e) => handleLinkClick(e, 'research')}>Focus</a>
         </div>
         <div className="mobile-nav-item">
           <a href="#projects" onClick={(e) => handleLinkClick(e, 'projects')}>Projects</a>

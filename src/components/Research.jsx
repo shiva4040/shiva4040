@@ -1,46 +1,46 @@
 import React from 'react';
 
-const RESEARCH_DOMAINS = [
+const FOCUS_DOMAINS = [
   {
     id: '01',
-    code: 'Manifold Geometry',
-    badge: 'Study Area',
-    title: 'Neural Manifolds & Representation Disentanglement',
-    desc: 'Studying the intrinsic dimensionality and geometric structure of hidden representations to understand how deep layers separate distinct semantic factors of variation.',
-    math: 'ℳ ⊂ ℝᴰ : dim(ℳ) ≪ D,  ∇z ℒ(f(z)) ≈ 0',
-    tags: ['Manifold Topology', 'Latent Geometry', 'Representation Learning']
+    code: 'AI Systems · AXION',
+    badge: 'Core Domain',
+    title: 'Cognitive Pipelines & AI Automation',
+    desc: 'Designing modular cognitive pipelines, structured transfer engines, and automated reasoning workflows in Python with reproducible benchmark suites and Dockerized deployment.',
+    math: 'AXION · Python · Cognitive Pipelines · Docker',
+    tags: ['Cognitive Pipelines', 'AI Automation', 'Python']
   },
   {
     id: '02',
-    code: 'Sample Efficiency',
-    badge: 'Study Area',
-    title: 'Sample-Efficient Generalization',
-    desc: 'Exploring inductive biases and self-supervised training formulations that enable models to generalize robustly when supervision is scarce or distributions shift.',
-    math: 'min_θ 𝔼_{(x,y)} [ℒ(f_θ(x), y)] + λ·ℛ(θ)',
-    tags: ['Few-Shot Learning', 'Self-Supervision', 'Inductive Bias']
+    code: 'FinTech AI · FinAIOS',
+    badge: 'Live on Vercel',
+    title: 'AI-Powered Financial Interfaces',
+    desc: 'Building interactive financial management interfaces with React, Vite, Tailwind CSS, Recharts, CSV import pipelines, and an integrated AI financial assistant.',
+    math: 'FinAIOS · React · Vite · Recharts',
+    tags: ['React', 'Tailwind CSS', 'Recharts']
   },
   {
     id: '03',
-    code: 'Optimization Dynamics',
-    badge: 'Study Area',
-    title: 'Loss Landscapes & Optimization Dynamics',
-    desc: 'Investigating non-convex loss surfaces, Hessian eigenspectra, and stochastic gradient trajectories to understand how optimizer dynamics influence flat vs. sharp minima.',
-    math: 'H_{ij} = ∂²ℒ / ∂w_i ∂w_j,  λ_{max}(H) ∝ Sharpness',
-    tags: ['Hessian Analysis', 'Stochastic Dynamics', 'Loss Topography']
+    code: 'Mobile & Telemetry',
+    badge: 'Android · JS',
+    title: 'Real-Time Location & Touchless Automation',
+    desc: 'Engineering real-time geofencing, driving analytics, and emergency Circle platforms (Beacon) alongside touchless Kotlin task scheduling for Android (Task-scheduling).',
+    math: 'Beacon · Task-scheduling · Kotlin · JS',
+    tags: ['Kotlin', 'Geofencing', 'Android SDK']
   },
   {
     id: '04',
-    code: 'Visual Intelligence',
-    badge: 'Study Area',
-    title: 'Computer Vision & Spatial Scene Perception',
-    desc: 'Exploring multi-scale feature hierarchies, dense visual keypoints, and convolutional representations for real-time spatial scene perception in PyTorch.',
-    math: 'Φ(I_t) ↦ {z_{spatial}, z_{semantic}},  ∀t ∈ 𝒯',
-    tags: ['PyTorch Vision', 'Feature Pyramids', 'Dense Correspondence']
+    code: 'UI & Local Security',
+    badge: 'Web · Flask',
+    title: 'Browser 3D Glass UI & Offline Vaults',
+    desc: 'Crafting Manifest V3 browser extensions with fluid plasma glass UI and 3D tilt physics (github-plasma-3d-skin), plus offline-ready local credential vaults in Flask.',
+    math: 'Plasma 3D Skin · Password Manager · Flask',
+    tags: ['Manifest V3', 'CSS3', 'Flask']
   }
 ];
 
 /**
- * Editorial Research Section with High-Impact Bento Grid & Interactive Glass Spotlight.
+ * Editorial Focus Section with High-Impact Bento Grid & Interactive Glass Spotlight.
  */
 export function Research() {
   const handleMouseMove = (e) => {
@@ -52,8 +52,8 @@ export function Research() {
     e.currentTarget.style.setProperty('--mouse-y', `${y}px`);
   };
 
-  const featured = RESEARCH_DOMAINS[0];
-  const supporting = RESEARCH_DOMAINS.slice(1);
+  const featured = FOCUS_DOMAINS[0];
+  const supporting = FOCUS_DOMAINS.slice(1);
 
   return (
     <section className="section-wrapper" id="research">
@@ -61,16 +61,16 @@ export function Research() {
         {/* Asymmetric 12-Column Section Header */}
         <div className="section-header-grid">
           <div className="section-header-main">
-            <span className="section-category-tag">Theoretical Foundations</span>
-            <h2 className="section-title">Areas of Investigation</h2>
+            <span className="section-category-tag">Core Focus</span>
+            <h2 className="section-title">What I Build &amp; Explore</h2>
             <p className="section-description">
-              Core mathematical and empirical questions I actively explore across deep learning theory, representation geometry, and visual intelligence.
+              Applied AI architectures, full-stack web platforms, browser extensions, and mobile automation systems built across my GitHub repositories.
             </p>
           </div>
           <div className="section-header-metric">
             <div className="metric-pill">
               <span className="metric-value">04</span>
-              <span className="metric-label">Research Pillars</span>
+              <span className="metric-label">Core Domains</span>
             </div>
           </div>
         </div>
@@ -108,18 +108,18 @@ export function Research() {
             </div>
           </article>
 
-          {/* Top Row Right: Manifesto Quote Bento Tile (Spans 4 cols) */}
+          {/* Top Row Right: Engineering Principle Bento Tile (Spans 4 cols) */}
           <aside
             className="research-bento-quote has-spotlight"
             onMouseMove={handleMouseMove}
           >
             <div className="glass-spotlight-layer" aria-hidden="true" />
-            <div className="quote-symbol">RESEARCH INTENT</div>
+            <div className="quote-symbol">ENGINEERING PRINCIPLE</div>
             <blockquote className="quote-text" style={{ fontSize: '1.08rem', lineHeight: 1.6, margin: '14px 0' }}>
-              "Real intelligence is structured compression and principled generalization, grounded in mathematical first principles."
+              "Build real systems from first principles — clean architecture, measurable benchmarks, and software people can actually run."
             </blockquote>
             <span className="mono-tag" style={{ color: 'var(--accent-indigo)', fontSize: '0.74rem', marginTop: '12px' }}>
-              Linear Algebra · Geometry · Optimization
+              Python · React · Kotlin · Systems
             </span>
           </aside>
 

@@ -53,12 +53,12 @@ export function Hero() {
 
           {/* 2. Secondary Refined Label */}
           <div className="hero-role-label hero-orchestrate-label">
-            <span>AI / ML RESEARCHER</span>
+            <span>APPLIED AI &amp; SYSTEMS ENGINEER</span>
           </div>
 
           {/* 3. Supporting Elegant Sentence */}
           <p className="hero-subtitle hero-orchestrate-desc">
-            Mathematical Foundations of Intelligent Systems
+            Cognitive Pipelines, FinTech AI &amp; Cross-Platform Software
           </p>
 
           {/* 4. Action Buttons */}
@@ -69,7 +69,7 @@ export function Hero() {
               onMouseMove={handleBtnMouseMove}
               onMouseLeave={handleBtnMouseLeave}
             >
-              <span>Explore Research</span>
+              <span>Explore Focus</span>
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <line x1="3" y1="8" x2="13" y2="8" />
                 <polyline points="9 4 13 8 9 12" />

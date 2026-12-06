@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
 
+const REAL_EMAIL = 'shiva19503@gmail.com';
+
 /**
- * Controlled Contact Section with Asymmetric 12-Column Grid and Glass Dispatch Terminal.
+ * Controlled Contact Section with Asymmetric 12-Column Grid and Real Email Dispatch.
  */
 export function Contact() {
   const [formData, setFormData] = useState({
@@ -9,7 +11,6 @@ export function Contact() {
     email: '',
     payload: ''
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const [feedback, setFeedback] = useState(null);
   const [copied, setCopied] = useState(false);
 
@@ -24,7 +25,7 @@ export function Contact() {
 
   const handleCopyEmail = (e) => {
     e.preventDefault();
-    navigator.clipboard.writeText('shiva@shiva404.in');
+    navigator.clipboard.writeText(REAL_EMAIL);
     setCopied(true);
     setTimeout(() => setCopied(false), 2400);
   };
@@ -41,18 +42,18 @@ export function Contact() {
     e.preventDefault();
     if (!formData.sender || !formData.email || !formData.payload) return;
 
-    setIsSubmitting(true);
-    setFeedback(null);
+    const subject = encodeURIComponent(`Portfolio Inquiry from ${formData.sender}`);
+    const body = encodeURIComponent(
+      `From: ${formData.sender} (${formData.email})\n\n${formData.payload}`
+    );
+    window.location.href = `mailto:${REAL_EMAIL}?subject=${subject}&body=${body}`;
+
+    setFeedback(`Opening your email client to send this message to ${REAL_EMAIL}.`);
+    setFormData({ sender: '', email: '', payload: '' });
 
     setTimeout(() => {
-      setIsSubmitting(false);
-      setFeedback('TRANSMISSION LOGGED: Message routed to Shiva via secure socket.');
-      setFormData({ sender: '', email: '', payload: '' });
-
-      setTimeout(() => {
-        setFeedback(null);
-      }, 6000);
-    }, 600);
+      setFeedback(null);
+    }, 6000);
   };
 
   return (
@@ -66,7 +67,7 @@ export function Contact() {
               Let’s build intelligent systems.
             </h2>
             <p className="contact-manifesto">
-              Open to research collaborations, exploratory machine learning discussions, and technical engineering opportunities.
+              Open to applied AI collaborations, full-stack engineering, and open-source projects.
             </p>
 
             <div className="contact-glass-channels">
@@ -83,7 +84,7 @@ export function Contact() {
                 <div className="glass-spotlight-layer" aria-hidden="true" />
                 <div className="channel-left-info">
                   <span className="channel-protocol">Direct Email · Click to Copy</span>
-                  <span className="channel-address">shiva@shiva404.in</span>
+                  <span className="channel-address">{REAL_EMAIL}</span>
                 </div>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                   <span className="mono-tag" style={{ fontSize: '0.65rem', color: copied ? 'var(--accent-emerald)' : 'var(--accent-azure)' }}>
@@ -108,11 +109,11 @@ export function Contact() {
                 </svg>
               </a>
 
-              <a href="https://linkedin.com/in/shiva-ai" target="_blank" rel="noopener noreferrer" className="glass-channel-link has-spotlight" onMouseMove={handleMouseMove}>
+              <a href="https://www.shiva404.in/" target="_blank" rel="noopener noreferrer" className="glass-channel-link has-spotlight" onMouseMove={handleMouseMove}>
                 <div className="glass-spotlight-layer" aria-hidden="true" />
                 <div className="channel-left-info">
-                  <span className="channel-protocol">LinkedIn</span>
-                  <span className="channel-address">linkedin.com/in/shiva-ai</span>
+                  <span className="channel-protocol">Portfolio</span>
+                  <span className="channel-address">shiva404.in</span>
                 </div>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                   <line x1="7" y1="17" x2="17" y2="7" />
@@ -122,23 +123,23 @@ export function Contact() {
             </div>
           </div>
 
-          {/* Right Column: Controlled Glass Terminal Form (Spans 7 cols) */}
+          {/* Right Column: Controlled Glass Email Form (Spans 7 cols) */}
           <div className="terminal-glass-card">
             <div className="terminal-header-bar">
-              <span className="terminal-socket-label">DISPATCH_TERMINAL // SECURE_CHANNEL</span>
+              <span className="terminal-socket-label">DIRECT_DISPATCH // MAILTO</span>
               <span className="status-dot" aria-hidden="true" />
             </div>
 
             <form onSubmit={handleSubmit} id="contact-dispatch-form">
               <div className="terminal-input-group">
                 <label htmlFor="input-sender" className="terminal-field-label">
-                  Sender Identity (Name / Lab / Org)
+                  Your Name or Organization
                 </label>
                 <input
                   type="text"
                   id="input-sender"
                   className="terminal-text-field"
-                  placeholder="e.g. Alex Vance · Research Group"
+                  placeholder="Your name or team"
                   value={formData.sender}
                   onChange={handleChange}
                   required
@@ -147,13 +148,13 @@ export function Contact() {
 
               <div className="terminal-input-group">
                 <label htmlFor="input-email" className="terminal-field-label">
-                  Return Protocol (Email Address)
+                  Your Email Address
                 </label>
                 <input
                   type="email"
                   id="input-email"
                   className="terminal-text-field"
-                  placeholder="contact@institution.edu"
+                  placeholder="you@example.com"
                   value={formData.email}
                   onChange={handleChange}
                   required
@@ -162,20 +163,20 @@ export function Contact() {
 
               <div className="terminal-input-group">
                 <label htmlFor="input-payload" className="terminal-field-label">
-                  Transmission Payload
+                  Message
                 </label>
                 <textarea
                   id="input-payload"
                   className="terminal-area-field"
-                  placeholder="Research inquiry, collaboration scope, or question..."
+                  placeholder="Project inquiry, collaboration scope, or question..."
                   value={formData.payload}
                   onChange={handleChange}
                   required
                 />
               </div>
 
-              <button type="submit" className="terminal-action-btn" disabled={isSubmitting}>
-                <span>{isSubmitting ? 'Transmitting Message...' : 'Send Transmission'}</span>
+              <button type="submit" className="terminal-action-btn">
+                <span>Compose Email</span>
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                   <line x1="22" y1="2" x2="11" y2="13" />
                   <polygon points="22 2 15 22 11 13 2 9 22 2" />

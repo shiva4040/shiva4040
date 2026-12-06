@@ -2,8 +2,7 @@ import React from 'react';
 import { useUtcClock } from '../hooks/useUtcClock';
 
 /**
- * Editorial Colophon Footer component adhering to UI/UX Pro Max typography guidelines.
- * Features live ticking UTC telemetry, system nominal status pill, and smooth back-to-top.
+ * Editorial Colophon Footer component with live ticking UTC telemetry and real GitHub identity.
  */
 export function Footer() {
   const utcTime = useUtcClock();
@@ -19,13 +18,13 @@ export function Footer() {
         <div className="footer-top">
           <div className="footer-identity">
             <h4 className="footer-brand-title">Shiva</h4>
-            <p className="footer-brand-role">AI / ML Researcher · Creative Technologist</p>
+            <p className="footer-brand-role">Applied AI &amp; Full-Stack Engineer · India</p>
           </div>
 
           <nav className="footer-nav-wrapper" aria-label="Footer Navigation">
             <ul className="footer-nav">
               <li><a href="#hero" onClick={scrollToTop}>Top ↑</a></li>
-              <li><a href="#research">Research</a></li>
+              <li><a href="#research">Focus</a></li>
               <li><a href="#projects">Projects</a></li>
               <li><a href="#about">About</a></li>
               <li><a href="#contact">Contact</a></li>
@@ -35,14 +34,14 @@ export function Footer() {
 
         <div className="footer-bottom">
           <div className="footer-copyright">
-            <span>© {new Date().getFullYear()} Shiva · shiva404.in · Grounded in Mathematical First Principles</span>
+            <span>© {new Date().getFullYear()} Shiva (shiva4040) · shiva404.in</span>
           </div>
 
           <div className="footer-telemetry">
             <div className="telemetry-status-pill">
               <span className="status-indicator-dot" aria-hidden="true" />
-              <span className="telemetry-label">Cluster Status:</span>
-              <strong className="telemetry-val">Nominal</strong>
+              <span className="telemetry-label">GitHub:</span>
+              <strong className="telemetry-val">@shiva4040</strong>
             </div>
             <div className="telemetry-clock-pill">
               <span className="telemetry-label">UTC:</span>
