@@ -61,7 +61,7 @@ export function About() {
               I am Shiva (shiva4040), an India-based developer and applied AI builder focused on turning ideas into working, end-to-end software.
             </p>
             <p className="bio-para">
-              My repositories span modular Python AI pipelines (AXION), React-based financial analytics (FinAIOS), Manifest V3 browser extensions (github-plasma-3d-skin), and real-time location and Android automation apps (Beacon, Task-scheduling).
+              My repositories span modular Python AI pipelines (AXION), React-based financial analytics (FinAIOS), Manifest V3 browser extensions (github-plasma-3d-skin), and real-time location and Android automation apps (Loca, Task-scheduling).
             </p>
             <p className="bio-para">
               I prioritize practical, self-contained engineering — from offline-ready Flask security tools to Dockerized AI workflows — keeping every project reproducible, cleanly structured, and open on GitHub.

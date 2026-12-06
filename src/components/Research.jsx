@@ -22,11 +22,11 @@ const FOCUS_DOMAINS = [
   {
     id: '03',
     code: 'Mobile & Telemetry',
-    badge: 'Android · JS',
+    badge: 'Loca & Tab A9',
     title: 'Real-Time Location & Touchless Automation',
-    desc: 'Engineering real-time geofencing, driving analytics, and emergency Circle platforms (Beacon) alongside touchless Kotlin task scheduling for Android (Task-scheduling).',
-    math: 'Beacon · Task-scheduling · Kotlin · JS',
-    tags: ['Kotlin', 'Geofencing', 'Android SDK']
+    desc: 'Engineering real-time family safety, live telemetry, and WebSocket location sharing (Loca) alongside touchless Kotlin task scheduling for Android (Task-scheduling).',
+    math: 'Loca · Task-scheduling · Kotlin · Node.js',
+    tags: ['Kotlin', 'Jetpack Compose', 'WebSockets']
   },
   {
     id: '04',

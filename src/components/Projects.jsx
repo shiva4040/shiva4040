@@ -86,14 +86,14 @@ const PROJECTS = [
   {
     id: '04',
     label: 'Project 04 · Real-Time Systems',
-    status: 'Full-Stack',
-    title: 'Beacon — Real-Time Safety & Location Platform',
+    status: 'Kotlin · Node.js',
+    title: 'Loca — Real-Time Family Safety & Location Platform',
     summary:
-      'End-to-end real-time location, Circle management, driving analytics, geofencing, route history, and emergency alert platform spanning an Android client, Node backend, and web dashboard.',
-    tech: ['JavaScript', 'Android', 'Geofencing', 'Real-Time Telemetry'],
+      'Clean 3-tier real-time family safety and location platform featuring a native Kotlin & Jetpack Compose Android app, Node.js REST + WebSocket backend with heuristic engine, and SQL schemas.',
+    tech: ['Kotlin', 'Jetpack Compose', 'Node.js', 'WebSockets'],
     linkText: 'View Repository',
-    linkHref: 'https://github.com/shiva4040/beacon-location-platform',
-    schematic: 'BEACON_GEOFENCE_MESH',
+    linkHref: 'https://github.com/shiva4040/Loca',
+    schematic: 'LOCA_SAFETY_TELEMETRY_MESH',
     renderSvg: () => (
       <svg className="visual-svg-canvas" viewBox="0 0 280 160" fill="none" aria-hidden="true">
         <circle cx="140" cy="80" r="56" stroke="#CBD5E1" strokeWidth="1.2" strokeDasharray="4 4" />
