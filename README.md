@@ -1,4 +1,4 @@
-# Shiva (`shiva4040`)
+# Shiva 
 
 **Applied AI & Full-Stack Engineer** · India · [shiva404.in](https://www.shiva404.in/)
 
