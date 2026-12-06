@@ -1,132 +1,56 @@
+# Shiva (`shiva4040`)
+
+**Applied AI & Full-Stack Engineer** · India · [shiva404.in](https://www.shiva404.in/)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-shiva404.in-0D1117?style=flat-square&logo=vercel&logoColor=white)](https://www.shiva404.in/)
+[![GitHub](https://img.shields.io/badge/GitHub-shiva4040-0D1117?style=flat-square&logo=github&logoColor=white)](https://github.com/shiva4040)
+[![Email](https://img.shields.io/badge/Email-shiva19503%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=white)](mailto:shiva19503@gmail.com)
+
+---
+
+## ▸ Overview
+
+I build end-to-end AI systems, full-stack web applications, browser extensions, and Android automation software — grounded in clean architecture, reproducibility, and practical engineering.
+
+- **Cognitive AI & Automation** — Modular Python pipelines, structured transfer engines, and benchmarked reasoning workflows
+- **Applied FinTech & Analytics** — Interactive React dashboards, CSV pipelines, and integrated AI financial assistants
+- **Real-Time Mobile & Telemetry** — 3-tier family safety platforms (Kotlin + Node.js/WebSockets) and touchless Android automation
+- **Interface & Local Security** — Manifest V3 3D glass UI extensions and offline-ready Flask credential vaults
+
+---
+
+## ▸ Selected Projects
+
+| Project | Domain | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[AXION](https://github.com/shiva4040/AXION)** | Cognitive Pipelines & AI Automation | `Python` · `Docker` | [Repository](https://github.com/shiva4040/AXION) · [Live Site](https://shiva4040.github.io/AXION/) |
+| **[FinAIOS](https://github.com/shiva4040/FinAIOS)** | AI Financial Management System | `React` · `Vite` · `Tailwind CSS` · `Recharts` | [Repository](https://github.com/shiva4040/FinAIOS) · [Live App](https://finai-sooty.vercel.app) |
+| **[github-plasma-3d-skin](https://github.com/shiva4040/github-plasma-3d-skin)** | Universal GitHub 3D Glass UI Extension | `Manifest V3` · `CSS3` · `JavaScript` | [Repository](https://github.com/shiva4040/github-plasma-3d-skin) |
+| **[Loca](https://github.com/shiva4040/Loca)** | Real-Time Family Safety & Location Platform | `Kotlin` · `Jetpack Compose` · `Node.js` · `WebSockets` | [Repository](https://github.com/shiva4040/Loca) |
+| **[Task-scheduling](https://github.com/shiva4040/Task-scheduling)** | Touchless Android Automation | `Kotlin` · `Android SDK` · `Gradle` | [Repository](https://github.com/shiva4040/Task-scheduling) |
+| **[password_manager_system](https://github.com/shiva4040/password_manager_system)** | Offline Local Credential Vault | `Python` · `Flask` · `JavaScript` | [Repository](https://github.com/shiva4040/password_manager_system) |
+
+---
+
+## ▸ Tech Stack
+
+- **AI & Backend:** `Python` · `Flask` · `NumPy` · `Node.js` · `WebSockets` · `Docker` · `REST APIs`
+- **Frontend & Extensions:** `React` · `Vite` · `JavaScript` · `Tailwind CSS` · `Recharts` · `Manifest V3`
+- **Mobile & Tooling:** `Kotlin` · `Jetpack Compose` · `Android SDK` · `Gradle` · `Git` · `Linux`
+
+---
+
+## ▸ GitHub Activity
+
 <div align="center">
-
-<a href="https://shiva404.in/">
-  <img src="./assets/v2-hero-fusion.svg?v=4" alt="SHIVA — Heavy 3D Fluid Plasma Command Core" width="100%" />
-</a>
-
-<br/>
-
-[![Web Portfolio](https://img.shields.io/badge/🌐_WEB_PORTFOLIO-shiva404.in-06b6d4?style=for-the-badge&labelColor=050814)](https://shiva404.in/)
-[![Popular Repos](https://img.shields.io/badge/🔥_POPULAR_REPOS-MULTI_PAGE-f59e0b?style=for-the-badge&labelColor=190a1c)](./pages/popular-repos.md)
-[![Repo Universe](https://img.shields.io/badge/📦_REPO_PAGES-ALL_REPOS-ec4899?style=for-the-badge&labelColor=130824)](./pages/repos.md)
-[![Slides Deck](https://img.shields.io/badge/🎞️_SLIDES_DECK-6_SLIDES-f59e0b?style=for-the-badge&labelColor=1c1106)](./pages/slides.md)
-[![Research Lab](https://img.shields.io/badge/🔬_RESEARCH_LAB-NEURAL_PODS-8b5cf6?style=for-the-badge&labelColor=100826)](./pages/research.md)
-[![GitSkins 3D City](https://img.shields.io/badge/🏙️_GITSKINS-3D_CITY-10b981?style=for-the-badge&labelColor=031b16)](https://www.gitskins.com/readme-builder?username=shiva4040&theme=github-dark&template=contribution-city)
-[![Ramen 3D Portfolio](https://img.shields.io/badge/🍜_3D_WORLD-RAMEN_SHOP-fb7185?style=for-the-badge&labelColor=1f0814)](https://www.gitskins.com/portfolio/shiva4040/build?template=ramen-shop)
-[![Chrome Extension](https://img.shields.io/badge/🧩_CHROME_SKIN-DOWNLOAD_EXT-22d3ee?style=for-the-badge&labelColor=050814)](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.3.zip)
-[![Winter Snow Flow](https://img.shields.io/badge/❄️_SNOW_FLOW-WINTER_IS_COMING-38bdf8?style=for-the-badge&labelColor=06182c)](https://github.com/shivamprasad1001/winter-is-coming-gnome)
-
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=shiva4040&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&icon_color=58A6FF&title_color=FFFFFF&text_color=8B949E&count_private=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shiva4040&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=8B949E" />
 </div>
 
 ---
 
-<!-- SECTION 01: CYBER-EMERALD IDENTITY & CHARACTER BOX -->
-<div align="center">
-  <a href="https://shiva404.in/">
-    <img src="./assets/v2-identity-box.svg?v=4" alt="Identity Node — Cyber-AI Architect Box" width="100%" />
-  </a>
-</div>
+## ▸ Connect
 
-<details>
-<summary><b>🧩 Want Every GitHub Tab &amp; Repo Styled Too?</b> — Download GitHub Plasma 3D &amp; Theme Center (`v2.5.3`)</summary>
-<br/>
-
-1. **Download:** [github-plasma-3d-skin-v2.5.3.zip](https://github.com/shiva4040/github-plasma-3d-skin/releases/latest/download/github-plasma-3d-skin-v2.5.3.zip) from [github-plasma-3d-skin](https://github.com/shiva4040/github-plasma-3d-skin) and unzip it.
-2. **Load in Chrome:** Open `chrome://extensions`, toggle **Developer mode**, and click **Load unpacked** on the extracted folder.
-3. **Enjoy `Plasma 3D (Yours)` + `Change Themes`:** Loads your heavy-animated 3D hypercube, plasma waves, box-top snow piles & fairy lights by default, with a **`Change Themes`** Theme Center in GitHub's menu bar to switch between **7 distinct theme archetypes** (`Arctic Frosted`, `Retro CRT`, `Editorial Ivory`, `Linear Carbon`, `Solar Flare`, `GitHub Stock`) or build a custom theme!
-
-</details>
-
----
-
-<!-- SECTION 02: ANIMATED ACTIVITY OVERVIEW + 3D CONTRIBUTION SKYLINE BOX -->
-<div align="center">
-  <a href="https://www.gitskins.com/readme-builder?username=shiva4040&theme=github-dark&template=contribution-city">
-    <img src="./assets/v2-activity-3d.svg?v=4" alt="Animated Activity Overview Radar and 3D Contribution City Skyline" width="100%" />
-  </a>
-</div>
-
-<details>
-<summary><b>📊 Activity Telemetry &amp; 3D Skyline Controls</b> — Live GitHub GraphQL Metrics</summary>
-<br/>
-
-| Metric | Live Value | Visualization |
-| :--- | :--- | :--- |
-| **Animated Radar** | Commits · PRs · Issues · Repos | Rotating sweep + breathing impact polygon |
-| **3D Skyline** | `560` contributions · `367` active days | Isometric 52-week neon towers + flying drones |
-| **Velocity Peak** | `23` commits (`2026-12-02`) · `188`-day streak | Pulsing skybeams on peak commit towers |
-| **GitSkins Reference** | [Contribution City](https://www.gitskins.com/readme-builder?username=shiva4040&theme=github-dark&template=contribution-city) | Daily auto-sync via GitHub Actions |
-
-</details>
-
----
-
-<!-- SECTION 03: COSMIC REPO GALAXY & DEDICATED REPO PAGES -->
-<div align="center">
-  <a href="./pages/repos.md">
-    <img src="./assets/v2-repo-galaxy.svg?v=4" alt="Cosmic Repo Galaxy and Language Fusion" width="100%" />
-  </a>
-</div>
-
-<!-- SECTION 03B: POPULAR REPOSITORIES & DEDICATED MULTI-PAGE HUB -->
-<div align="center">
-  <a href="./pages/popular-repos.md">
-    <img src="./assets/v2-popular-repos-box.svg?v=4" alt="Popular Repositories and README-Explained Multi-Page Hub" width="100%" />
-  </a>
-
-<br/>
-
-[![FinAIOS](https://img.shields.io/badge/◈_FinAIOS-FinTech_AI-06b6d4?style=for-the-badge&labelColor=041424)](./pages/repos/FinAIOS.md)
-[![previewmacos](https://img.shields.io/badge/✦_previewmacos-Native_PDF-ec4899?style=for-the-badge&labelColor=1a0624)](./pages/repos/previewmacos.md)
-[![AXION](https://img.shields.io/badge/⬡_AXION-AI_Core-10b981?style=for-the-badge&labelColor=031b16)](./pages/repos/AXION.md)
-[![Task-scheduling](https://img.shields.io/badge/⚡_Task--scheduling-Kotlin_Android-a855f7?style=for-the-badge&labelColor=100826)](./pages/repos/Task-scheduling.md)
-[![Facelock](https://img.shields.io/badge/❖_Facelock-OpenCV_Vision-f59e0b?style=for-the-badge&labelColor=210e04)](./pages/repos/Facelock.md)
-[![MoodifyAI](https://img.shields.io/badge/✧_MoodifyAI-Emotion_AI-38bdf8?style=for-the-badge&labelColor=071426)](./pages/repos/MoodifyAI.md)
-[![MNIST-NumPy](https://img.shields.io/badge/◈_MNIST--NumPy-Pure_Math_ML-34d399?style=for-the-badge&labelColor=041b16)](./pages/repos/MNIST-From-Scratch-NumPy.md)
-[![password_manager](https://img.shields.io/badge/✦_password__manager-★1_Vault_UX-fb7185?style=for-the-badge&labelColor=1f0814)](./pages/repos/password_manager_system.md)
-[![AI-Career-Guidance](https://img.shields.io/badge/❖_AI--Career--Guidance-Explainable_AI-fbbf24?style=for-the-badge&labelColor=211404)](./pages/repos/AI-Career-Guidance-System.md)
-
-</div>
-
-<details>
-<summary><b>📦 Dedicated Repository Pages Hub</b> — Browse All 15 README-Explained Repo Pages</summary>
-<br/>
-
-- 🔥 [**Popular Repositories Multi-Page Showcase →**](./pages/popular-repos.md)
-- 📦 [**Full Repository Universe (All 15 Systems) →**](./pages/repos.md)
-- 🧠 [**AI-Career-Guidance-System**](./pages/repos/AI-Career-Guidance-System.md) · [**Calculator**](./pages/repos/Calculator.md) · [**shiva19196.github.io**](./pages/repos/shiva19196.github.io.md) · [**shiva4040**](./pages/repos/shiva4040.md)
-
-</details>
-
----
-
-<!-- SECTION 04: NEURAL RESEARCH LAB BOX -->
-<div align="center">
-  <a href="./pages/research.md">
-    <img src="./assets/v2-research-box.svg?v=4" alt="Neural Matrix Lab — Three Core AI Research Tracks" width="100%" />
-  </a>
-</div>
-
----
-
-<!-- SECTION 05: INTERACTIVE SLIDES DECK PORTAL -->
-<div align="center">
-  <a href="./pages/slides.md">
-    <img src="./assets/v2-slides-portal.svg?v=4" alt="Interactive Architecture and Research Slides Deck" width="100%" />
-  </a>
-</div>
-
-<div align="center">
-
-[**▶ Slide 01: Vision**](./pages/slides/slide-01.md) · [**Slide 02: Affective AI**](./pages/slides/slide-02.md) · [**Slide 03: Edge ML**](./pages/slides/slide-03.md) · [**Slide 04: Full-Stack**](./pages/slides/slide-04.md) · [**Slide 05: Math & ML**](./pages/slides/slide-05.md) · [**Slide 06: Roadmap**](./pages/slides/slide-06.md)
-
-</div>
-
----
-
-<!-- SECTION 06: FLUID FUSION WAVE FOOTER -->
-<div align="center">
-  <a href="https://shiva404.in/">
-    <img src="./assets/v2-footer-ocean.svg?v=4" alt="Fluid Fusion Ocean Wave Footer" width="100%" />
-  </a>
-</div>
+- **Portfolio:** [shiva404.in](https://www.shiva404.in/)
+- **GitHub:** [github.com/shiva4040](https://github.com/shiva4040)
+- **Email:** [shiva19503@gmail.com](mailto:shiva19503@gmail.com)
