@@ -143,7 +143,7 @@
     <g transform="translate(46, 236)">
       <rect x="0" y="0" width="128" height="72" rx="16" fill="#070d20" fill-opacity="0.78" stroke="#22d3ee" stroke-opacity="0.55"/>
       <text x="14" y="24" fill="#67e8f9" font-family="ui-monospace, monospace" font-size="10" font-weight="700">CONTRIBUTIONS</text>
-      <text x="14" y="54" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="800">591</text>
+      <text x="14" y="54" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="800">673</text>
 
       <rect x="140" y="0" width="128" height="72" rx="16" fill="#130824" fill-opacity="0.78" stroke="#ec4899" stroke-opacity="0.55"/>
       <text x="154" y="24" fill="#f472b6" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PEAK STREAK</text>
@@ -151,11 +151,11 @@
 
       <rect x="280" y="0" width="128" height="72" rx="16" fill="#051a1b" fill-opacity="0.78" stroke="#34d399" stroke-opacity="0.55"/>
       <text x="294" y="24" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10" font-weight="700">ACTIVE DAYS</text>
-      <text x="294" y="54" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="800">369</text>
+      <text x="294" y="54" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="800">364</text>
 
       <rect x="420" y="0" width="128" height="72" rx="16" fill="#1c1106" fill-opacity="0.78" stroke="#fbbf24" stroke-opacity="0.55"/>
       <text x="434" y="24" fill="#fde047" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PUBLIC REPOS</text>
-      <text x="434" y="54" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="800">17</text>
+      <text x="434" y="54" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="25" font-weight="800">18</text>
     </g>
 
     <!-- Heavy 3D Rotating Gyroscope + Hypercube -->
